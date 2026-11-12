@@ -2794,6 +2794,18 @@
 - 정적 번역표는 805개에서 836개로 늘었다. 반영은 35건, 빈 설명 4건, README 저장 35건, 기존 README 유지 0건, 한글 README 상세 6건이다. 적용 뒤 65건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 30건 해시 불변을 확인했다. 독립 재조회도 같았다.
 - 테스트는 122개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
 
+## 2026-11-12 어제·오늘 Star 한글 설명 메모
+
+- 한국 시간 2026-11-12 기준 어제·오늘 창은 `created_at >= 2026-11-10T15:00:00Z`다. 운영 행은 38건이다. 이미 한글 설명과 eli5가 있는 34건은 유지했다. 한글과 eli5가 없던 4건만 반영했다. 네 건 모두 `created_at` `2026-11-12T06:35:11.530Z`이고 끝 공백은 없었다.
+- 영문 About 4건 뒤에 한글을 붙였다. 빈 About는 없었다. `ardia-browser/ardia`는 `mantrakp04/ardia`와 다른 저장소이고 About 문장은 같다. README의 DMG와 `brew install mantrakp04/tap/ardia`는 그대로 두었다. GitHub SPDX는 GPL-3.0이고, README는 배포본이 GPL-3.0, 자체 소스가 Apache-2.0이라고 적는다. 홈페이지는 `https://ardia.dev`, 기본 브랜치는 `main`, forks 236, openIssues 563, watchers 1, pushedAt `2026-11-12T06:41:13Z`다. Dia Metal 라이브러리 역어셈블은 eli5에 넣지 않았다.
+- `nexu-io/openmotion`은 `OpenMontageInc/OpenMontage`와 다르다. README의 클론 주소는 `nexu-io/html-anything.git`의 `feature/motion` 브랜치다. 라이선스 Apache-2.0, 홈페이지 `https://open-design.ai/motion/`, forks 905, openIssues 84, watchers 41, pushedAt `2026-11-12T06:41:00Z`다. 영상 재현 절차, 에이전트 붙여넣기, MCP 도구 이름은 넣지 않았다.
+- `obsidianmd/obsidian-skills`는 `kepano/kepano-obsidian`과 다르다. 라이선스 MIT, 홈페이지 없음, forks 3664, openIssues 2, watchers 234, pushedAt `2026-11-11T16:12:33Z`다. 설치 펜스는 `npx skills add`다.
+- `tw93/Pake` 라이선스 GPL-3.0, 홈페이지 `https://pake.run`, forks 12982, openIssues 3, watchers 275, pushedAt `2026-11-11T09:31:15Z`다. 루트 README 한글은 3자라 영문으로 보았고 상세는 비웠다. 설치 펜스는 `pnpm install -g pake-cli`와 기본 `pake` 명령이다. 에이전트 붙여넣기 블록은 넣지 않았다. 데스크톱 앱은 pake.run에서 따로 받는다고만 적었다.
+- 가져온 README는 `readme_md`가 비어 있던 4건에만 넣었다. 한국어 eli5는 `readme_md_ko`다. 네 README 모두 영문이라 `detail_fetched_at`과 `detail_json`은 비웠다.
+- 이 창의 GitHub 별표는 `tw93/Pake`와 `anthropics/claude-quickstarts` 2건이고 앱에 모두 있었다. 나머지 3건은 별표 시각이 창보다 이르고 오늘 앱에 동기화되었다. 새 행은 넣지 않았다.
+- 정적 번역표는 836개에서 840개로 늘었다. 반영은 4건, 빈 설명 0건, README 저장 4건, 한글 README 상세 0건이다. 적용 뒤 38건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 34건 해시 불변을 확인했다. 독립 재조회도 같았다.
+- 테스트는 123개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
+
 ## 김스듴 가이드 메뉴 추가 (2026-10-28)
 
 - 원본 https://sdk-kim-builds.com/guides/ 에서 71건, 페이지당 30건, 3페이지를 확인했다.

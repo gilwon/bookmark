@@ -2010,4 +2010,21 @@ describe("Star 설명 번역", () => {
     assert.equal(withKoreanTranslation("kargulstudio/statsnap", "", null), "Statsnap Reports 화면의 디자인 프로토타입입니다. 백엔드, 데이터베이스, API, 로그인, 실제 금액은 없고 숫자는 정적 목업입니다.");
   });
 
+  it("2026-11-12에 어제와 오늘 Star 4개에 한국어 설명을 병기한다", () => {
+    const cases = [
+      ["tw93/Pake", "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.", "명령 하나로 웹사이트를 macOS, Windows, Linux용 가벼운 데스크톱 앱으로 만듭니다."],
+      ["ardia-browser/ardia", "A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6", "맥용 무료 Chromium 브라우저입니다. Arc의 사이드바와 Dia의 마무리를 가져왔습니다. Discord는 discord.gg/TdhuXrbcA6 입니다."],
+      ["nexu-io/openmotion", "The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice.", "Opus 5.5 모션 영상을 위한 오픈소스 풀스택 스튜디오입니다. 영상을 HTML로 다시 만들고 고치고 렌더합니다. 에이전트와 키는 사용자가 가져오고, Motion.md와 이미지, 영상, 음악, 음성을 다룹니다."],
+      ["obsidianmd/obsidian-skills", "Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.", "Obsidian용 에이전트 스킬입니다. 에이전트에게 Obsidian CLI와 마크다운, Bases, JSON Canvas 같은 열린 형식을 쓰도록 가르칩니다."],
+    ];
+    assert.equal(cases.length, 4);
+    for (const [repo, description, korean] of cases) {
+      assert.equal(
+        withKoreanTranslation(repo, description, null),
+        `${description}\n\n${korean}`,
+        repo
+      );
+    }
+  });
+
 });

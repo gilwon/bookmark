@@ -834,5 +834,9 @@
   "sleeplesshan/dual-brain": "왼뇌의 구조적 코딩과 문법 검사, 디버그와 오른뇌의 큰 구조, 창의적 패턴, UX 흐름으로 일을 나누는 이중 에이전트 프레임워크입니다.",
   "smokeeaasd/flawless-ui-ux": "코딩 에이전트가 구분되고 쓰기 쉬운 인터페이스를 만들도록 돕는 UI/UX 스킬입니다.",
   "tryatlas/atlas": "에이전트용 소스 관리입니다. 여러 코딩 에이전트를 쓰고, 변경을 추적하고, 한곳에서 질의합니다.",
-  "vora-aryan/Prestige-UI": "Tailwind CSS와 Motion용 애니메이션 React 컴포넌트와 블록입니다. shadcn CLI로 설치합니다."
+  "vora-aryan/Prestige-UI": "Tailwind CSS와 Motion용 애니메이션 React 컴포넌트와 블록입니다. shadcn CLI로 설치합니다.",
+  "tw93/Pake": "명령 하나로 웹사이트를 macOS, Windows, Linux용 가벼운 데스크톱 앱으로 만듭니다.",
+  "ardia-browser/ardia": "맥용 무료 Chromium 브라우저입니다. Arc의 사이드바와 Dia의 마무리를 가져왔습니다. Discord는 discord.gg/TdhuXrbcA6 입니다.",
+  "nexu-io/openmotion": "Opus 5.5 모션 영상을 위한 오픈소스 풀스택 스튜디오입니다. 영상을 HTML로 다시 만들고 고치고 렌더합니다. 에이전트와 키는 사용자가 가져오고, Motion.md와 이미지, 영상, 음악, 음성을 다룹니다.",
+  "obsidianmd/obsidian-skills": "Obsidian용 에이전트 스킬입니다. 에이전트에게 Obsidian CLI와 마크다운, Bases, JSON Canvas 같은 열린 형식을 쓰도록 가르칩니다."
 }
