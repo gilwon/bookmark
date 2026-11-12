@@ -13,6 +13,7 @@ import {
   Upload,
 } from "lucide-react";
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { auth } from "@/lib/auth";
 import { store } from "@/lib/store";
 import type { Bookmark as BookmarkType } from "@/lib/types";
@@ -53,7 +54,10 @@ function toBookmark(
 
 export default async function DashboardPage() {
   const session = await auth();
-  const userId = session!.user!.id;
+  if (!session?.user?.id) {
+    redirect("/login");
+  }
+  const userId = session.user.id;
   const displayName =
     session?.user?.name?.split(" ")[0] ||
     session?.user?.email?.split("@")[0] ||
