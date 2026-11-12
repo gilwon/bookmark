@@ -952,6 +952,54 @@ export const TARGETS = [
     tags: ["클로드", "스킬"],
     phrase: "/wait-what",
   },
+  {
+    id: "4e02cb66-0204-427b-a711-a28d85de5f7a",
+    title: "Fable 5.2로 프로젝트를 덜어내는 프롬프트",
+    tags: ["프롬프트", "클로드"],
+    phrase: "앤트로픽의 리서치 PM",
+  },
+  {
+    id: "79a638fa-7049-43e9-aa53-9cb64e8c773f",
+    title: "용량·사용량·한 턴 추론이 들어온 클로드 업데이트",
+    tags: ["클로드", "설정"],
+    phrase: "ultrathink",
+  },
+  {
+    id: "dbae68f1-1ea9-4e4b-bbd0-6cf72c9de876",
+    title: "그림·홍보·화면을 만드는 무료 툴 5개",
+    tags: ["디자인", "툴"],
+    phrase: "LykosAI/StabilityMatrix",
+  },
+  {
+    id: "597d7c20-49ff-4b90-8c6c-9b85d11bd0b8",
+    title: "마인드맵부터 논문 인용까지 정리 툴 5개",
+    tags: ["툴", "학습"],
+    phrase: "plait-board/drawnix",
+  },
+  {
+    id: "fe3271ca-1638-45ac-86a1-060e29878dd8",
+    title: "초안 흐름과 자동화 첫 단계를 푸는 질문 4개",
+    tags: ["프롬프트", "자동화"],
+    phrase: "크롬 원격 데스크톱",
+  },
+  {
+    id: "73a582c8-1bf6-4ee0-8e96-5bd64127da30",
+    title: "자막·목소리·더빙을 맡기는 무료 툴 5개",
+    tags: ["툴", "콘텐츠"],
+    phrase: "Huanshere/VideoLingo",
+  },
+  {
+    id: "b00ec243-6ac8-486d-8790-190e0d8c3d47",
+    title: "조사·지원·쇼츠를 맡기는 무료 툴 5개",
+    tags: ["툴", "에이전트"],
+    phrase: "assafelovic/gpt-researcher",
+  },
+  {
+    id: "b1201e0f-9321-4c8b-a3e9-fb28b4ce3494",
+    title: "발표자료와 계약 서명을 맡기는 문서 툴 5개",
+    tags: ["툴", "콘텐츠"],
+    phrase: "ocrmypdf/OCRmyPDF",
+  },
 ];
 
 const envPath = resolve(root, ".env.local");

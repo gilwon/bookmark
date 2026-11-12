@@ -21,10 +21,10 @@ test("스크립트 첫 줄은 한글 역할 주석이다", () => {
   );
 });
 
-test("대상 157건은 id가 겹치지 않고 태그는 2~3개다", () => {
-  assert.equal(TARGETS.length, 157);
+test("대상 165건은 id가 겹치지 않고 태그는 2~3개다", () => {
+  assert.equal(TARGETS.length, 165);
   const ids = TARGETS.map((item) => item.id);
-  assert.equal(new Set(ids).size, 157);
+  assert.equal(new Set(ids).size, 165);
   for (const item of TARGETS) {
     assert.equal(item.id.length, 36);
     assert.ok(item.title.trim().length > 0, item.id);
@@ -1247,6 +1247,58 @@ test("저번주와 이번주 추가된 용량·플러그인·스킬 7건의 제�
   };
   const found = TARGETS.filter((item) => item.id in expected);
   assert.equal(found.length, 7);
+  for (const item of found) {
+    assert.equal(item.title, expected[item.id].title);
+    assert.deepEqual(item.tags, expected[item.id].tags);
+    assert.notEqual(item.title, expected[item.id].raw);
+  }
+});
+
+test("어제와 오늘 추가된 프롬프트·업데이트·무료 툴 8건의 제목과 태그를 정한다", () => {
+  const expected = {
+    "4e02cb66-0204-427b-a711-a28d85de5f7a": {
+      title: "Fable 5.2로 프로젝트를 덜어내는 프롬프트",
+      tags: ["프롬프트", "클로드"],
+      raw: "Fable 5.2 미친 성능으로…",
+    },
+    "79a638fa-7049-43e9-aa53-9cb64e8c773f": {
+      title: "용량·사용량·한 턴 추론이 들어온 클로드 업데이트",
+      tags: ["클로드", "설정"],
+      raw: "오늘 새벽 도착한 Claude Code 최신 업데이트에서 실무에 와닿는 기능들만 추려봤다.",
+    },
+    "dbae68f1-1ea9-4e4b-bbd0-6cf72c9de876": {
+      title: "그림·홍보·화면을 만드는 무료 툴 5개",
+      tags: ["디자인", "툴"],
+      raw: "1. https://github.com/LykosAI/StabilityMatrix",
+    },
+    "597d7c20-49ff-4b90-8c6c-9b85d11bd0b8": {
+      title: "마인드맵부터 논문 인용까지 정리 툴 5개",
+      tags: ["툴", "학습"],
+      raw: "공부하고 정리하느라 버리던 수백 시간을 아껴줄 글입니다.",
+    },
+    "fe3271ca-1638-45ac-86a1-060e29878dd8": {
+      title: "초안 흐름과 자동화 첫 단계를 푸는 질문 4개",
+      tags: ["프롬프트", "자동화"],
+      raw: "AI 초안을 고치는 순서와 업무 자동화 첫 단계를 비롯해, 바로 따라 할 수 있는 질문 4개와 답이에요.",
+    },
+    "73a582c8-1bf6-4ee0-8e96-5bd64127da30": {
+      title: "자막·목소리·더빙을 맡기는 무료 툴 5개",
+      tags: ["툴", "콘텐츠"],
+      raw: "영상 자막, 더빙, 녹음 받아쓰기에 쓰던 수십만 원을 아껴줄 글입니다.",
+    },
+    "b00ec243-6ac8-486d-8790-190e0d8c3d47": {
+      title: "조사·지원·쇼츠를 맡기는 무료 툴 5개",
+      tags: ["툴", "에이전트"],
+      raw: "반복 업무에 새던 시간, 수백 시간은 아껴줄 글입니다.",
+    },
+    "b1201e0f-9321-4c8b-a3e9-fb28b4ce3494": {
+      title: "발표자료와 계약 서명을 맡기는 문서 툴 5개",
+      tags: ["툴", "콘텐츠"],
+      raw: "쌓여 있는 문서 작업 수백 시간을 줄여줄 수 있는 글입니다.",
+    },
+  };
+  const found = TARGETS.filter((item) => item.id in expected);
+  assert.equal(found.length, 8);
   for (const item of found) {
     assert.equal(item.title, expected[item.id].title);
     assert.deepEqual(item.tags, expected[item.id].tags);
