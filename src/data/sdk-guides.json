@@ -1,5 +1,91 @@
 [
   {
+    "slug": "prompt-pyramid-4-steps-template",
+    "title": "프롬프트 피라미드 4단계 — 복사해서 쓰는 템플릿",
+    "category": "생산성",
+    "tool": "Claude",
+    "tags": [
+      "피라미드",
+      "프롬프트 피라미드",
+      "프롬프트",
+      "Claude",
+      "ChatGPT",
+      "프롬프트 템플릿"
+    ],
+    "publishedAt": "2026-11-18T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/prompt-pyramid-4-steps-template/"
+  },
+  {
+    "slug": "claude-code-plugins-top5-install",
+    "title": "클로드 코드 플러그인 TOP5 — 설치 명령어와 첫 사용법",
+    "category": "생산성",
+    "tool": "Claude",
+    "tags": [
+      "플러그인 TOP5",
+      "클로드 코드",
+      "Claude Code",
+      "플러그인",
+      "Ralph Loop",
+      "Superpowers"
+    ],
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-code-plugins-top5-install/"
+  },
+  {
+    "slug": "claude-opus-agents-10-prompt-files",
+    "title": "에이전트 10개 프롬프트 파일 — 클로드 Opus 5.5로 지금 만들 것",
+    "category": "AI 코딩",
+    "tool": "Claude Code",
+    "tags": [
+      "에이전트",
+      "클로드 코드",
+      "서브에이전트",
+      "Claude Opus 5.5",
+      "프롬프트",
+      "자동화"
+    ],
+    "publishedAt": "2026-11-14T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-opus-agents-10-prompt-files/"
+  },
+  {
+    "slug": "claude-lean-setup-3-prompts",
+    "title": "AI 스킬은 이제 그만 — 클로드 스킬 점검 대신 가벼운 세팅 프롬프트 3개",
+    "category": "생산성",
+    "tool": "Claude",
+    "tags": [
+      "클로드 스킬 점검",
+      "점검",
+      "Claude",
+      "클로드코드",
+      "CLAUDE.md",
+      "프롬프트"
+    ],
+    "publishedAt": "2026-11-13T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-lean-setup-3-prompts/"
+  },
+  {
+    "slug": "agent-desktop-ai-computer-control",
+    "title": "내 컴퓨터에 자비스 들이기 — Vercel agent-desktop 연결법",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-12T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/agent-desktop-ai-computer-control/"
+  },
+  {
+    "slug": "daily-stock-analysis-ai-report",
+    "title": "매일 내 관심 종목 AI 리포트 받기 — daily_stock_analysis 세팅법",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-12T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/daily-stock-analysis-ai-report/"
+  },
+  {
     "slug": "chatgpt-free-scheduled-tasks-morning-briefing",
     "title": "무료 ChatGPT에 매일 시킬 자동화 3개: 아침 브리핑 복붙 문장과 알림 끄는 법",
     "category": "생산성",
@@ -14,6 +100,71 @@
     ],
     "publishedAt": "2026-11-11T00:00:00.000Z",
     "sourceUrl": "https://sdk-kim-builds.com/guides/chatgpt-free-scheduled-tasks-morning-briefing/"
+  },
+  {
+    "slug": "claude-code-game-studios-free-game",
+    "title": "클로드로 게임 공짜로 만드는 법 — Claude Code Game Studios",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "Claude Code",
+      "게임개발",
+      "바이브코딩"
+    ],
+    "publishedAt": "2026-11-11T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-code-game-studios-free-game/"
+  },
+  {
+    "slug": "sherlock-username-account-check",
+    "title": "아이디 하나로 내 계정 어디까지 보이나 — Sherlock 점검법",
+    "category": "보안",
+    "tool": "Sherlock",
+    "tags": [
+      "Sherlock",
+      "개인정보",
+      "OSINT"
+    ],
+    "publishedAt": "2026-11-11T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/sherlock-username-account-check/"
+  },
+  {
+    "slug": "app-easy-build-the-line-first",
+    "title": "앱은 쉬워졌다, 값진 건 줄이다: 만들기 전에 손님부터 모으는 4단계",
+    "category": "창업·사이드프로젝트",
+    "tool": "Claude",
+    "tags": [
+      "클로드",
+      "사이드프로젝트",
+      "앱 만들기",
+      "고객 찾기",
+      "이메일 명단",
+      "프롬프트",
+      "맛집"
+    ],
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/app-easy-build-the-line-first/"
+  },
+  {
+    "slug": "heretic-ai-refusal-personality-edit",
+    "title": "AI 거절·말투를 재학습 없이 고치는 Heretic 사용법",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/heretic-ai-refusal-personality-edit/"
+  },
+  {
+    "slug": "mausbot-free-ai-agent-team",
+    "title": "그록봇·뮤즈 대신 무료로 쓰는 AI 직원 앱 MausBot 사용법",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-10T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/mausbot-free-ai-agent-team/"
   },
   {
     "slug": "claude-code-voice-alert-fish-audio-hook",
@@ -33,6 +184,59 @@
     "sourceUrl": "https://sdk-kim-builds.com/guides/claude-code-voice-alert-fish-audio-hook/"
   },
   {
+    "slug": "openmontage-ai-youtube-video",
+    "title": "주제 한 줄로 유튜브 영상을 만드는 OpenMontage 사용법",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-09T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/openmontage-ai-youtube-video/"
+  },
+  {
+    "slug": "free-word-excel-ppt-craft",
+    "title": "무료 워드·엑셀·PPT, WordCraft·GridCraft·DeckCraft 다운로드",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI"
+    ],
+    "publishedAt": "2026-11-09T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/free-word-excel-ppt-craft/"
+  },
+  {
+    "slug": "claude-tax-invoice-without-hometax",
+    "title": "홈택스 없이 클로드로 세금계산서 — 영상 따라 하기 가이드",
+    "category": "업무 자동화",
+    "tool": "Claude",
+    "tags": [
+      "세금계산서",
+      "볼타",
+      "Claude",
+      "클로드스킬",
+      "업무자동화"
+    ],
+    "publishedAt": "2026-11-07T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-tax-invoice-without-hometax/"
+  },
+  {
+    "slug": "one-car-10-animation-styles-prompts",
+    "title": "클로드 하나로 AI 영상 10개 뽑는 프롬프트 — 자동차 스타일 10개 전문",
+    "category": "AI 활용",
+    "tool": "Higgsfield",
+    "tags": [
+      "자동차",
+      "클로드",
+      "스타일 프롬프트",
+      "AI 영상",
+      "Higgsfield",
+      "Kling"
+    ],
+    "publishedAt": "2026-11-07T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/one-car-10-animation-styles-prompts/"
+  },
+  {
     "slug": "marketing-ai-manual-example",
     "title": "마케팅 자동화 툴 사기 전에: 실제로 쓰는 마케팅 설명서 예시",
     "category": "생산성",
@@ -49,6 +253,79 @@
     ],
     "publishedAt": "2026-11-06T00:00:00.000Z",
     "sourceUrl": "https://sdk-kim-builds.com/guides/marketing-ai-manual-example/"
+  },
+  {
+    "slug": "deeptutor-personal-ai-tutor",
+    "title": "쌓아둔 PDF와 강의를 한곳에서 공부하는 DeepTutor 사용법",
+    "category": "AI 활용",
+    "tool": "DeepTutor",
+    "tags": [
+      "DeepTutor",
+      "AI 공부",
+      "AI 과외",
+      "오픈소스",
+      "학습 도구"
+    ],
+    "publishedAt": "2026-11-06T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/deeptutor-personal-ai-tutor/"
+  },
+  {
+    "slug": "t3code-control-ai-from-phone",
+    "title": "휴대폰으로 집의 코딩 AI를 지휘하는 T3 Code 사용법",
+    "category": "AI 코딩",
+    "tool": "T3 Code",
+    "tags": [
+      "T3 Code",
+      "AI 코딩",
+      "Claude Code",
+      "Codex",
+      "오픈소스"
+    ],
+    "publishedAt": "2026-11-06T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/t3code-control-ai-from-phone/"
+  },
+  {
+    "slug": "claude-mem-persistent-memory",
+    "title": "claude-mem — 클로드 세션 기억 창고 설치 가이드",
+    "category": "AI 도구",
+    "tool": "claude-mem",
+    "tags": [
+      "AI",
+      "claude",
+      "AI코딩"
+    ],
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-mem-persistent-memory/"
+  },
+  {
+    "slug": "hallmark-ai-slop-design-skill",
+    "title": "Hallmark 사용법 — 바이브코딩 사이트에서 AI 티 지우는 무료 디자인 스킬",
+    "category": "AI 코딩",
+    "tool": "Claude Code",
+    "tags": [
+      "AI",
+      "바이브코딩",
+      "클로드 코드",
+      "웹디자인",
+      "Hallmark"
+    ],
+    "publishedAt": "2026-11-04T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/hallmark-ai-slop-design-skill/"
+  },
+  {
+    "slug": "tradingagents-ai-trading-firm-multi-agent",
+    "title": "TradingAgents 설치와 사용법 — AI 여러 개로 증권사 리서치팀 재현하기",
+    "category": "AI 도구",
+    "tool": "TradingAgents",
+    "tags": [
+      "AI",
+      "오픈소스",
+      "AI 에이전트",
+      "주식",
+      "TradingAgents"
+    ],
+    "publishedAt": "2026-11-04T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/tradingagents-ai-trading-firm-multi-agent/"
   },
   {
     "slug": "chatgpt-find-lost-item-photo",
