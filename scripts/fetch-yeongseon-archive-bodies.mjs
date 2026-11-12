@@ -109,13 +109,37 @@ function removeBoilerplate(article) {
   }
   for (const el of Array.from(article.querySelectorAll("aside.note"))) {
     const text = (el.textContent ?? "").trim();
-    if (text.startsWith("10배 더 빠르게") || text.includes("이 글을 보는 분들께")) el.remove();
+    const drop =
+      text.startsWith("10배 더 빠르게") ||
+      text.startsWith("자료를 더 빠르게") ||
+      text.includes("이 글을 보는 분들께");
+    if (!drop) continue;
+    const next = el.nextElementSibling;
+    el.remove();
+    if (
+      next &&
+      next.tagName === "OL" &&
+      ((next.textContent ?? "").includes("게시물을 저장") || (next.textContent ?? "").includes("릴스 영상을 저장"))
+    ) {
+      next.remove();
+    }
   }
   for (const el of Array.from(article.querySelectorAll("ol.steps"))) {
     if ((el.textContent ?? "").includes("릴스 영상을 저장")) el.remove();
   }
   for (const el of Array.from(article.querySelectorAll("aside.promo"))) el.remove();
   for (const el of Array.from(article.querySelectorAll("div.cta"))) el.remove();
+  // 안내 상자가 아닌 문단으로 붙은 오픈채팅 신청과 바로 뒤 카페 카드만 뺀다.
+  for (const el of Array.from(article.children)) {
+    const text = el.textContent ?? "";
+    const href = el.getAttribute("href") ?? "";
+    if (!(text.includes("open.kakao.com") || href.includes("open.kakao.com") || text.includes("오픈채팅"))) {
+      continue;
+    }
+    const next = el.nextElementSibling;
+    el.remove();
+    if (next && next.tagName === "A" && hasClass(next, "bm")) next.remove();
+  }
 }
 
 function replaceIframes(document, article) {

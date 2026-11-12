@@ -1,5 +1,249 @@
 [
   {
+    "id": "415d86104de281f99da2d02655b49c2b",
+    "title": "이거 모르면 클로드 코드 쓰지 마세요 — 플러그인 활용 4가지",
+    "description": "클로드 코드 플러그인 활용 4가지로 내 명령·역할·외부 도구와 팀 설정 갖추기",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-12",
+    "madeAt": "2026-11-11",
+    "source": "에이나우"
+  },
+  {
+    "id": "415d86104de28126a01ffdce885e250f",
+    "title": "이거 모르면 클로드 코드 쓰지 마세요 — 플러그인 4가지",
+    "description": "클로드 코드 플러그인 하나로 명령·에이전트·훅·MCP 4가지를 한 번에",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-11",
+    "madeAt": "2026-11-11",
+    "source": "에이나우"
+  },
+  {
+    "id": "4dddbf052b274e3c9ee27be595a68f24",
+    "title": "손그림 한 장을 레이싱 게임으로 만드는 공식",
+    "description": "Fable 5.2로 낙서 한 장을 3D 레이싱 게임으로",
+    "tags": [
+      "힉스필드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-11",
+    "madeAt": "2026-11-11",
+    "source": "신영선"
+  },
+  {
+    "id": "414d86104de2809e8686faca64cd5acf",
+    "title": "방구석 영상을 위스키바로 바꾸는 공식",
+    "description": "Fable 5.2 역대급 끝판왕 모델의 등장",
+    "tags": [
+      "힉스필드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-11",
+    "madeAt": "2026-11-10",
+    "source": "신영선"
+  },
+  {
+    "id": "414d86104de280e0a116d41fe326365b",
+    "title": "클로드 비밀 코드 4가지",
+    "description": "힉스필드 MCP /miracle 명령어 4가지",
+    "tags": [
+      "힉스필드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-10",
+    "madeAt": "2026-11-10",
+    "source": "신영선"
+  },
+  {
+    "id": "410d86104de2814eae6fd9b1fc311dcd",
+    "title": "GPT 100배 똑똑하게 쓰는 설정 3가지",
+    "description": "클로드코드 가져오기·CDP 액세스·전체 액세스 한 번에 정리",
+    "tags": [
+      "ChatGPT"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-11-06",
+    "source": "신영선"
+  },
+  {
+    "id": "410d86104de2816890d4f8b93b7c0458",
+    "title": "클로드 영상 오픈소스 TOP 5 티어리스트",
+    "description": "5개 설치법 + 20개 전체 링크",
+    "tags": [
+      "클로드코드",
+      "이미지/영상",
+      "깃허브"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-11-06",
+    "source": "신영선"
+  },
+  {
+    "id": "410d86104de281c7a757ce222fa525b6",
+    "title": "클로드를 영상 편집자로 만드는 오픈소스 3개",
+    "description": "Remotion Skills·Manim·MCP for Blender 설치부터 첫 영상까지",
+    "tags": [
+      "클로드코드",
+      "이미지/영상"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-11-06",
+    "source": "신영선"
+  },
+  {
+    "id": "410d86104de281e6a63bcf839eaa42a7",
+    "title": "GPT 공부 명령어 한 단어로 끝내기",
+    "description": "/cheatsheet·/flashcards·/mindmap·/blueprint + 명령어 20개",
+    "tags": [
+      "ChatGPT",
+      "GPT 사용 꿀팁"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-11-06",
+    "source": "신영선"
+  },
+  {
+    "id": "410d86104de28124a6b0e1dc5d551905",
+    "title": "폰으로 클로드코드 부리는 설정 3가지",
+    "description": "폰으로 클로드코드 부리는 법",
+    "tags": [
+      "클로드코드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-11-06",
+    "source": "신영선"
+  },
+  {
+    "id": "409d86104de280c98b48f3b08633e264",
+    "title": "클로드코드 핵심 개념 top 5",
+    "description": "이거 모르면 클로드코드 쓰지 마세요.",
+    "tags": [
+      "클로드코드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-06",
+    "madeAt": "2026-10-30",
+    "source": "신영선"
+  },
+  {
+    "id": "ffa035ea799c40f781ee5a8e79e92d53",
+    "title": "사진 한 장으로 내 인생을 만화로",
+    "description": "힉스필드 Mangaka",
+    "tags": [
+      "힉스필드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-04",
+    "madeAt": "2026-11-04",
+    "source": "신영선"
+  },
+  {
+    "id": "cf7d0949010a4e9e9823733e98e19c1f",
+    "title": "클로드 코드 서브에이전트 분업",
+    "description": "나눌 일·역할·도구·진행·통합, 전담 도우미에게 일을 나누는 5단계",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "69872cc5c4664b8c97c0de7b98048831",
+    "title": "클로드 코드 계획과 검증 · Plan Mode",
+    "description": "요청 구체화부터 Plan Mode 계획, 작은 단위 구현, 실제 동작 확인, 근거 보고까지 5단계",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "e1088f7945d04cb1a4d5c9e0d5ec0f2f",
+    "title": "ChatGPT 업무 프롬프트 · 요청 5단계",
+    "description": "원하는 끝·맥락·출력 모양·확인 기준·다시 다듬기, 업무별 템플릿 33개",
+    "tags": [
+      "GPT 사용 꿀팁"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "aee494cc95554c4aa8ec538c2f82cdd2",
+    "title": "ChatGPT 딥리서치 · 질문부터 근거까지 5단계",
+    "description": "질문 좁히기·출처 범위·연구 계획·보고서 검증·결정 메모와 근거 저장",
+    "tags": [
+      "GPT 사용 꿀팁"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "4d20a88d6b354c1881447ca28a91cb5d",
+    "title": "클로드 코드 프로젝트 기억 · CLAUDE.md",
+    "description": "먼저 적을 기준부터 위치·확인·관리까지, CLAUDE.md 왕초보 실무 가이드",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "cea84a9ba3f34d76aa7450132cda89a6",
+    "title": "클로드 코드 자동 점검 훅(Hooks)",
+    "description": "검사 고르기부터 실행 시점·범위·실패 설계·시험까지, 왕초보 실무 가이드",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "b1c44eddce954ae9b3d5a73ef289aafc",
+    "title": "반복 업무를 스킬로 · 클로드 코드 Skills",
+    "description": "업무 고르기부터 SKILL.md·자료·권한·검증까지, 반복 업무 스킬 실무 가이드",
+    "tags": [
+      "클로드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-11-02",
+    "madeAt": "2026-11-02",
+    "source": "에이나우"
+  },
+  {
+    "id": "409d86104de2801f826dcd9a895a7036",
+    "title": "힉스필드 커맨드 7가지",
+    "description": "클로드 영상 편집 꿀기능 명령어",
+    "tags": [
+      "힉스필드"
+    ],
+    "level": "기본 과정",
+    "publishedAt": "2026-10-31",
+    "madeAt": "2026-10-30",
+    "source": "신영선"
+  },
+  {
     "id": "405d86104de280f59105df276560229a",
     "title": "클로드코드 유명 명령 8개 끝 vs 미래 판정표",
     "description": "지금 꼭 쓸 명령을 한 장으로 정리",
