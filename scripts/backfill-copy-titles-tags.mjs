@@ -1000,6 +1000,12 @@ export const TARGETS = [
     tags: ["툴", "콘텐츠"],
     phrase: "ocrmypdf/OCRmyPDF",
   },
+  {
+    id: "7b2ef6d0-c45b-4271-9202-9c421358a3d8",
+    title: "앱 분석부터 잠재 고객까지 오픈소스 5곳",
+    tags: ["툴", "에이전트"],
+    phrase: "morluto/rea",
+  },
 ];
 
 const envPath = resolve(root, ".env.local");

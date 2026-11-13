@@ -21,10 +21,10 @@ test("스크립트 첫 줄은 한글 역할 주석이다", () => {
   );
 });
 
-test("대상 165건은 id가 겹치지 않고 태그는 2~3개다", () => {
-  assert.equal(TARGETS.length, 165);
+test("대상 166건은 id가 겹치지 않고 태그는 2~3개다", () => {
+  assert.equal(TARGETS.length, 166);
   const ids = TARGETS.map((item) => item.id);
-  assert.equal(new Set(ids).size, 165);
+  assert.equal(new Set(ids).size, 166);
   for (const item of TARGETS) {
     assert.equal(item.id.length, 36);
     assert.ok(item.title.trim().length > 0, item.id);
@@ -1299,6 +1299,23 @@ test("어제와 오늘 추가된 프롬프트·업데이트·무료 툴 8건의 
   };
   const found = TARGETS.filter((item) => item.id in expected);
   assert.equal(found.length, 8);
+  for (const item of found) {
+    assert.equal(item.title, expected[item.id].title);
+    assert.deepEqual(item.tags, expected[item.id].tags);
+    assert.notEqual(item.title, expected[item.id].raw);
+  }
+});
+
+test("어제 추가된 앱 분석·문의함 오픈소스 1건의 제목과 태그를 정한다", () => {
+  const expected = {
+    "7b2ef6d0-c45b-4271-9202-9c421358a3d8": {
+      title: "앱 분석부터 잠재 고객까지 오픈소스 5곳",
+      tags: ["툴", "에이전트"],
+      raw: "01. REA",
+    },
+  };
+  const found = TARGETS.filter((item) => item.id in expected);
+  assert.equal(found.length, 1);
   for (const item of found) {
     assert.equal(item.title, expected[item.id].title);
     assert.deepEqual(item.tags, expected[item.id].tags);
