@@ -2806,6 +2806,16 @@
 - 정적 번역표는 836개에서 840개로 늘었다. 반영은 4건, 빈 설명 0건, README 저장 4건, 한글 README 상세 0건이다. 적용 뒤 38건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 34건 해시 불변을 확인했다. 독립 재조회도 같았다.
 - 테스트는 123개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
 
+## 2026-11-13 어제·오늘 Star 한글 설명 메모
+
+- 한국 시간 2026-11-13 기준 어제·오늘 창은 `created_at >= 2026-11-11T15:00:00Z`다. 운영 행은 6건이다. 이미 한글 설명과 eli5가 있는 4건은 유지했다. 한글과 eli5가 없던 2건만 반영했다. 두 건 모두 `created_at` `2026-11-13T00:01:33.345Z`이고 끝 공백은 없었다.
+- 영문 About 2건 뒤에 한글을 붙였다. 빈 About는 없었다. `GoogleChrome/modern-web-guidance` 라이선스 Apache-2.0, 홈페이지 `https://goo.gle/modern-web-guidance`, 기본 브랜치 `main`, forks 247, openIssues 1, watchers 31, pushedAt `2026-11-10T03:22:38Z`다. 이슈와 기여 안내는 `GoogleChrome/modern-web-guidance-src`를 가리킨다. 코드는 Apache-2.0, `guides/` 문서는 CC-BY-4.0이다. 설치 펜스는 `npx modern-web-guidance@latest install`이다. 꺾쇠 자리표시, `--trust` 설치, 에이전트에게 저장소 지시를 통째로 실행하라는 문장은 넣지 않았다.
+- `agentes-chat/agentes-chat`는 `Anil-matcha/suparagent`와 다르다. 라이선스 AGPL-3.0, 홈페이지 `https://agentes.chat`, forks 182, openIssues 149, watchers 2, pushedAt `2026-11-13T00:41:22Z`다. 설치 펜스는 README의 `curl -fsSL https://agentes.chat/install | sh`다. 셋업 CLI 패키지는 MIT이고, 이름과 로고는 상표다. 공증 우회 클릭, 로그인이나 캡차 넘겨받기, SQL 예시, 내보내기 프롬프트, 키 값은 넣지 않았다.
+- 가져온 README는 `readme_md`가 비어 있던 2건에만 넣었다. 한국어 eli5는 `readme_md_ko`다. 두 README 모두 영문이라 `detail_fetched_at`과 `detail_json`은 비웠다.
+- 이 창의 GitHub 별표는 `serveroshq/panel`, `GoogleChrome/modern-web-guidance`, `agentes-chat/agentes-chat`, `tw93/Pake` 4건이다. `serveroshq/panel`은 앱에 없어 새 행을 넣지 않았다. `tw93/Pake`는 이미 한글과 eli5가 있었다.
+- 정적 번역표는 840개에서 842개로 늘었다. 반영은 2건, 빈 설명 0건, README 저장 2건, 한글 README 상세 0건이다. 적용 뒤 6건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 4건 해시 불변을 확인했다. 독립 재조회도 같았다. 설명 길이는 modern-web-guidance 105, agentes-chat 506이다.
+- 테스트는 124개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
+
 ## 김스듴 가이드 메뉴 추가 (2026-10-28)
 
 - 원본 https://sdk-kim-builds.com/guides/ 에서 71건, 페이지당 30건, 3페이지를 확인했다.

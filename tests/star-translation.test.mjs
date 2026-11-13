@@ -2027,4 +2027,19 @@ describe("Star 설명 번역", () => {
     }
   });
 
+  it("2026-11-13에 어제와 오늘 Star 2개에 한국어 설명을 병기한다", () => {
+    const cases = [
+      ["GoogleChrome/modern-web-guidance", "Keep your coding agent up to date with the latest web best practices", "코딩 에이전트가 최신 웹 모범 사례를 따르도록 돕는 스킬입니다."],
+      ["agentes-chat/agentes-chat", "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.", "팀과 AI 에이전트가 채널과 쪽지에서 함께 일하는 오픈소스 셀프호스트 슬랙 대안입니다. 에이전트는 Claude, ChatGPT와 Codex, Gemini, Grok에서 돌고, MCP 도구와 자기 컴퓨터, 브라우저, 루틴, 기억, 승인이 있습니다. 웹, 데스크톱, 폰 앱이 있고 Docker Compose와 Postgres를 씁니다. AGPL-3.0입니다."],
+    ];
+    assert.equal(cases.length, 2);
+    for (const [repo, description, korean] of cases) {
+      assert.equal(
+        withKoreanTranslation(repo, description, null),
+        `${description}\n\n${korean}`,
+        repo
+      );
+    }
+  });
+
 });
