@@ -2816,6 +2816,21 @@
 - 정적 번역표는 840개에서 842개로 늘었다. 반영은 2건, 빈 설명 0건, README 저장 2건, 한글 README 상세 0건이다. 적용 뒤 6건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 4건 해시 불변을 확인했다. 독립 재조회도 같았다. 설명 길이는 modern-web-guidance 105, agentes-chat 506이다.
 - 테스트는 124개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
 
+## 2026-11-14 어제·오늘 Star 한글 설명 메모
+
+- 한국 시간 2026-11-14 기준 어제·오늘 창은 `created_at >= 2026-11-12T15:00:00Z`다. 운영 행은 9건이다. 이미 한글 설명과 eli5가 있는 2건은 유지했다. 한글 또는 eli5가 없던 7건만 반영했다. 7건 모두 `created_at` `2026-11-14T00:57:32.549Z`이고 끝 공백은 없었다.
+- 영문 About 6건 뒤에 한글을 붙였다. 빈 About는 없었다. `cdppcorp/KESE-KIT` 설명은 이미 한글 47자라 그대로 두었고 매핑 키를 만들지 않았다. 라이선스 MIT, 홈페이지 없음, 기본 브랜치 `main`, forks 89, openIssues 0, watchers 5, pushedAt `2026-11-13T20:10:10Z`다. README가 한글이라 `detail_fetched_at`은 `2026-11-14T01:13:15.294Z`이고 `detail_json`을 넣었다. 설치 펜스는 `claude`, `/plugin marketplace add cdppcorp/KESE-KIT`, `/plugin install kesekit@kesekit`다. 점검 명령, 수정 스크립트, 공지 대조 절차, 브라우저 붙여넣기 흐름은 넣지 않았다.
+- `we-promise/sure`는 보관된 Maybe Finance의 커뮤니티 포크다. 라이선스 AGPL-3.0, 홈페이지 `https://sure.am`, forks 1120, openIssues 921, watchers 42, pushedAt `2026-11-13T22:00:45Z`다. 셀프호스트는 `docs/hosting/docker.md`를 가리키고, 기여용 설치 펜스는 `bin/setup`과 `bin/dev`다. 데모 로그인 값은 넣지 않았다. README 한글은 3자라 상세는 비웠다.
+- `rivet-dev/open-orange` 라이선스 Apache-2.0, 홈페이지 `https://openorange.dev`, forks 16, openIssues 7, watchers 0, pushedAt `2026-11-13T14:47:44Z`다. 설치 펜스는 `pnpm add -g open-orange`와 `orange dev`다. 에이전트 붙여넣기 블록과 클러스터 이름 꺾쇠는 넣지 않았다.
+- `CopilotKit/openfuse` 라이선스 MIT, 홈페이지 없음, forks 949, openIssues 61, watchers 24, pushedAt `2026-11-13T22:30:27Z`다. README clone 주소는 `CopilotKit/OpenMuse.git`라 그대로 두었다. 키 이름과 키 값, Render 클릭 절차는 넣지 않았다.
+- `ForeactLabs/OpenExecutive` 라이선스 Apache-2.0, 홈페이지 `https://openexecutive.ai`, forks 630, openIssues 11, watchers 34, pushedAt `2026-11-14T00:47:57Z`다. About는 전문가 8개, 하는 일 절은 9개 역할, 구조도는 8개다. 설치 펜스는 `make install`, `cp .env.example .env`, `make dev`다. API 키 이름과 예시 값, 클릭으로 여는 절차는 넣지 않았다.
+- `serveroshq/panel` 라이선스 AGPL-3.0, 홈페이지 `https://serveros.com`, forks 59, openIssues 31, watchers 2, pushedAt `2026-11-13T23:20:56Z`다. 설치 펜스는 README의 `curl` 자기호스트 스크립트다. 이름과 로고는 상표다. 2026-11-13에는 앱에 없어 넣지 않았고, 이번 동기화로 앱에 있어 번역했다. 새 행은 만들지 않았다.
+- `expo/exact` 라이선스 MIT, 홈페이지 없음, forks 97, openIssues 121, watchers 10, pushedAt `2026-11-14T00:41:14Z`다. 설치 펜스는 `bun scripts/exact.mjs setup`과 `bun host/web/dev.mjs`다. 사전 1.0이다. 에이전트 붙여넣기, 화면 조작 명령, 서명 자격과 꺾쇠 자리표시는 넣지 않았다.
+- 나머지 README 6건은 영문이라 `detail_fetched_at`과 `detail_json`을 비웠다. 가져온 README는 `readme_md`가 비어 있던 7건에만 넣었다. 한국어 eli5는 `readme_md_ko`다.
+- 이 창의 GitHub 별표는 `rivet-dev/open-orange`, `expo/exact`, `cdppcorp/KESE-KIT`, `we-promise/sure`, `serveroshq/panel` 5건이고 앱에 모두 있었다. `CopilotKit/openfuse`와 `ForeactLabs/OpenExecutive`는 별표 시각이 창보다 이르고 오늘 앱에 동기화되었다. 새 행은 넣지 않았다. 유지 2건은 `GoogleChrome/modern-web-guidance`, `agentes-chat/agentes-chat`이고 `created_at`은 `2026-11-13T00:01:33.345Z`다.
+- 정적 번역표는 842개에서 848개로 늘었다. 반영은 7건, 빈 설명 0건, README 저장 7건, 한글 README 상세 1건이다. 설명 길이는 KESE-KIT 47, sure 84, open-orange 168, openfuse 175, OpenExecutive 201, panel 129, exact 245다. 적용 뒤 9건을 다시 읽어 한글 공백 0, eli5 공백 0, 유지 2건 해시 불변을 확인했다. 독립 재조회도 같았다.
+- 테스트는 125개 통과다. 로그인한 Stars 화면은 열지 않았고, 운영 DB 설명과 eli5 문단 파싱으로 확인했다. 푸시하지 않았다.
+
 ## 김스듴 가이드 메뉴 추가 (2026-10-28)
 
 - 원본 https://sdk-kim-builds.com/guides/ 에서 71건, 페이지당 30건, 3페이지를 확인했다.

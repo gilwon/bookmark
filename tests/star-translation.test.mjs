@@ -2042,4 +2042,23 @@ describe("Star 설명 번역", () => {
     }
   });
 
+  it("2026-11-14에 어제와 오늘 Star 6개에 한국어 설명을 병기한다", () => {
+    const cases = [
+      ["we-promise/sure", "The personal finance app for everyone (by everyone)", "모두를 위한 개인 금융 앱입니다. 모두가 함께 만듭니다."],
+      ["rivet-dev/open-orange", "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.", "Cloudflare Workers와 Durable Objects를 수정 없이 AWS, GCP, Azure나 자기 서버에서 실행합니다."],
+      ["CopilotKit/openfuse", "A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.", "브라우저, 터미널, 파일, 이어지는 작업을 가진 개인 에이전트입니다. CopilotKit과 AG-UI로 만들었습니다."],
+      ["ForeactLabs/OpenExecutive", "AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js).", "AI로 움직이는 가상 경영진입니다. 하나의 일관된 경영 페르소나를 전문가 에이전트 8개가 받치고, FastAPI와 Next.js를 씁니다."],
+      ["serveroshq/panel", "The open source ServerOS panel: one place to run the Linux servers you already own.", "이미 가진 리눅스 서버를 한곳에서 운영하는 오픈소스 ServerOS 패널입니다."],
+      ["expo/exact", "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.", "앱을 한 번 작성하면 웹, macOS, iOS, Linux에서 네이티브로 실행됩니다. AI 에이전트가 그 모든 환경에서 만들고, 실행하고, 보고, 시험할 수 있습니다."],
+    ];
+    assert.equal(cases.length, 6);
+    for (const [repo, description, korean] of cases) {
+      assert.equal(
+        withKoreanTranslation(repo, description, null),
+        `${description}\n\n${korean}`,
+        repo
+      );
+    }
+  });
+
 });
