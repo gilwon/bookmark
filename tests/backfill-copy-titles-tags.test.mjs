@@ -21,10 +21,10 @@ test("스크립트 첫 줄은 한글 역할 주석이다", () => {
   );
 });
 
-test("대상 166건은 id가 겹치지 않고 태그는 2~3개다", () => {
-  assert.equal(TARGETS.length, 166);
+test("대상 168건은 id가 겹치지 않고 태그는 2~3개다", () => {
+  assert.equal(TARGETS.length, 168);
   const ids = TARGETS.map((item) => item.id);
-  assert.equal(new Set(ids).size, 166);
+  assert.equal(new Set(ids).size, 168);
   for (const item of TARGETS) {
     assert.equal(item.id.length, 36);
     assert.ok(item.title.trim().length > 0, item.id);
@@ -1316,6 +1316,28 @@ test("어제 추가된 앱 분석·문의함 오픈소스 1건의 제목과 태�
   };
   const found = TARGETS.filter((item) => item.id in expected);
   assert.equal(found.length, 1);
+  for (const item of found) {
+    assert.equal(item.title, expected[item.id].title);
+    assert.deepEqual(item.tags, expected[item.id].tags);
+    assert.notEqual(item.title, expected[item.id].raw);
+  }
+});
+
+test("어제 추가된 계획 스킬·클로드 모드 2건의 제목과 태그를 정한다", () => {
+  const expected = {
+    "dbfbfb26-055f-4698-be4d-571344bd9111": {
+      title: "비싼 모델은 계획만 맡기는 shadcn /improve",
+      tags: ["스킬", "클로드"],
+      raw: "shadcn/ui의 창작자는 가장 똑똑한 AI 모델을 계획 수립에만 사용하고, 코딩은 저렴한 모델들에게 맡깁니다.",
+    },
+    "57c1c912-e517-4373-b4a5-86cb0529d599": {
+      title: "파일 트리부터 캐시 보온까지 클로드 모드 5개",
+      tags: ["클로드", "설정"],
+      raw: "클로드 코드(Claude Code) 모드가 9,000개 넘게 나오는데, 깃허브 스타 높은 것들 위주로 직접 돌려보고 실무에 쓸만한 것만 추려봤습니다.",
+    },
+  };
+  const found = TARGETS.filter((item) => item.id in expected);
+  assert.equal(found.length, 2);
   for (const item of found) {
     assert.equal(item.title, expected[item.id].title);
     assert.deepEqual(item.tags, expected[item.id].tags);

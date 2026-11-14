@@ -1006,6 +1006,18 @@ export const TARGETS = [
     tags: ["툴", "에이전트"],
     phrase: "morluto/rea",
   },
+  {
+    id: "dbfbfb26-055f-4698-be4d-571344bd9111",
+    title: "비싼 모델은 계획만 맡기는 shadcn /improve",
+    tags: ["스킬", "클로드"],
+    phrase: "shadcn/improve",
+  },
+  {
+    id: "57c1c912-e517-4373-b4a5-86cb0529d599",
+    title: "파일 트리부터 캐시 보온까지 클로드 모드 5개",
+    tags: ["클로드", "설정"],
+    phrase: "karanb192/cache-tax",
+  },
 ];
 
 const envPath = resolve(root, ".env.local");
