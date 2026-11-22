@@ -4549,6 +4549,31 @@
     "usageCommand": "",
     "source": "https://github.com/CreatoonForge/korean-writing-reviewer/blob/main/README.md"
   },
+  "crest-browser/crest": {
+    "summary": "Mac, iPhone, iPad에서 쓰는 오픈소스 브라우저로, 공간을 나눠 탭을 관리해요.",
+    "steps": [
+      {
+        "icon": "🖥️",
+        "label": "기기에 설치",
+        "text": "Mac, iPhone, iPad 중 쓰는 기기에 Crest를 설치해요."
+      },
+      {
+        "icon": "🗂️",
+        "label": "공간별로 나눠 열기",
+        "text": "Crest가 한 브라우저 안에서 공간을 따로 나눠 탭을 관리해요."
+      },
+      {
+        "icon": "📱",
+        "label": "화면에 맞춘 모습",
+        "text": "iPad는 옆에 사이드바가 보이고 iPhone은 탭과 폴더를 따로 보여 줘요."
+      }
+    ],
+    "install": "Mac은 Apple silicon 기기에 macOS 15 이상이 필요해요. 릴리스 페이지에서 서명된 파일을 받거나 Homebrew로 설치해요. iPhone은 iOS 26.1 이상, iPad는 iPadOS 26.1 이상이 필요하고 App Store에서 받아요. 베타는 TestFlight로 받을 수 있어요.",
+    "installCommand": "brew install --cask crest-browser",
+    "usage": "Mac에서 Crest → Settings를 열고 Spaces 옆 +를 눌러 공간을 만든 뒤 이름을 붙여요. 업무 공간과 개인 공간을 각각 만들고 웹사이트 탭을 따로 열어 보세요.",
+    "usageCommand": "",
+    "source": "https://github.com/crest-browser/Crest/blob/main/README.md"
+  },
   "crynta/terax-ai": {
     "summary": "터미널, 코드 편집기, AI 패널을 한데 묶은 7MB 크기의 개발 도구",
     "steps": [
@@ -5573,6 +5598,31 @@
     "usage": "설치 이후 실행 방법은 제공된 자료에서 확인되지 않았습니다. .env에 API 키를 넣는 것까지가 확인된 첫 단계입니다.",
     "usageCommand": "",
     "source": "https://github.com/devagrawal09/jev-review/blob/main/README.md"
+  },
+  "devbrother2024/paseo-coordinator-board": {
+    "summary": "Paseo에서 여러 프로젝트의 세션과 내 결정 사항을 한 보드로 보는 플러그인이에요.",
+    "steps": [
+      {
+        "icon": "🧑‍💻",
+        "label": "프로젝트 고르기",
+        "text": "관리할 프로젝트를 고르면 기존 세션이 보드에 나타나요."
+      },
+      {
+        "icon": "📋",
+        "label": "보드로 모으기",
+        "text": "코디네이터가 세션별 진행과 답이 필요한 항목을 한곳에 모아 줘요."
+      },
+      {
+        "icon": "✅",
+        "label": "결정하고 답하기",
+        "text": "내 결정 카드에서 작업 세션에 답하거나 작업 순서 조정을 요청해요."
+      }
+    ],
+    "install": "Paseo 0.16.2 이상이 필요해요. 앱의 Settings → Plugins에서 Enable plugins를 켜고, Plugin source에 devbrother2024/coordinator-board를 붙여 넣은 뒤 Install plugin을 누르세요. 터미널로도 설치할 수 있어요.",
+    "installCommand": "paseo plugin install devbrother2024/coordinator-board\npaseo plugin ls coordinator-board",
+    "usage": "상태가 running이면 사이드바에서 세션별 코디네이터 보드를 열고 프로젝트를 고르세요. 추천 설정으로 시작을 눌러 코디네이터를 만든 뒤 다이제스트 요청을 누르면 답변이 필요한 항목을 볼 수 있어요.",
+    "usageCommand": "",
+    "source": "https://github.com/devbrother2024/paseo-coordinator-board/blob/main/README.md"
   },
   "devbrother2024/skills": {
     "summary": "요구사항 정리·PR 리뷰 반영 등 검증된 에이전트 스킬 모음",
