@@ -199,6 +199,31 @@
     "usageCommand": "",
     "source": "https://github.com/567-labs/instructor/blob/main/README.md"
   },
+  "a2ui-project/a2ui": {
+    "summary": "AI 에이전트가 글에 버튼과 카드 같은 화면 요소도 함께 보낼 수 있게 하는 도구예요.",
+    "steps": [
+      {
+        "icon": "💬",
+        "label": "에이전트에게 요청",
+        "text": "사용자가 에이전트에게 여행 계획 같은 일을 부탁합니다."
+      },
+      {
+        "icon": "🧩",
+        "label": "화면 데이터 전송",
+        "text": "에이전트가 글과 함께 화면 모양을 표현한 데이터를 앱에 보냅니다."
+      },
+      {
+        "icon": "✈️",
+        "label": "앱 위젯으로 표시",
+        "text": "앱이 그 데이터를 받아 항공편 카드 같은 위젯으로 그려 보여 줍니다."
+      }
+    ],
+    "install": "Python 3.11 이상, 웹용 Node 20 이상, 모바일용 Flutter 3.38 이상이 필요합니다. 공식 예제인 Travel A2UI 저장소를 내려받은 뒤 quickstart 스크립트를 실행하면 의존성 설치와 웹·모바일 클라이언트 시작이 한 번에 됩니다.",
+    "installCommand": "git clone https://github.com/a2ui-project/labs\ncd labs/samples/travel-a2ui\n./scripts/quickstart.sh both",
+    "usage": "브라우저에서 http://127.0.0.1:8080 을 열어 보세요. API 키 없이도 미리 준비된 여행 예시와 항공편 카드가 보입니다. 실제 대화를 하려면 샘플이 요청할 때 Gemini 키를 넣으면 됩니다.",
+    "usageCommand": "",
+    "source": "https://a2ui.org/quickstart/step-by-step/"
+  },
   "aaronroef/claude-code-patterns": {
     "summary": "Claude Code를 쓸수록 똑똑해지게 만드는 검증된 패턴 모음",
     "steps": [
@@ -15623,6 +15648,31 @@
     "usage": "사용법은 제공된 자료에서 확인되지 않았습니다. 먼저 plugins 폴더의 예제 구성을 살펴보세요.",
     "usageCommand": "",
     "source": "https://github.com/openai/plugins/blob/main/README.md"
+  },
+  "openai/sign-in-with-chatgpt-devkit": {
+    "summary": "내 컴퓨터에서 돌아가는 오픈소스 앱에 ChatGPT 로그인을 연결하는 개발 도구예요.",
+    "steps": [
+      {
+        "icon": "🔑",
+        "label": "ChatGPT로 로그인",
+        "text": "사용자가 앱에서 자기 ChatGPT 계정으로 로그인하고 허락을 줍니다."
+      },
+      {
+        "icon": "🧰",
+        "label": "개발 도구가 연결",
+        "text": "로컬 Node.js의 @siwc/local은 로그인과 API 요청을 맡고, @siwc/react는 앱의 로그인 화면을 구성합니다. 이용 자격이 있고 동의한 사용자는 별도 API 키 없이 자신의 ChatGPT 요금제로 앱의 AI 기능을 쓸 수 있어요."
+      },
+      {
+        "icon": "📋",
+        "label": "붙여넣기 결과 완성",
+        "text": "예제 앱 Paste Perfect가 복사한 글을 골라 둔 형식으로 바꿔 다른 앱에 붙여 줍니다."
+      }
+    ],
+    "install": "macOS 예제 앱인 Paste Perfect를 실행하려면 macOS 14 이상, Node.js 22.12 이상, Xcode Command Line Tools가 필요합니다. 저장소를 복제한 뒤 폴더로 들어가 패키지를 설치하고 빌드합니다.",
+    "installCommand": "git clone https://github.com/openai/sign-in-with-chatgpt-devkit.git\ncd sign-in-with-chatgpt-devkit\nnpm ci\nnpm run build",
+    "usage": "예제 앱을 실행한 뒤 대시보드에서 ChatGPT로 로그인하세요. 네이티브 붙여넣기를 켜고 네이티브 도우미에 손쉬운 사용 권한을 주세요. 글을 복사하고 다른 앱의 입력칸에서 ⌘⇧Space를 누른 뒤, 8초 안에 우클릭해 형식을 고르면 됩니다.",
+    "usageCommand": "npm start",
+    "source": "https://github.com/openai/sign-in-with-chatgpt-devkit/blob/main/README.md"
   },
   "openclaw/openclaw": {
     "summary": "내 컴퓨터에서 돌며 여러 메신저로 대화하는 오픈소스 AI 비서입니다.",
