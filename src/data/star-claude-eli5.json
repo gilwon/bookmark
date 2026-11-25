@@ -1299,6 +1299,31 @@
     "usageCommand": "",
     "source": "https://github.com/Anil-matcha/suparagent/blob/main/README.md"
   },
+  "anil-matcha/uncensored-ai-api": {
+    "summary": "Muapi의 언어 모델에 질문을 보내고 답을 받는 방법을 모은 안내서",
+    "steps": [
+      {
+        "icon": "🔑",
+        "label": "API 키 준비",
+        "text": "Muapi에서 API 키를 만들고 질문 글을 보냅니다."
+      },
+      {
+        "icon": "⏳",
+        "label": "요청 접수 후 대기",
+        "text": "서버가 요청 번호를 돌려주고, 번호로 결과를 확인합니다."
+      },
+      {
+        "icon": "💬",
+        "label": "답변 글 받기",
+        "text": "모델이 쓴 답변을 받아 내 프로그램에서 씁니다."
+      }
+    ],
+    "install": "Muapi 서버를 직접 설치할 필요는 없어요. Muapi에서 발급받은 API 키를 터미널 환경변수 MUAPI_API_KEY에 넣으세요. cURL로 요청하거나 Python 3.10 이상 또는 Node.js 18 이상에서 예제를 실행할 수 있어요.",
+    "installCommand": "export MUAPI_API_KEY=\"your_muapi_api_key\"",
+    "usage": "공식 README의 빠른 시작 예제로 모놀리스와 마이크로서비스의 차이를 물어보세요. 응답에 나온 요청 번호(request_id)를 결과 조회 주소에 넣고 완료된 답변을 확인하세요.",
+    "usageCommand": "",
+    "source": "https://github.com/Anil-matcha/Uncensored-AI-API/blob/main/README.md"
+  },
   "anomalyco/opencode": {
     "summary": "명령어로 설치해 쓰는 오픈소스 AI 코딩 에이전트",
     "steps": [
@@ -8948,6 +8973,31 @@
     "usage": "빠른 시작 가이드대로 설정한 뒤 웹 화면에서 서버의 사용량 기록을 확인하고 알림을 하나 설정해 보세요.",
     "usageCommand": "",
     "source": "https://github.com/henrygd/beszel/blob/main/readme.md"
+  },
+  "heomin86/huttak": {
+    "summary": "웹페이지를 내 기기 안에서 번역해 주는 한국어용 Chrome 확장",
+    "steps": [
+      {
+        "icon": "🌐",
+        "label": "웹페이지 열기",
+        "text": "번역하고 싶은 http나 https 페이지를 Chrome에서 엽니다."
+      },
+      {
+        "icon": "🧠",
+        "label": "기기 안에서 번역",
+        "text": "브라우저 안의 PLaMo 3 Translate가 글을 번역합니다."
+      },
+      {
+        "icon": "🔒",
+        "label": "밖으로 안 나가요",
+        "text": "페이지 글과 번역 결과는 개발자나 번역 서버로 보내지 않습니다."
+      }
+    ],
+    "install": "Chrome 116 이상, Node.js 24, pnpm 12가 필요하고 번역 런타임을 처음 한 번 만들 때 Docker도 필요합니다. 아직 Chrome 웹 스토어에는 없어서, 직접 빌드한 뒤 chrome://extensions에서 개발자 모드를 켜고 압축해제된 확장 프로그램으로 .output/chrome-mv3 폴더를 불러옵니다.",
+    "installCommand": "pnpm install\npnpm build:wllama\npnpm verify:wllama\npnpm build",
+    "usage": "Chrome 도구 모음에서 Huttak 아이콘을 누르고 ‘라이선스에 동의하고 시작’을 선택하세요. 기본 번역 모델(573MB)을 처음 한 번 받습니다. 준비되면 영어 웹페이지에서 ‘이 페이지 번역’ 또는 ‘게시글만 번역’을 누르세요. 같은 버튼을 다시 누르면 원문으로 돌아갑니다.",
+    "usageCommand": "",
+    "source": "https://github.com/heomin86/huttak/blob/main/README.md"
   },
   "heoooooon/lazy-starter-kit": {
     "summary": "명령 한 줄로 Claude Code와 Codex 개발 환경을 설치합니다.",
