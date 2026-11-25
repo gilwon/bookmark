@@ -118,6 +118,58 @@
     "sourceUrl": "https://sdk-kim-builds.com/guides/ai-writing-proof-version-history/"
   },
   {
+    "slug": "craft-anything-clone-any-app",
+    "title": "Craft Anything — 아무 앱이나 똑같이 다시 만드는 클로드 코드 도구 (설치·첫 실행)",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-25T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/craft-anything-clone-any-app/"
+  },
+  {
+    "slug": "chrome-devtools-mcp-claude-eyes",
+    "title": "chrome-devtools-mcp — 클로드에게 크롬 눈 달아주기 (설정 한 줄 + 첫 프롬프트)",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/chrome-devtools-mcp-claude-eyes/"
+  },
+  {
+    "slug": "app-store-compliance-pre-submit-check",
+    "title": "앱스토어 제출 전 검사 — 리젝 사유 미리 잡고 클로드로 고치기",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/app-store-compliance-pre-submit-check/"
+  },
+  {
+    "slug": "github-code-recap-2026",
+    "title": "2026 코드 회고: 깃허브 아이디로 올해 코딩 결산 무료로 뽑기",
+    "category": "AI 코딩",
+    "tool": "Claude",
+    "tags": [
+      "깃허브",
+      "코드 회고",
+      "클로드",
+      "AI 코딩",
+      "연말 결산",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/github-code-recap-2026/"
+  },
+  {
     "slug": "minimind-600won-own-gpt",
     "title": "minimind — 600원으로 나만의 GPT 만드는 법 (맥에서 바로 돌려보기 + 훈련 순서)",
     "category": "개발",

@@ -16,9 +16,9 @@ const FORBIDDEN_BODY_SNIPPETS = [
   "fbclid",
 ];
 
-test("원본 5페이지의 가이드 124건은 고유한 출처와 유효한 메타데이터를 가진다", () => {
+test("원본 5페이지의 가이드 128건은 고유한 출처와 유효한 메타데이터를 가진다", () => {
   const guides = listSdkGuides();
-  assert.equal(guides.length, 124);
+  assert.equal(guides.length, 128);
   assert.equal(new Set(guides.map((guide) => guide.slug)).size, guides.length);
   assert.equal(new Set(guides.map((guide) => guide.sourceUrl)).size, guides.length);
   for (const guide of guides) {
@@ -82,8 +82,18 @@ test("신규 및 기존 가이드의 원문 제목과 본문 문장을 읽을 �
   const guides = listSdkGuides();
   assert.equal(guides[0]?.slug, "skillspector-skill-security-check");
   assert.equal(guides[1]?.slug, "daily-ai-approval-routine");
-  assert.equal(guides[22]?.slug, "claude-code-beginner-roadmap");
-  assert.equal(guides[23]?.slug, "prompt-pyramid-4-steps-template");
+  assert.deepEqual(guides.slice(6, 12).map((guide) => guide.slug), [
+    "ai-writing-proof-version-history",
+    "craft-anything-clone-any-app",
+    "chrome-devtools-mcp-claude-eyes",
+    "app-store-compliance-pre-submit-check",
+    "github-code-recap-2026",
+    "minimind-600won-own-gpt",
+  ]);
+  assert.equal(guides[26]?.slug, "claude-code-beginner-roadmap");
+  assert.equal(guides[27]?.slug, "prompt-pyramid-4-steps-template");
+  assert.equal(getSdkGuide("app-store-compliance-pre-submit-check")?.title, "앱스토어 제출 전 검사 — 리젝 사유 미리 잡고 클로드로 고치기");
+  assert.equal(getSdkGuideBody("app-store-compliance-pre-submit-check")?.includes("출시 순서 정리"), true);
   assert.equal(getSdkGuide("daily-ai-approval-routine")?.title, "AI 자동화, 매일 점검하는 판단 순서 5단계");
   assert.equal(getSdkGuideBody("daily-ai-approval-routine")?.includes("577건"), true);
   assert.equal(
