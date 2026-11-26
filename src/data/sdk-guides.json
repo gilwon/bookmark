@@ -32,6 +32,22 @@
     "sourceUrl": "https://sdk-kim-builds.com/guides/daily-ai-approval-routine/"
   },
   {
+    "slug": "claude-code-best-practices-3-settings",
+    "title": "앤트로픽 개발자가 알려준 클로드 코드 설정 3가지: 설명서 점검, .env 금지와 샌드박스, 테스트 훅",
+    "category": "Claude Code",
+    "tool": "Claude Code",
+    "tags": [
+      "클로드 코드",
+      "Claude Code",
+      "샌드박스",
+      "훅",
+      "CLAUDE.md",
+      "prompt-audit"
+    ],
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-code-best-practices-3-settings/"
+  },
+  {
     "slug": "fake-profit-proof-checklist",
     "title": "가짜 수익 인증 거르는 체크리스트: 수익 인증 영상에서 멈춰 볼 네 군데",
     "category": "AI 활용",
@@ -982,6 +998,18 @@
     ],
     "publishedAt": "2026-10-25T00:00:00.000Z",
     "sourceUrl": "https://sdk-kim-builds.com/guides/claude-opus-video-prompts-703/"
+  },
+  {
+    "slug": "apple-design-claude-skill",
+    "title": "apple-design — 애플 디자인 원칙 17개로 AI 웹사이트 다듬는 무료 스킬",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/apple-design-claude-skill/"
   },
   {
     "slug": "text-to-cad-design-by-talking",
