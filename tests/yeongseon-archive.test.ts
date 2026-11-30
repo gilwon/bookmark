@@ -1,4 +1,4 @@
-// 신영선 자료 아카이브 432건의 개수, 검색, 24편 단위를 검증한다.
+// 신영선 자료 아카이브 457건의 개수, 검색, 24편 단위를 검증한다.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -16,18 +16,20 @@ import {
   visibleCount,
 } from "../src/lib/yeongseon-archive";
 
-test("자료 432건은 고유한 id와 첫·끝 항목, 출처·과정 수를 가진다", () => {
+test("자료 457건은 고유한 id와 첫·끝 항목, 출처·과정 수를 가진다", () => {
   const items = listYeongseonArchive();
-  assert.equal(items.length, 432);
-  assert.equal(new Set(items.map((item) => item.id)).size, 432);
-  assert.equal(items[0]?.id, "415d86104de281f99da2d02655b49c2b");
-  assert.equal(items[0]?.title, "이거 모르면 클로드 코드 쓰지 마세요 — 플러그인 활용 4가지");
-  assert.equal(items[431]?.id, "1a9d86104de281ae8525c34501d2d500");
-  assert.equal(items[431]?.title, "멍청한 GPT, 5초만에 천재로 만드는 방법");
-  assert.equal(items[431]?.publishedAt, "2025-03-01");
-  assert.equal(items.filter((item) => item.source === "신영선").length, 322);
+  assert.equal(items.length, 457);
+  assert.equal(new Set(items.map((item) => item.id)).size, items.length);
+  assert.equal(items[0]?.id, "426d86104de281a69006d8f47adcb5dc");
+  assert.equal(items[0]?.title, "클로드 영상 효과 20개");
+  assert.equal(items[25]?.id, "415d86104de281f99da2d02655b49c2b");
+  assert.equal(items[25]?.title, "이거 모르면 클로드 코드 쓰지 마세요 — 플러그인 활용 4가지");
+  assert.equal(items.at(-1)?.id, "1a9d86104de281ae8525c34501d2d500");
+  assert.equal(items.at(-1)?.title, "멍청한 GPT, 5초만에 천재로 만드는 방법");
+  assert.equal(items.at(-1)?.publishedAt, "2025-03-01");
+  assert.equal(items.filter((item) => item.source === "신영선").length, 347);
   assert.equal(items.filter((item) => item.source === "에이나우").length, 110);
-  assert.equal(items.filter((item) => item.level === "기본 과정").length, 390);
+  assert.equal(items.filter((item) => item.level === "기본 과정").length, 415);
   assert.equal(items.filter((item) => item.level === "심화 과정").length, 42);
   assert.equal(articleUrl(items[0].id), `https://yeongseon.kr/archive/${items[0].id}.html`);
   const copy = listYeongseonArchive();
@@ -72,8 +74,8 @@ test("출처·주제·검색어로 거르고 보이는 편수는 24 단위로 �
   assert.deepEqual(
     sources.map((option) => [option.name, option.count]),
     [
-      ["", 432],
-      ["신영선", 322],
+      ["", 457],
+      ["신영선", 347],
       ["에이나우", 110],
     ]
   );
@@ -183,7 +185,7 @@ test("본문 정화는 표·코드·영상만 남기고 안내와 홍보를 뺀�
   }
 });
 
-test("저장된 본문 432편은 목록 순서와 같고 금지 조각이 없다", () => {
+test("저장된 본문 457편은 목록 순서와 같고 금지 조각이 없다", () => {
   const items = listYeongseonArchive();
   const raw = fs.readFileSync(path.join(process.cwd(), "src/data/yeongseon-archive-bodies.json"), "utf8");
   const bodies = JSON.parse(raw) as Record<string, string>;
