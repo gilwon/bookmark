@@ -6,6 +6,7 @@ import { getShimGuide, listShimGuides } from "../src/lib/shim-guides-catalog";
 import { filterShimGuides } from "../src/lib/shim-guides";
 
 const SYNCED_SLUGS = [
+  "plan",
   "honest",
   "secretcode",
   "phonebox",
@@ -101,9 +102,9 @@ const FORBIDDEN_BODY_SNIPPETS = [
   "og-weekend.png",
 ];
 
-test("자료 101건은 사이트 순서와 고유한 주소, 정해진 키만 가진다", () => {
+test("자료 102건은 사이트 순서와 고유한 주소, 정해진 키만 가진다", () => {
   const guides = listShimGuides();
-  assert.equal(guides.length, 101);
+  assert.equal(guides.length, 102);
   assert.equal(new Set(guides.map((guide) => guide.slug)).size, guides.length);
   assert.equal(new Set(guides.map((guide) => guide.sourceUrl)).size, guides.length);
   guides.forEach((guide, index) => {
@@ -113,6 +114,8 @@ test("자료 101건은 사이트 순서와 고유한 주소, 정해진 키만 �
   });
   const firstSlugs = [...SYNCED_SLUGS, ...NEW_SLUGS, ...ADDED_SLUGS, "rea"];
   assert.deepEqual(guides.slice(0, firstSlugs.length).map((guide) => guide.slug), firstSlugs);
+  assert.equal(getShimGuide("plan")?.episode, "168편");
+  assert.equal(getShimGuide("plan")?.title, "클로드 플랜 모드 제대로 쓰는 비법");
   assert.equal(getShimGuide("gamestudio")?.episode, "95편");
   assert.equal(getShimGuide("gamestudio")?.title, "게임 만드는 깃허브 5개 한 장 정리");
   assert.equal(getShimGuide("ruflo")?.episode, "80편");
