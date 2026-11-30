@@ -10,7 +10,7 @@ const guidesPath = resolve(root, "src/data/trendcore-lab.json");
 const bodiesPath = resolve(root, "src/data/trendcore-lab-bodies.json");
 const ORIGIN = "https://www.trendcore.co.kr";
 const LAB_URL = `${ORIGIN}/lab`;
-const EXPECTED_COUNT = 79;
+const EXPECTED_COUNT = 83;
 const CATEGORY_WORDS = new Set(["정보", "꿀팁", "기초첫걸음", "가이드"]);
 const DATE_PATTERN = /(\d{1,2})월\s*(\d{1,2})일/;
 

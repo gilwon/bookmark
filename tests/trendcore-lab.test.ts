@@ -1,4 +1,4 @@
-// 트렌드코어 스킬공유자료실 79건의 정렬, 본문, 메뉴 위치를 검증한다.
+// 트렌드코어 스킬공유자료실의 정렬, 본문, 메뉴 위치를 검증한다.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -6,15 +6,18 @@ import test from "node:test";
 import { getTrendcoreLabBody } from "../src/lib/trendcore-lab-body";
 import { filterTrendcoreLab, getTrendcoreLab, listTrendcoreLab } from "../src/lib/trendcore-lab";
 
-test("자료 79건은 고유한 슬러그와 출처를 가지고 첫 카드가 first-steps다", () => {
+test("자료 83건은 고유한 슬러그와 출처를 가지고 원본의 첫 카드 순서를 지킨다", () => {
   const items = listTrendcoreLab();
-  assert.equal(items.length, 79);
-  assert.equal(new Set(items.map((item) => item.slug)).size, 79);
-  assert.equal(new Set(items.map((item) => item.sourceUrl)).size, 79);
+  assert.equal(items.length, 83);
+  assert.equal(new Set(items.map((item) => item.slug)).size, items.length);
+  assert.equal(new Set(items.map((item) => item.sourceUrl)).size, items.length);
   for (const slug of ["079", "078", "077", "076", "075"]) {
     assert.equal(items.some((item) => item.slug === slug), true, slug);
   }
-  assert.equal(items[0]?.slug, "first-steps");
+  assert.deepEqual(
+    items.slice(0, 7).map((item) => item.slug),
+    ["first-steps", "058", "083", "082", "081", "080", "079"]
+  );
   const copy = listTrendcoreLab();
   assert.notEqual(copy, items);
 });
@@ -57,7 +60,16 @@ test("최신순은 날짜를 내림차순으로 두고 같은 날에는 074가 0
   assert.ok(newest.findIndex((item) => item.slug === "074") < newest.findIndex((item) => item.slug === "073"));
   assert.equal(filterTrendcoreLab(items, { query: "아스트라" }).some((item) => item.slug === "i005"), true);
   assert.equal(filterTrendcoreLab(items, { query: "엘리펀트" }).some((item) => item.slug === "079"), true);
-  assert.equal(filterTrendcoreLab(items, { query: "   " }).length, 79);
+  assert.equal(filterTrendcoreLab(items, { query: "   " }).length, items.length);
+});
+
+test("한글 파일 가이드의 제목과 발행일을 읽고 새 글 네 건의 본문을 제공한다", () => {
+  const guide = getTrendcoreLab("083");
+  assert.equal(guide?.title, "한글 파일, 클로드가 읽고 채워요");
+  assert.equal(guide?.publishedAt, "2026-11-20T00:00:00.000Z");
+  for (const slug of ["083", "082", "081", "080"]) {
+    assert.ok(getTrendcoreLabBody(slug)?.trim(), slug);
+  }
 });
 
 test("074, first-steps, i005 본문은 절대 주소와 기본 프롬프트를 남기고 오픈카카오는 빼다", () => {
