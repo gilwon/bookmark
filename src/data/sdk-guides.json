@@ -32,6 +32,85 @@
     "sourceUrl": "https://sdk-kim-builds.com/guides/daily-ai-approval-routine/"
   },
   {
+    "slug": "claude-video-skills-5",
+    "title": "클로드 영상 스킬 5개 — 설치법과 첫 프롬프트",
+    "category": "AI 활용",
+    "tool": "Claude Code",
+    "tags": [
+      "영상 스킬 5개",
+      "클로드 스킬",
+      "HyperFrames",
+      "onetake",
+      "Lemo-Opuscar",
+      "Claude Code",
+      "영상 제작"
+    ],
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-video-skills-5/"
+  },
+  {
+    "slug": "claude-trial-reels-auto-publish",
+    "title": "클로드로 트라이얼 릴스 자동 게시하는 법",
+    "category": "업무 자동화",
+    "tool": "Claude",
+    "tags": [
+      "트라이얼 릴스",
+      "인스타그램",
+      "릴스",
+      "자동 게시",
+      "Claude",
+      "에이전트"
+    ],
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-trial-reels-auto-publish/"
+  },
+  {
+    "slug": "claude-code-plugins-30-links",
+    "title": "클로드 플러그인 30개 링크 전부 모음, 저장소 주소와 설치 명령",
+    "category": "AI 도구",
+    "tool": "Claude",
+    "tags": [
+      "플러그인 30",
+      "클로드 코드",
+      "Claude Code",
+      "플러그인",
+      "에이전트 스킬",
+      "AI 코딩",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/claude-code-plugins-30-links/"
+  },
+  {
+    "slug": "founder-skill-ai-buyer-panel",
+    "title": "founder-skill — 실제 고객 없이 AI 손님 100명으로 아이디어 검증하기",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/founder-skill-ai-buyer-panel/"
+  },
+  {
+    "slug": "ebs-ai-isop-free-ai-guide",
+    "title": "EBS AI이솦 사용법 — 챗GPT·제미나이·클로드 무료로 쓰기",
+    "category": "AI 활용",
+    "tool": "ChatGPT",
+    "tags": [
+      "AI이솦",
+      "EBS",
+      "챗GPT",
+      "클로드",
+      "제미나이",
+      "무료 AI",
+      "ChatGPT"
+    ],
+    "publishedAt": "2026-11-29T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/ebs-ai-isop-free-ai-guide/"
+  },
+  {
     "slug": "claude-code-best-practices-3-settings",
     "title": "앤트로픽 개발자가 알려준 클로드 코드 설정 3가지: 설명서 점검, .env 금지와 샌드박스, 테스트 훅",
     "category": "Claude Code",
@@ -81,6 +160,18 @@
     ],
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "sourceUrl": "https://sdk-kim-builds.com/guides/unslop-claude-design-skill/"
+  },
+  {
+    "slug": "openjarvis-free-morning-jarvis",
+    "title": "OpenJarvis — 0원으로 만드는 나만의 아침 브리핑 자비스",
+    "category": "개발",
+    "tool": "Claude",
+    "tags": [
+      "AI",
+      "Claude"
+    ],
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "sourceUrl": "https://sdk-kim-builds.com/guides/openjarvis-free-morning-jarvis/"
   },
   {
     "slug": "agent-maintenance-manual-template",

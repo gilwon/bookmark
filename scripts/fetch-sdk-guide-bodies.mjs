@@ -193,8 +193,8 @@ async function fetchHtml(url) {
 
 async function main() {
   const guides = JSON.parse(readFileSync(guidesPath, "utf8"));
-  if (!Array.isArray(guides) || guides.length !== 130) {
-    throw new Error(`가이드 목록이 130건이 아닙니다.`);
+  if (!Array.isArray(guides) || guides.length !== 136) {
+    throw new Error(`가이드 목록이 136건이 아닙니다.`);
   }
   const bodies = {};
   const failures = [];
