@@ -20,7 +20,7 @@
     ],
     "install": "설치 단계 중 파이썬 의존성 설치만 공식 문서에서 확인되고, 전체 설치 순서는 확인되지 않아요. 명령은 적지 않았어요. 반드시 소유했거나 서면 허가를 받은 대상에만 사용해야 해요.",
     "installCommand": "",
-    "usage": "설치 뒤 첫 사용 절차는 공식 문서에서 구체적으로 확인되지 않았어요. 허가받은 자기 환경에서 점검 범위를 먼저 정한 뒤 시작하세요.",
+    "usage": "설치 뒤 첫 사용 절차는 구체적으로 확인되지 않았어요. 허가받은 자기 환경에서 점검 범위를 먼저 정한 뒤 시작하세요.",
     "usageCommand": "",
     "source": "https://github.com/0x4m4/hexstrike-ai/blob/master/README.md"
   },
@@ -45,7 +45,7 @@
     ],
     "install": "Python 3.10 이상이 필요해요. 가상환경을 만들고 패키지를 설치해요. 자동 게시는 계정 제한이나 정지로 이어질 수 있으니 첫 게시 전에 README 경고를 꼭 읽으세요.",
     "installCommand": "python3 -m venv .venv\nsource .venv/bin/activate\npip install -e .",
-    "usage": "설치 이후 첫 사용 절차는 공식 문서에서 확인되지 않았어요. 저장 기능을 쓰기 전에 계정 제한 경고부터 읽으세요.",
+    "usage": "설치 이후 첫 사용 절차는 확인되지 않았어요. 저장 기능을 쓰기 전에 계정 제한 경고부터 읽으세요.",
     "usageCommand": "",
     "source": "https://github.com/0x8905/naver-blog-automation/blob/main/README.md"
   },
@@ -93,9 +93,9 @@
         "text": "필요한 만큼의 성능만 써서 쿼터 낭비를 줄이는 것이 목표예요."
       }
     ],
-    "install": "macOS의 Codex 데스크톱, Node.js 22.19 이상, Python 3.11 이상, Jev용 TypeSafe API 키가 필요해요. 키는 서버 환경에 설정해야 해요. 설치 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "macOS의 Codex 데스크톱, Node.js 22.19 이상, Python 3.11 이상, Jev용 TypeSafe API 키가 필요해요. 키는 서버 환경에 설정해야 해요. 설치 명령은 확인되지 않았어요.",
     "installCommand": "",
-    "usage": "설치 이후 처음 해볼 일은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/0xNatoshi/jev-codex-router/blob/main/README.md"
   },
@@ -293,9 +293,9 @@
         "text": "HTML+Tailwind, React, Vue 같은 스택의 코드가 나옵니다."
       }
     ],
-    "install": "호스팅 버전은 설치가 필요 없습니다. 로컬 실행은 API 키와 React/Vite 프론트엔드, FastAPI 백엔드 설정이 필요하며, 공식 문서에서 전체 설치 명령은 확인되지 않았습니다.",
+    "install": "호스팅 버전은 설치가 필요 없습니다. 로컬 실행은 API 키와 React/Vite 프론트엔드, FastAPI 백엔드 설정이 필요하며, 전체 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "호스팅 앱을 열고 스크린샷 하나를 넣어 코드를 생성해 봅니다. 로컬 실행 후의 구체적인 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "호스팅 앱을 열고 스크린샷 하나를 넣어 코드를 생성해 봅니다. 로컬 실행 후의 구체적인 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/abi/screenshot-to-code/blob/main/README.md"
   },
@@ -320,7 +320,7 @@
     ],
     "install": "macOS 26 이상의 Apple silicon 맥이 필요해요. Homebrew로 설치하거나 Releases의 DMG를 받아 Tinycast.app을 응용 프로그램 폴더로 옮겨요.",
     "installCommand": "brew install --cask tinycast",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/abue-ammar/tinycast/blob/main/README.md"
   },
@@ -420,7 +420,7 @@
     ],
     "install": "Node.js 18 이상이 필요하고, Claude 플러그인 설정에는 Git과 Claude Code 2.1 이상도 필요해요. 공식 저장소와 공식 npm 패키지로만 설치하라고 경고하고 있어요.",
     "installCommand": "npx ecc-universal@2.2.3 setup",
-    "usage": "공식 문서에는 설치 이후 처음 해볼 일이 나오지 않아 확인되지 않았어요.",
+    "usage": "설치 이후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/affaan-m/ECC/blob/main/README.md"
   },
@@ -470,7 +470,7 @@
     ],
     "install": "맥에서는 명령줄 도구와 git이 필요해요. 설치 프로그램은 sudo 없이 홈 폴더의 격리된 실행 환경에 설치해요. 미리보기 단계라 호스트 등록은 아직 완성되지 않았어요.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/agentlas-ai/Agentlas-OS/main/scripts/install-all-runtimes.sh | bash",
-    "usage": "설치 후에는 호스트 상태를 먼저 점검하라고 안내돼 있어요. 그 밖의 첫 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 후에는 호스트 상태를 먼저 점검하라고 안내돼 있어요. 그 밖의 첫 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/agentlas-ai/Agentlas-OS/blob/main/README.md"
   },
@@ -620,7 +620,7 @@
     ],
     "install": "Python 3.9 이상과 uv가 필요해요. 일부 스킬은 API 키가 필요하고, 스킬 폴더를 사용하는 도구의 스킬 폴더에 복사해서 설치해요.",
     "installCommand": "cp -r claude-trading-skills/skills/* ~/.claude/skills/",
-    "usage": "복사한 뒤 트레이딩 관련 작업을 요청하면 에이전트가 스킬을 자동으로 찾아 써요. 구체적인 예시 요청은 공식 문서에서 확인되지 않았어요.",
+    "usage": "복사한 뒤 트레이딩 관련 작업을 요청하면 에이전트가 스킬을 자동으로 찾아 써요. 구체적인 예시 요청은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/agiprolabs/claude-trading-skills/blob/main/README.md"
   },
@@ -818,7 +818,7 @@
         "text": "자기소개서와 면접 준비 자료를 받아요."
       }
     ],
-    "install": "Claude Code가 필요하고, 저장소를 포크해서 시작해요. 구체적인 설치 절차와 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "Claude Code가 필요하고, 저장소를 포크해서 시작해요. 구체적인 설치 절차와 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "공식 문서에는 영상 안내와 /apply 항목이 언급될 뿐 구체적인 사용 순서는 확인되지 않았어요.",
     "usageCommand": "",
@@ -1193,9 +1193,9 @@
         "text": "다크 모드에도 맞는 인터페이스가 만들어져요."
       }
     ],
-    "install": "공식 문서에서 설치 방법은 확인되지 않았어요. 공식 사이트에서 컴포넌트와 미리보기를 볼 수 있어요. 라이선스상 재배포나 판매는 금지돼요.",
+    "install": "설치 방법은 확인되지 않았어요. 공식 사이트에서 컴포넌트와 미리보기를 볼 수 있어요. 라이선스상 재배포나 판매는 금지돼요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았어요. 공식 사이트에서 마음에 드는 컴포넌트의 미리보기부터 살펴보세요.",
+    "usage": "사용법은 확인되지 않았어요. 공식 사이트에서 마음에 드는 컴포넌트의 미리보기부터 살펴보세요.",
     "usageCommand": "",
     "source": "https://github.com/AmanShakya0018/forgeui/blob/main/README.md"
   },
@@ -1243,7 +1243,7 @@
         "text": "클라우드나 로컬 모델이 처리한 결과를 확인합니다."
       }
     ],
-    "install": "앱을 만들려는 개발자는 npm으로 Harness SDK를 설치합니다. 데스크톱 앱을 소스로 실행하려면 Python 3.10 이상과 Node 20 이상이 필요합니다. 나머지 단계는 공식 문서에서 확인되지 않았습니다.",
+    "install": "앱을 만들려는 개발자는 npm으로 Harness SDK를 설치합니다. 데스크톱 앱을 소스로 실행하려면 Python 3.10 이상과 Node 20 이상이 필요합니다. 나머지 단계는 확인되지 않았습니다.",
     "installCommand": "npm install @openworkerai/harness-sdk",
     "usage": "설치 후 첫 사용 예시는 확인되지 않았습니다. SDK는 저장소의 harness/README.md를 읽어 보세요.",
     "usageCommand": "",
@@ -1370,7 +1370,7 @@
     ],
     "install": "설치 스크립트, npm, Homebrew 방법이 안내되어 있습니다. 아래 두 방법 중 하나로 설치할 수 있습니다.",
     "installCommand": "curl -fsSL https://opencode.ai/v2/install | bash\nnpm i -g @opencode/cli@latest",
-    "usage": "설치 이후 첫 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 이후 첫 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/anomalyco/opencode/blob/dev/README.md"
   },
@@ -1545,7 +1545,7 @@
     ],
     "install": "Claude Cowork 또는 Claude Code에서 쓰며, Cowork는 Claude Desktop 설치와 접근 권한이 필요합니다. 분야별 플러그인을 하나씩 설치합니다.",
     "installCommand": "/plugin install commercial-legal@claude-for-legal",
-    "usage": "Claude Code를 다시 시작하고 설치한 플러그인마다 설정 명령을 실행합니다. 설정 명령의 이름은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "Claude Code를 다시 시작하고 설치한 플러그인마다 설정 명령을 실행합니다. 설정 명령의 이름은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/anthropics/claude-for-legal/blob/main/README.md"
   },
@@ -1618,7 +1618,7 @@
         "text": "의존성을 설치하고 예제 앱을 실행해 확장합니다."
       }
     ],
-    "install": "Claude API 키가 필요하며 console.anthropic.com에서 가입해 받습니다. 저장소를 내려받아 원하는 예제 폴더로 이동한 뒤 의존성을 설치하는 순서입니다. 구체적인 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Claude API 키가 필요하며 console.anthropic.com에서 가입해 받습니다. 저장소를 내려받아 원하는 예제 폴더로 이동한 뒤 의존성을 설치하는 순서입니다. 구체적인 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "고객 지원 에이전트 예제 폴더로 들어가 그 폴더의 README 설정 안내대로 실행해 보세요.",
     "usageCommand": "",
@@ -1695,7 +1695,7 @@
     ],
     "install": "Claude 플러그인으로 설치해요. 먼저 핵심 스킬과 데이터 연결 도구가 든 금융 분석 플러그인을 설치하라고 안내돼요.",
     "installCommand": "claude plugin install financial-analysis@claude-for-financial-services",
-    "usage": "처음 해볼 일에 대한 구체적인 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "처음 해볼 일에 대한 구체적인 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/anthropics/financial-services/blob/main/README.md"
   },
@@ -1768,9 +1768,9 @@
         "text": "바꾸기 전후 점수를 비교해 대체해도 되는지 판단합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 참고용 구현이며 유지보수와 기여는 받지 않는다고 적혀 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. 참고용 구현이며 유지보수와 기여는 받지 않는다고 적혀 있습니다.",
     "installCommand": "",
-    "usage": "테스트는 API 키 없이 돌릴 수 있고 스크립트, 참조 루프, 예제의 오프라인 실행을 확인합니다. 그 외 첫 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "테스트는 API 키 없이 돌릴 수 있고 스크립트, 참조 루프, 예제의 오프라인 실행을 확인합니다. 그 외 첫 사용법은 확인되지 않았습니다.",
     "usageCommand": "python3 -m unittest discover tests",
     "source": "https://github.com/anthropics/single-agent-loop-kit/blob/release/README.md"
   },
@@ -1895,7 +1895,7 @@
     ],
     "install": "macOS·Windows·Linux 데스크톱 앱은 GitHub 릴리스에서 받습니다. iPhone은 App Store, Android 10 이상은 Play 스토어에서 받고, 직접 서버에 설치하는 방법도 문서로 안내합니다. 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "첫 사용 절차는 공식 문서에서 확인되지 않았습니다. 설치한 앱을 열어 문서 하나를 만들어 보는 것부터 시작하세요.",
+    "usage": "첫 사용 절차는 확인되지 않았습니다. 설치한 앱을 열어 문서 하나를 만들어 보는 것부터 시작하세요.",
     "usageCommand": "",
     "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/README.md"
   },
@@ -2068,7 +2068,7 @@
         "text": "위쪽 스위치로 밝은 화면과 어두운 화면을 바꿉니다."
       }
     ],
-    "install": "저장소에서 의존성을 설치하고 개발 서버를 실행합니다. 필요한 Node 버전은 공식 문서에서 확인되지 않았습니다.",
+    "install": "저장소에서 의존성을 설치하고 개발 서버를 실행합니다. 필요한 Node 버전은 확인되지 않았습니다.",
     "installCommand": "npm install\nnpm run dev",
     "usage": "더하기 버튼을 클릭하고, 누른 채 끌어 늘어났다 돌아오는 움직임을 확인합니다. 어두운 화면에서는 방울끼리 합쳐 보세요. 동작마다 소리가 나며 gooSfx.mute()로 끌 수 있습니다.",
     "usageCommand": "",
@@ -2543,7 +2543,7 @@
         "text": "모델 응답을 받고 사용 기록을 남깁니다."
       }
     ],
-    "install": "일반 사용자용 설치 방법은 공식 문서에서 확인할 수 없습니다. 기여자용 개발 환경에는 uv가 필요합니다.",
+    "install": "일반 사용자용 설치 방법은 확인할 수 없습니다. 기여자용 개발 환경에는 uv가 필요합니다.",
     "installCommand": "",
     "usage": "일반 사용법은 확인되지 않았습니다. 기여자라면 개발 의존성을 설치한 뒤 단위 테스트를 돌려 볼 수 있습니다.",
     "usageCommand": "",
@@ -2770,7 +2770,7 @@
     ],
     "install": "설치 방법은 확인되지 않았어요. GitHub 저장소의 README에서 책 소개를 읽을 수 있어요.",
     "installCommand": "",
-    "usage": "공식 문서에는 저장소 사용법이 확인되지 않았어요. 책 소개를 읽고 실습할 앱 프로젝트를 골라 보세요.",
+    "usage": "저장소 사용법이 확인되지 않았어요. 책 소개를 읽고 실습할 앱 프로젝트를 골라 보세요.",
     "usageCommand": "",
     "source": "https://github.com/bjpublic/flutter-app/blob/main/README.md"
   },
@@ -2793,7 +2793,7 @@
         "text": "봇이 끝났다고 하면 앱이 확인한 결과를 봅니다."
       }
     ],
-    "install": "공식 문서에는 설치 방법이 없고 About and install 링크만 있어 확인되지 않았습니다. API 키는 필요하지 않다고 적혀 있습니다.",
+    "install": "About and install 링크만 있어 설치 방법은 확인되지 않았습니다. API 키는 필요하지 않다고 적혀 있습니다.",
     "installCommand": "",
     "usage": "설정 마법사에서 이 컴퓨터에 로그인된 Claude Code, Codex, Grok 같은 에이전트를 골라 봇을 시작합니다.",
     "usageCommand": "",
@@ -2970,7 +2970,7 @@
     ],
     "install": "설치 스크립트를 실행하면 스킬이 홈 폴더에 설치되고 Claude Code와 Codex 폴더에도 연결돼요. Cursor나 Gemini CLI 같은 다른 에이전트도 쓸 수 있어요.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/braxtonROSE4/clone-any-website/main/install.sh | sh",
-    "usage": "설치 후 처음 해볼 일은 공식 문서에서 구체적으로 확인되지 않았어요. 설명에는 웹사이트 주소만 있으면 복제한다고 나와 있어요.",
+    "usage": "설치 후 처음 해볼 일은 구체적으로 확인되지 않았어요. 설명에는 웹사이트 주소만 있으면 복제한다고 나와 있어요.",
     "usageCommand": "",
     "source": "https://github.com/braxtonROSE4/clone-any-website/blob/main/README.md"
   },
@@ -3193,7 +3193,7 @@
         "text": "AI 티가 줄고 핵심이 잘 전달되는 글을 받아요."
       }
     ],
-    "install": "별도 설치 명령은 공식 문서에서 확인되지 않았어요. Claude Code나 Codex에서 이 프로젝트 폴더를 열고 새 작업을 시작해요.",
+    "install": "별도 설치 명령은 확인되지 않았어요. Claude Code나 Codex에서 이 프로젝트 폴더를 열고 새 작업을 시작해요.",
     "installCommand": "",
     "usage": "명령 대신 자연어로 요청해요. 예를 들어 파일을 내 취향에 맞게 윤문해 달라고 말하면 돼요.",
     "usageCommand": "이 파일을 내 취향에 맞게 윤문해줘",
@@ -3218,7 +3218,7 @@
         "text": "모은 정보를 엑셀 파일로 받습니다."
       }
     ],
-    "install": "Codex, ChatGPT Work 로컬, Claude Code에서 이 저장소를 열어 시작합니다. 구체적인 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Codex, ChatGPT Work 로컬, Claude Code에서 이 저장소를 열어 시작합니다. 구체적인 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "공식 API나 공개 데이터 포털처럼 논란 없는 영역부터 시작합니다. 에이전트에게 이 사이트에서 이런 정보를 모아 달라고 말합니다.",
     "usageCommand": "",
@@ -3270,7 +3270,7 @@
     ],
     "install": "Bun이 있으면 아래 명령으로 전역 설치합니다. Homebrew와 Nix 설치도 공식 문서에 나옵니다.",
     "installCommand": "bun install -g @oh-my-pi/pi-coding-agent",
-    "usage": "설치 후 처음 해볼 일은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/can1357/oh-my-pi/blob/main/README.md"
   },
@@ -3318,7 +3318,7 @@
         "text": "SQL 결과를 공유 가능한 대시보드로 보여 줘요."
       }
     ],
-    "install": "명령줄 도구를 설치하고, 에이전트가 Wren을 알도록 스킬을 추가해요. 공식 문서에서 파이썬 버전은 확인되지 않았어요.",
+    "install": "명령줄 도구를 설치하고, 에이전트가 Wren을 알도록 스킬을 추가해요. 파이썬 버전은 확인되지 않았어요.",
     "installCommand": "pip install wrenai\nnpx skills add Canner/WrenAI",
     "usage": "프로젝트 폴더에서 에이전트를 열고 내 Postgres 데이터베이스를 Wren으로 설정해 달라고 요청해 보세요.",
     "usageCommand": "",
@@ -3368,7 +3368,7 @@
         "text": "슬라이드, 대시보드, 인포그래픽 같은 HTML 한 파일이 만들어집니다."
       }
     ],
-    "install": "Claude Code가 필요합니다. 설치 명령 한 줄은 확인되지만, 그 앞의 마켓플레이스 등록 단계는 공식 문서에서 확인되지 않았습니다.",
+    "install": "Claude Code가 필요합니다. 설치 명령 한 줄은 확인되지만, 그 앞의 마켓플레이스 등록 단계는 확인되지 않았습니다.",
     "installCommand": "claude plugin install visualize@careerhackeralex",
     "usage": "Claude Code에서 발표 자료를 만들어 달라거나 데이터를 대시보드로 보여 달라고 요청해 보세요. 나온 HTML 파일은 어디서든 열 수 있습니다.",
     "usageCommand": "",
@@ -3393,9 +3393,9 @@
         "text": "16:9 HTML 슬라이드를 Chrome에서 PDF로 내보냅니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. PDF를 이미지로 바꾸는 snapshot.py를 쓰려면 poppler를 따로 설치해야 하며, 이 도구는 기본 설치 과정에서 들어가지 않는다고 적혀 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. PDF를 이미지로 바꾸는 snapshot.py를 쓰려면 poppler를 따로 설치해야 하며, 이 도구는 기본 설치 과정에서 들어가지 않는다고 적혀 있습니다.",
     "installCommand": "",
-    "usage": "처음 사용하는 방법은 공식 문서에서 확인되지 않았습니다. 진행 순서는 규약 읽기, 파트 조립, 기계 검사, 다른 에이전트의 검토입니다.",
+    "usage": "처음 사용하는 방법은 확인되지 않았습니다. 진행 순서는 규약 읽기, 파트 조립, 기계 검사, 다른 에이전트의 검토입니다.",
     "usageCommand": "",
     "source": "https://github.com/carnot-tech/jinba-consulting-pptx-skill/blob/main/README.md"
   },
@@ -3645,7 +3645,7 @@
     ],
     "install": "저장소를 내려받은 뒤 폴더를 Claude Code의 skills 폴더로 복사합니다. 이후 Claude Code에서 등록하는 단계가 있으나 그 부분은 확인되지 않았습니다.",
     "installCommand": "cp -r . ~/.claude/skills/r00-shanraisshan-claude-code-best-practice--devops/",
-    "usage": "명령 이름과 첫 실행 방법은 공식 문서에서 확인되지 않았습니다. 저장소 원문을 참고하세요.",
+    "usage": "명령 이름과 첫 실행 방법은 확인되지 않았습니다. 저장소 원문을 참고하세요.",
     "usageCommand": "",
     "source": "https://github.com/ChipSpiderWarm/r15-shanraisshan-claude-code-best-practice-devops/blob/main/README.md"
   },
@@ -3870,7 +3870,7 @@
     ],
     "install": "파이썬 클라이언트는 pip로 설치해요. 자바스크립트는 npm으로 설치해요. 호스팅 서비스인 Chroma Cloud도 있어요.",
     "installCommand": "pip install chromadb",
-    "usage": "설치 뒤 메모리에서 돌아가는 클라이언트를 만들어 가볍게 시험해 볼 수 있어요. 구체적인 API 사용 코드는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 뒤 메모리에서 돌아가는 클라이언트를 만들어 가볍게 시험해 볼 수 있어요. 구체적인 API 사용 코드는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/chroma-core/chroma/blob/main/README.md"
   },
@@ -3995,7 +3995,7 @@
     ],
     "install": "터미널용 CLI는 npm으로 전역 설치해요. macOS와 Windows용 데스크톱 앱은 내려받아 쓸 수 있어요.",
     "installCommand": "npm i -g cline",
-    "usage": "터미널에서 대화형으로 쓰거나 CI/CD용으로 화면 없이 쓸 수 있다고 나오지만, 첫 실행 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "터미널에서 대화형으로 쓰거나 CI/CD용으로 화면 없이 쓸 수 있다고 나오지만, 첫 실행 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/cline/cline/blob/main/README.md"
   },
@@ -4068,9 +4068,9 @@
         "text": "에이전트가 파일을 읽고 쓰고 명령을 실행합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 저장소의 examples 폴더에 예제 Worker가 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. 저장소의 examples 폴더에 예제 Worker가 있습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다. examples 폴더의 container 예제를 먼저 읽어 보세요.",
+    "usage": "사용법은 확인되지 않았습니다. examples 폴더의 container 예제를 먼저 읽어 보세요.",
     "usageCommand": "",
     "source": "https://github.com/cloudflare/computer/blob/main/README.md"
   },
@@ -4343,9 +4343,9 @@
         "text": "세션 변경을 분석해 검증 스킬을 만들고 CLAUDE.md를 관리합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/codefactory-co/kimoring-ai-skills/blob/main/CLAUDE.md"
   },
@@ -4543,7 +4543,7 @@
         "text": "설정과 동작 방식은 Continue 문서에서 확인합니다."
       }
     ],
-    "install": "VS Code 확장은 마켓플레이스와 OpenVSX, CLI는 npm, JetBrains 플러그인은 GitHub 릴리즈로 배포되었습니다. JetBrains보다 CLI를 권장하며, 구체적인 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "VS Code 확장은 마켓플레이스와 OpenVSX, CLI는 npm, JetBrains 플러그인은 GitHub 릴리즈로 배포되었습니다. JetBrains보다 CLI를 권장하며, 구체적인 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "설치 후 처음 해볼 일은 확인되지 않았습니다. 설정 방법은 Continue 문서를 참고하세요.",
     "usageCommand": "",
@@ -4745,7 +4745,7 @@
     ],
     "install": "npx skills 명령으로 전체 스킬을 설치해요. 인터랙티브 Claude Code에서는 /plugin 설치 방법도 쓸 수 있어요.",
     "installCommand": "npx skills add coreyhaines31/marketingskills",
-    "usage": "설치 이후 처음 해볼 일의 구체적인 예시는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후 처음 해볼 일의 구체적인 예시는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/coreyhaines31/marketingskills/blob/main/README.md"
   },
@@ -4843,9 +4843,9 @@
         "text": "리뷰, 문서, 플러그인 제작 같은 작업에 쓸 수 있어요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. 플러그인마다 .cursor-plugin/plugin.json 파일이 있는 폴더로 되어 있어요.",
+    "install": "설치 방법은 확인되지 않았어요. 플러그인마다 .cursor-plugin/plugin.json 파일이 있는 폴더로 되어 있어요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았어요. 목록에서 관심 있는 플러그인 폴더를 먼저 열어 보세요.",
+    "usage": "사용법은 확인되지 않았어요. 목록에서 관심 있는 플러그인 폴더를 먼저 열어 보세요.",
     "usageCommand": "",
     "source": "https://github.com/cursor/plugins/blob/main/README.md"
   },
@@ -4920,7 +4920,7 @@
     ],
     "install": "Python 3.10 이상이 필요합니다. pip로 설치하면 파서 엔진만 들어가며, fetchers나 spiders를 쓰려면 추가 설치가 필요합니다.",
     "installCommand": "pip install scrapling",
-    "usage": "공식 문서의 예제처럼 FetcherSession으로 페이지를 받아 css로 요소를 뽑아 보세요. fetchers용 추가 설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "공식 문서의 예제처럼 FetcherSession으로 페이지를 받아 css로 요소를 뽑아 보세요. fetchers용 추가 설치 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/D4Vinci/Scrapling/blob/main/README.md"
   },
@@ -5045,7 +5045,7 @@
     ],
     "install": "Paperclip 회사 패키지이므로 Paperclip 도구가 필요하고, 가져오기 명령 한 번으로 설치합니다.",
     "installCommand": "",
-    "usage": "가져온 뒤 조사할 브랜드와 경쟁 브랜드를 한 번의 작업으로 입력해 수집부터 보고서까지 돌려 봅니다. 자세한 실행 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "가져온 뒤 조사할 브랜드와 경쟁 브랜드를 한 번의 작업으로 입력해 수집부터 보고서까지 돌려 봅니다. 자세한 실행 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/dandacompany/brand-intelligence-lab/blob/master/README.md"
   },
@@ -5070,7 +5070,7 @@
     ],
     "install": "Python 가상환경을 만들고 필요한 패키지를 설치합니다. 이어서 .env.example을 .env로 복사하고 API 키를 직접 설정해야 합니다.",
     "installCommand": "git clone https://github.com/dandacompany/claude-coin-trading.git\ncd claude-coin-trading\npython3 -m venv .venv && source .venv/bin/activate\npip install -r requirements.txt",
-    "usage": "먼저 strategy.md에 원하는 매매 전략을 자연어로 적어 보세요. 실행 명령은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "먼저 strategy.md에 원하는 매매 전략을 자연어로 적어 보세요. 실행 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/dandacompany/claude-coin-trading/blob/main/README.md"
   },
@@ -5120,7 +5120,7 @@
     ],
     "install": "Skills CLI가 필요해요. 먼저 CLI를 설치하고 스킬 이름을 넣어 설치해요. 전체를 한 번에 설치할 수도 있어요.",
     "installCommand": "npm i -g skills\nskills add dandacompany/dante-skills -g -y --copy -a claude-code",
-    "usage": "설치한 스킬을 Claude Code에서 쓰면 돼요. 스킬별 구체적 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 스킬을 Claude Code에서 쓰면 돼요. 스킬별 구체적 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/dandacompany/dante-skills/blob/main/README.md"
   },
@@ -5168,7 +5168,7 @@
         "text": "AI 직원과 채팅하고 회의하며 칸반 카드와 크론 작업을 맡깁니다."
       }
     ],
-    "install": "npm으로 설치하는 방법이 가장 단순하다고 안내합니다. 필요한 Node.js 버전은 공식 문서에서 확인되지 않았습니다. 설정과 데이터는 홈 폴더의 .deskrpg에 저장됩니다.",
+    "install": "npm으로 설치하는 방법이 가장 단순하다고 안내합니다. 필요한 Node.js 버전은 확인되지 않았습니다. 설정과 데이터는 홈 폴더의 .deskrpg에 저장됩니다.",
     "installCommand": "npx deskrpg init\nnpx deskrpg start",
     "usage": "서버를 시작한 뒤 브라우저에서 내 컴퓨터의 3000번 포트 주소(localhost)를 열어 사무실에 들어가 보세요.",
     "usageCommand": "",
@@ -5245,7 +5245,7 @@
     ],
     "install": "Claude Code 2.1.321 이상과 Fable이 포함된 구독이 필요해요. 마켓플레이스를 추가한 뒤 플러그인을 설치해요.",
     "installCommand": "claude plugin marketplace add DannyMac180/fable-advisor\nclaude plugin install fable-advisor@fable-advisor",
-    "usage": "설치한 뒤 설계자로 쓸 모델을 직접 고르고 작업을 맡겨 보세요. Fable을 쓸 수 없다면 setup 안내에서 검토 모델을 Opus 5.5로 바꿀 수 있어요. 그 밖의 구체적인 첫 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 설계자로 쓸 모델을 직접 고르고 작업을 맡겨 보세요. Fable을 쓸 수 없다면 setup 안내에서 검토 모델을 Opus 5.5로 바꿀 수 있어요. 그 밖의 구체적인 첫 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/DannyMac180/fable-advisor/blob/main/README.md"
   },
@@ -5370,7 +5370,7 @@
     ],
     "install": "Claude Code가 필요합니다. 마켓플레이스를 추가한 뒤 플러그인을 설치하면 모든 프로젝트에서 쓸 수 있습니다. 프로젝트마다 CLAUDE.md를 내려받는 방법도 있습니다.",
     "installCommand": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
-    "usage": "설치 후 별도 사용법은 공식 문서에서 확인되지 않았습니다. Claude Code로 평소처럼 코딩 작업을 요청하면 지침이 적용되는 구조입니다.",
+    "usage": "설치 후 별도 사용법은 확인되지 않았습니다. Claude Code로 평소처럼 코딩 작업을 요청하면 지침이 적용되는 구조입니다.",
     "usageCommand": "",
     "source": "https://github.com/datajuny/andrej-karpathy-skills/blob/main/README.md"
   },
@@ -5520,7 +5520,7 @@
     ],
     "install": "Claude Code 최신 버전과 Node 18 이상이 필요합니다. 아래 두 줄이면 design-studio와 playwright도 함께 설치됩니다. 설치 없이 보려면 웹 버전(design.jobslab.dev)을 열어 보세요.",
     "installCommand": "claude plugin marketplace add dbsxortime/design-studio-plugins\nclaude plugin install design-check@design-studio-plugins",
-    "usage": "공식 문서에는 설치 후 첫 사용 방법이 나와 있지 않아 확인되지 않았습니다. 먼저 웹 버전을 열어 스튜디오 화면을 둘러보는 것을 권합니다.",
+    "usage": "설치 후 첫 사용 방법은 확인되지 않았습니다. 먼저 웹 버전을 열어 스튜디오 화면을 둘러보는 것을 권합니다.",
     "usageCommand": "",
     "source": "https://github.com/dbsxortime/design-studio-plugins/blob/main/README.md"
   },
@@ -5670,7 +5670,7 @@
     ],
     "install": "설치 단계가 많아 코딩 에이전트와 함께 진행해요. 공식 제품이 아닌 연구용 코드라서 버그가 있을 수 있고, 사용 전에 검토와 수정이 필요해요.",
     "installCommand": "Read SETUP.md in this repository and set up dsh-superagent with me.",
-    "usage": "공식 문서에는 설치 이후 처음 해볼 일이 나오지 않아 확인되지 않았어요.",
+    "usage": "설치 이후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/deepseek-ai/dsh-superagent-prototype/blob/main/README.md"
   },
@@ -5818,7 +5818,7 @@
         "text": "리뷰어가 승인하면 최종 테스트까지 끝내고, 막히면 사람에게 알립니다."
       }
     ],
-    "install": "Claude Code가 필요합니다. 이 저장소의 .claude 폴더와 .codex 폴더를 대상 저장소 맨 위 폴더에 복사합니다. 이미 .claude/settings.json이 있으면 hooks 항목을 합칩니다. 복사 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Claude Code가 필요합니다. 이 저장소의 .claude 폴더와 .codex 폴더를 대상 저장소 맨 위 폴더에 복사합니다. 이미 .claude/settings.json이 있으면 hooks 항목을 합칩니다. 복사 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "설치 뒤 첫 실행 방법은 확인되지 않았습니다. 공식 문서에는 Claude Code 세션이 전체 진행을 맡는다는 설명만 있습니다.",
     "usageCommand": "",
@@ -5845,7 +5845,7 @@
     ],
     "install": "Node.js 24 이상, Git, TypeSafe API 키가 필요합니다. 저장소 폴더에서 패키지를 설치하고 환경 파일 예시를 복사해 .env를 만드세요.",
     "installCommand": "npm install\ncp .env.example .env",
-    "usage": "설치 이후 실행 방법은 공식 문서에서 확인되지 않았습니다. .env에 API 키를 넣는 것까지가 확인된 첫 단계입니다.",
+    "usage": "설치 이후 실행 방법은 확인되지 않았습니다. .env에 API 키를 넣는 것까지가 확인된 첫 단계입니다.",
     "usageCommand": "",
     "source": "https://github.com/devagrawal09/jev-review/blob/main/README.md"
   },
@@ -5970,7 +5970,7 @@
     ],
     "install": "npm으로 패키지와 motion을 함께 설치해요. pnpm 명령도 안내돼 있어요.",
     "installCommand": "npm install notch-toast motion",
-    "usage": "설치 뒤 구체적인 호출 코드는 공식 문서에서 확인되지 않았어요. 기능 목록에는 여섯 가지 알림 종류와 프로미스 알림이 있어요.",
+    "usage": "설치 뒤 구체적인 호출 코드는 확인되지 않았어요. 기능 목록에는 여섯 가지 알림 종류와 프로미스 알림이 있어요.",
     "usageCommand": "",
     "source": "https://github.com/Devsethi3/notch-toast/blob/main/README.md"
   },
@@ -6020,7 +6020,7 @@
     ],
     "install": "설치 방법을 확인할 수 없습니다. 공식 저장소의 README에서 확인하세요.",
     "installCommand": "",
-    "usage": "공식 문서에는 처음 해볼 구체적인 조작이 나와 있지 않아 확인되지 않았습니다. 가격 변동이나 재입고 알림 같은 사용 예만 소개되어 있습니다.",
+    "usage": "처음 해볼 구체적인 조작은 확인되지 않았습니다. 가격 변동이나 재입고 알림 같은 사용 예만 소개되어 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/dgtlmoon/changedetection.io/blob/master/README.md"
   },
@@ -6093,7 +6093,7 @@
         "text": "결과물과 루틴은 지우기 전에 먼저 물어봅니다."
       }
     ],
-    "install": "설치 명령은 공식 문서에서 확인되지 않았습니다. 저장소의 SKILL.md를 봇의 스킬로 추가해서 씁니다.",
+    "install": "설치 명령은 확인되지 않았습니다. 저장소의 SKILL.md를 봇의 스킬로 추가해서 씁니다.",
     "installCommand": "",
     "usage": "구체적인 호출 방법은 확인되지 않았습니다. 비밀값, 로그인 정보, 브라우저 프로필은 건드리지 않는다고 안내되어 있습니다.",
     "usageCommand": "",
@@ -6120,7 +6120,7 @@
     ],
     "install": "SKILL.md 파일을 쓰는 에이전트의 skills 폴더에 복사합니다. 예를 들어 Claude는 ~/.claude/skills/usage-saver/SKILL.md 위치입니다. 복사 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "설치 이후 처음 해볼 일은 공식 문서에서 확인되지 않았습니다. 테스트에서 도구 사용이 9회에서 4회로 줄었다고 하지만, 절감을 보장하지는 않습니다.",
+    "usage": "설치 이후 처음 해볼 일은 확인되지 않았습니다. 테스트에서 도구 사용이 9회에서 4회로 줄었다고 하지만, 절감을 보장하지는 않습니다.",
     "usageCommand": "",
     "source": "https://github.com/didalscjf96-netizen/usage-saver-skill/blob/main/README.md"
   },
@@ -6495,7 +6495,7 @@
     ],
     "install": "설정을 넣을 다른 프로젝트 폴더가 이미 있어야 해요. 저장소를 클론해 설치 스크립트를 실행하면 대상 경로, 프로필 번호나 이름, 설치할 구성 요소를 차례로 물어요. Windows는 PowerShell용 스크립트를 따로 써요.",
     "installCommand": "git clone https://github.com/donvito/codex-astra-luna-orchestrator.git\ncd codex-astra-luna-orchestrator\n./setup.sh",
-    "usage": "설치가 끝나면 대상 프로젝트에 .codex 폴더, .agents 폴더, AGENTS.md가 생겼는지 확인하세요. 설치 이후의 실제 사용 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치가 끝나면 대상 프로젝트에 .codex 폴더, .agents 폴더, AGENTS.md가 생겼는지 확인하세요. 설치 이후의 실제 사용 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/donvito/codex-astra-luna-orchestrator/blob/main/README.md"
   },
@@ -6620,7 +6620,7 @@
     ],
     "install": "애플 실리콘 맥, Metal 4가 있는 macOS 26, Swift 6.2 이상, 약 14.3GB 저장 공간과 첫 설치용 인터넷이 필요합니다. 모델 설치는 앱의 Download Model로 합니다. 이미지 지원은 선택 사항이며 아래 명령으로 추가합니다.",
     "installCommand": "swift run -c release TurboFieldfareRepack \\\n  --vision-output scratch/gemma4.vision.gturbo \\\n  --text-model scratch/gemma4.gturbo",
-    "usage": "앱에서 모델 설치를 마친 뒤 실행해 보세요. 설치 이후 구체적인 첫 사용 절차는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "앱에서 모델 설치를 마친 뒤 실행해 보세요. 설치 이후 구체적인 첫 사용 절차는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/drumih/turbo-fieldfare/blob/main/README.md"
   },
@@ -6670,7 +6670,7 @@
     ],
     "install": "Python 3.10 이상, Git, Ghidra와 Ghidra Bridge, 그리고 AI 모델 하나(API 키 또는 로그인한 CLI)가 필요해요. pip로 설치해요.",
     "installCommand": "python3 -m pip install --upgrade \"auto-re-agent[ghidra-bridge]>=0.4.0\"",
-    "usage": "분석할 프로젝트 폴더에서 설정 파일을 만드는 것부터 시작해요. 구체적인 설정 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "분석할 프로젝트 폴더에서 설정 파일을 만드는 것부터 시작해요. 구체적인 설정 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/Dryxio/reagent/blob/main/README.md"
   },
@@ -6720,7 +6720,7 @@
     ],
     "install": "웹이나 모바일 프로젝트에서 init 명령을 실행하면 엔진, 모델 제공자를 물어보고 설정과 예제 테스트를 만들어 줘요.",
     "installCommand": "npx e2e init",
-    "usage": "생성된 예제 테스트를 열어 목표 문장을 내 앱에 맞게 바꿔 보세요. 실행 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "생성된 예제 테스트를 열어 목표 문장을 내 앱에 맞게 바꿔 보세요. 실행 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/e2e-inc/e2e/blob/main/README.md"
   },
@@ -6768,7 +6768,7 @@
         "text": "레이아웃과 폴더 구성이 저장돼 다음에 다시 불러와요."
       }
     ],
-    "install": "Windows용이고 설치가 필요 없는 약 1MB 크기의 exe 하나예요. 내려받는 위치는 공식 문서에서 확인되지 않았어요.",
+    "install": "Windows용이고 설치가 필요 없는 약 1MB 크기의 exe 하나예요. 내려받는 위치는 확인되지 않았어요.",
     "installCommand": "",
     "usage": "실행한 뒤 레이아웃 버튼을 눌러 패널을 나누고, 패널에 폴더를 열어 파일을 복사하거나 옮겨 보세요.",
     "usageCommand": "",
@@ -6795,7 +6795,7 @@
     ],
     "install": "Claude Code에서 플러그인 마켓플레이스를 추가한 뒤 설치합니다. Codex, Gemini CLI 등 다른 플랫폼은 README의 한 줄 설치 스크립트를 쓰면 됩니다.",
     "installCommand": "/plugin marketplace add Egonex-AI/Understand-Anything\n/plugin install understand-anything",
-    "usage": "공식 문서에는 설치 직후 첫 사용 절차가 나오지 않아 확인되지 않았습니다.",
+    "usage": "설치 직후 첫 사용 절차는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/Egonex-AI/Understand-Anything/blob/main/README.md"
   },
@@ -6845,7 +6845,7 @@
     ],
     "install": "모든 폴더에 적용하려면 홈의 .claude 폴더로 복제하고, 한 프로젝트에만 쓰려면 그 프로젝트의 .agents나 .claude 폴더로 복제해요.",
     "installCommand": "git clone https://github.com/eisenjimmy/Jimmy-s-Claude.git ~/.claude",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/eisenjimmy/Jimmy-s-Claude/blob/main/README.md"
   },
@@ -6920,7 +6920,7 @@
     ],
     "install": "Claude Code에서 플러그인 마켓플레이스를 추가한 뒤 플러그인을 설치합니다. 설치 중 HackerOne API 정보를 물을 수 있지만 선택 사항이라 비워 둬도 됩니다.",
     "installCommand": "/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls",
-    "usage": "공식 문서에서는 설치 후 처음 해볼 구체적인 사용법이 확인되지 않았습니다. 허가받은 대상에만 사용하세요.",
+    "usage": "설치 후 처음 해볼 구체적인 사용법이 확인되지 않았습니다. 허가받은 대상에만 사용하세요.",
     "usageCommand": "",
     "source": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md"
   },
@@ -7068,7 +7068,7 @@
         "text": "실제 주소를 가리키는 분석 결과를 받아요."
       }
     ],
-    "install": "파이썬 3.8 이상과 셸을 쓸 수 있는 에이전트가 필요해요. 설치 방법은 공식 문서에서 확인되지 않았어요.",
+    "install": "파이썬 3.8 이상과 셸을 쓸 수 있는 에이전트가 필요해요. 설치 방법은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "과제를 말로 설명하면 스킬이 자동으로 불러와져요. Claude Code에서는 슬래시 명령으로 직접 부를 수도 있어요.",
     "usageCommand": "/reverse-engineering",
@@ -7220,7 +7220,7 @@
     ],
     "install": "openseo.so에서 호스팅 버전을 쓸 수 있고 월 10달러예요. 직접 설치하려면 Cloudflare 계정과 EveryApp이 필요해요.",
     "installCommand": "npm install -g everyapp\neveryapp setup --domain apps.yourcompany.com\neveryapp install https://github.com/every-app/open-seo",
-    "usage": "DataForSEO API 키를 연결하고 Claude Code 같은 에이전트에 연결해 보세요. 구체적인 첫 작업은 공식 문서에서 확인되지 않았어요.",
+    "usage": "DataForSEO API 키를 연결하고 Claude Code 같은 에이전트에 연결해 보세요. 구체적인 첫 작업은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/every-app/open-seo/blob/main/README.md"
   },
@@ -7395,7 +7395,7 @@
     ],
     "install": "Python 3.10 이상과 Chromium 계열 브라우저가 필요하고 uv가 있으면 좋습니다. Claude Code 플러그인으로 설치하는 방법이 권장됩니다.",
     "installCommand": "/plugin marketplace add fatihaydost/brand-identity-skill\n/plugin install brand-identity@brand-identity-skill",
-    "usage": "설치 후 Claude Code에서 브랜드 설명을 주고 로고, 글꼴, 색상 설계를 요청하세요. 구체적인 요청 문구는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 Claude Code에서 브랜드 설명을 주고 로고, 글꼴, 색상 설계를 요청하세요. 구체적인 요청 문구는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/fatihaydost/brand-identity-skill/blob/main/README.md"
   },
@@ -7420,7 +7420,7 @@
     ],
     "install": "Windows x64는 설치 파일을 받아 실행하고 FinceptTerminal.exe를 열어요. Linux x64는 Flatpak 파일을 받아 설치해요. 기업용 Enterprise 판은 유료 요금제가 따로 있어요.",
     "installCommand": "flatpak install --user ./FinceptTerminal-*.flatpak",
-    "usage": "설치한 뒤 앱을 열어 시장 데이터와 분석 화면을 둘러보세요. 구체적인 첫 조작은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 앱을 열어 시장 데이터와 분석 화면을 둘러보세요. 구체적인 첫 조작은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/Fincept-Corporation/FinceptTerminal/blob/main/README.md"
   },
@@ -7443,7 +7443,7 @@
         "text": "형식과 상관없이 같은 모양의 깃허브식 마크다운이 나옵니다."
       }
     ],
-    "install": "Rust 라이브러리이며 Node.js, Python, 브라우저(WebAssembly)용 바인딩이 있습니다. 공식 문서에서는 구체적인 설치 방법을 확인할 수 없습니다.",
+    "install": "Rust 라이브러리이며 Node.js, Python, 브라우저(WebAssembly)용 바인딩이 있습니다. 구체적인 설치 방법을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "사용법은 확인되지 않았습니다. 저장소 안의 Node.js, Python, 브라우저용 README를 참고해야 합니다.",
     "usageCommand": "",
@@ -7495,7 +7495,7 @@
     ],
     "install": "Rust의 cargo가 필요해요. 명령줄 도구는 cargo로 설치해요. 파이썬, Node.js, 브라우저용 연결도 있다고 안내돼요.",
     "installCommand": "cargo install pdf-inspector",
-    "usage": "설치한 뒤 PDF 한 개로 판별과 변환을 해 보세요. 구체적인 실행 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 PDF 한 개로 판별과 변환을 해 보세요. 구체적인 실행 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/firecrawl/pdf-inspector/blob/main/README.md"
   },
@@ -7595,7 +7595,7 @@
     ],
     "install": "Claude Code CLI와 웹 검색(기본 제공 또는 검색 MCP 서버)이 필요해요. 마켓을 추가하고 플러그인을 설치한 뒤 Claude Code를 다시 시작해야 해요.",
     "installCommand": "/plugin marketplace add https://github.com/fivetaku/gptaku_plugins.git\n/plugin install insane-research",
-    "usage": "재시작한 뒤 조사하고 싶은 질문을 입력해 보세요. 구체적인 명령 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "재시작한 뒤 조사하고 싶은 질문을 입력해 보세요. 구체적인 명령 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/fivetaku/insane-research/blob/main/README.md"
   },
@@ -7643,7 +7643,7 @@
         "text": "승인한 팀이 일하고, 완료 기준을 확인한 뒤 끝납니다."
       }
     ],
-    "install": "Claude Code 플러그인입니다. 마켓 추가 명령은 공식 문서에서 확인되지 않았고, 설치 명령만 확인됩니다.",
+    "install": "Claude Code 플러그인입니다. 마켓 추가 명령은 확인되지 않았고, 설치 명령만 확인됩니다.",
     "installCommand": "/plugin install kkirikkiri",
     "usage": "설치한 뒤 만들고 싶은 팀의 목표를 한 문장으로 말해 보세요. 구체적인 호출 명령은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -7670,7 +7670,7 @@
     ],
     "install": "Claude Code, Node.js 18 이상, Codex CLI가 필요합니다. 마켓플레이스를 추가한 뒤 플러그인을 설치하고 Claude Code를 다시 시작합니다.",
     "installCommand": "/plugin install pumasi\nnpm install -g @openai/codex",
-    "usage": "공식 문서에서 설치 이후 첫 사용 명령은 확인되지 않았습니다.",
+    "usage": "설치 이후 첫 사용 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/fivetaku/pumasi/blob/main/README.md"
   },
@@ -7718,9 +7718,9 @@
         "text": "입력이 필요한 세션을 보고 눌러서 해당 창으로 이동합니다."
       }
     ],
-    "install": "herdr 0.9.0 이상, 또는 Herdr 데스크톱 앱 같은 herdr-core가 필요합니다. 한 줄 설치 스크립트가 있다고 나오지만 빠른 시작 부분의 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "herdr 0.9.0 이상, 또는 Herdr 데스크톱 앱 같은 herdr-core가 필요합니다. 한 줄 설치 스크립트가 있다고 나오지만 빠른 시작 부분의 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "설치 후 처음 해볼 일은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/fivetaku/whosup/blob/main/README.md"
   },
@@ -7768,7 +7768,7 @@
         "text": "S3나 DynamoDB 같은 요청을 클라우드 없이 시험합니다."
       }
     ],
-    "install": "공식 Floci CLI로 실행하는 방식이 가장 빠릅니다. CLI 설치 명령은 공식 문서에서 확인할 수 없습니다. Docker 없이 쓰는 실행 파일도 릴리스에 있습니다.",
+    "install": "공식 Floci CLI로 실행하는 방식이 가장 빠릅니다. CLI 설치 명령은 확인할 수 없습니다. Docker 없이 쓰는 실행 파일도 릴리스에 있습니다.",
     "installCommand": "",
     "usage": "Floci를 시작하고 AWS 환경변수를 내보낸 뒤 평소 쓰던 aws 명령으로 버킷을 만들어 보세요.",
     "usageCommand": "floci start\neval $(floci env)\naws s3 mb s3://my-bucket\naws dynamodb list-tables",
@@ -7820,7 +7820,7 @@
     ],
     "install": "백엔드와 웹 앱 의존성을 설치하고, 도구 사용이 가능한 모델을 먼저 받아 둡니다. 공식 문서의 예시는 Ollama입니다.",
     "installCommand": "make install",
-    "usage": "먼저 모델을 내려받으세요. 그 이후 단계는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "먼저 모델을 내려받으세요. 그 이후 단계는 확인되지 않았습니다.",
     "usageCommand": "ollama pull llama3.3",
     "source": "https://github.com/ForeactLabs/OpenExecutive/blob/main/README.md"
   },
@@ -7845,7 +7845,7 @@
     ],
     "install": "Node.js 환경이 필요하고, 의존성을 설치합니다. 로컬 개발에서는 설정 파일이 로컬 D1 데이터베이스를 자동으로 연결합니다.",
     "installCommand": "npm install",
-    "usage": "개발 서버를 실행해 재고 화면을 열어 봅니다. 화면별 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "개발 서버를 실행해 재고 화면을 열어 봅니다. 화면별 사용법은 확인되지 않았습니다.",
     "usageCommand": "npm run dev",
     "source": "https://github.com/forexms78/cafe-inventory/blob/main/README.md"
   },
@@ -7868,9 +7868,9 @@
         "text": "파일이나 MP4, MP3로 저장돼요."
       }
     ],
-    "install": "Windows, macOS, Linux를 지원하고 광고와 계정이 없어요. 미리 만든 설치 파일의 받는 방법은 공식 문서에서 확인되지 않았어요. 소스에서 빌드하려면 BUILD.md의 준비 사항이 필요해요.",
+    "install": "Windows, macOS, Linux를 지원하고 광고와 계정이 없어요. 미리 만든 설치 파일의 받는 방법은 확인되지 않았어요. 소스에서 빌드하려면 BUILD.md의 준비 사항이 필요해요.",
     "installCommand": "",
-    "usage": "처음 해볼 일의 구체적인 순서는 공식 문서에서 확인되지 않았어요.",
+    "usage": "처음 해볼 일의 구체적인 순서는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/FortoGraphy/prism-download-manager/blob/main/README.md"
   },
@@ -8143,7 +8143,7 @@
         "text": "캘린더나 큐에서 시간을 정해 게시하고 결과를 본다."
       }
     ],
-    "install": "공식 문서에서 구체적인 설치 방법은 확인되지 않았습니다. 직접 서버에 설치하는 방식과 OpenPost Hosted 중 하나를 고를 수 있다고만 나옵니다.",
+    "install": "구체적인 설치 방법은 확인되지 않았습니다. 직접 서버에 설치하는 방식과 OpenPost Hosted 중 하나를 고를 수 있다고만 나옵니다.",
     "installCommand": "",
     "usage": "첫 사용 절차는 확인되지 않았습니다. 기능 설명 순서는 계정 연결, 플랫폼별 글 작성, 캘린더 예약입니다.",
     "usageCommand": "",
@@ -8168,9 +8168,9 @@
         "text": "에이전트, 편집기, 터미널, 변경 내용을 한 창에서 봅니다."
       }
     ],
-    "install": "에이전트 CLI를 하나 이상 설치하고 인증 정보를 설정해 두어야 합니다. 앱 설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "에이전트 CLI를 하나 이상 설치하고 인증 정보를 설정해 두어야 합니다. 앱 설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "데스크톱 앱을 열고 설치해 둔 에이전트로 작업을 시작합니다. 구체적인 첫 작업 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "데스크톱 앱을 열고 설치해 둔 에이전트로 작업을 시작합니다. 구체적인 첫 작업 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/getpaseo/paseo/blob/main/README.md"
   },
@@ -8218,7 +8218,7 @@
         "text": "여러 창, 탭, 분할 화면으로 작업합니다."
       }
     ],
-    "install": "ghostty.org의 다운로드 페이지에서 받습니다. 설치 명령은 공식 문서에서 확인되지 않아 비워 둡니다.",
+    "install": "ghostty.org의 다운로드 페이지에서 받습니다. 설치 명령은 확인되지 않아 비워 둡니다.",
     "installCommand": "",
     "usage": "앱을 열고 평소 쓰던 터미널 명령을 실행해 보세요. 자세한 설정은 공식 문서에서 읽습니다.",
     "usageCommand": "",
@@ -8245,7 +8245,7 @@
     ],
     "install": "권장 방식은 Docker Compose이고, 환경 변수와 HTTPS, 백업 등 배포 절차는 공식 문서에 있어요. 먼저 저장소를 받아요.",
     "installCommand": "git clone https://github.com/Gimanh/taskview-community.git\ncd taskview-community",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나오지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/Gimanh/taskview-community/blob/main/README.md"
   },
@@ -8493,9 +8493,9 @@
         "text": "SDK Manager로 필요한 도구와 기기 이미지를 설치합니다."
       }
     ],
-    "install": "공식 문서는 Windows 기준입니다. Node 18 이상, JDK 17, Android Studio를 설치하고 환경변수를 등록한 뒤 SDK Manager에서 필수 도구를 설치합니다. 앱 자체의 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "공식 문서는 Windows 기준입니다. Node 18 이상, JDK 17, Android Studio를 설치하고 환경변수를 등록한 뒤 SDK Manager에서 필수 도구를 설치합니다. 앱 자체의 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "Android Studio에서 SDK Platforms 탭으로 에뮬레이터용 기기를 설치하고 실행해 보세요. 그 이후 절차는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "Android Studio에서 SDK Platforms 탭으로 에뮬레이터용 기기를 설치하고 실행해 보세요. 그 이후 절차는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/gnuboard/rn/blob/master/README.md"
   },
@@ -8620,7 +8620,7 @@
     ],
     "install": "uvx로 설정 명령을 실행합니다. 스킬만 먼저 설치하려면 npx 명령을 쓸 수 있습니다.",
     "installCommand": "uvx google-agents-cli setup",
-    "usage": "설치 후 코딩 도우미에게 에이전트 만들기를 요청하는 것이 첫 단계입니다. 구체적인 첫 명령은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 코딩 도우미에게 에이전트 만들기를 요청하는 것이 첫 단계입니다. 구체적인 첫 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/google/agents-cli/blob/main/README.md"
   },
@@ -8693,7 +8693,7 @@
         "text": "설계 선택은 사람이 하고 명세를 승인한 뒤에 구현해요."
       }
     ],
-    "install": "AI 코딩 도구를 고른 뒤 플러그인 전체를 설치해야 해요. 스킬이 검토자 프롬프트와 문서 기준을 읽어야 하기 때문이에요. 도구별 설치 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "AI 코딩 도구를 고른 뒤 플러그인 전체를 설치해야 해요. 스킬이 검토자 프롬프트와 문서 기준을 읽어야 하기 때문이에요. 도구별 설치 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "사용법 전체는 확인되지 않았어요. 소프트웨어 외 문서는 /egm-review-loop로 검토자와 기준을 골라 검토한다는 내용만 확인돼요.",
     "usageCommand": "/egm-review-loop",
@@ -8745,7 +8745,7 @@
     ],
     "install": "터미널에서 npx로 설치 마법사를 실행합니다. Claude Code 플러그인, GitHub CLI, Vercel Skills CLI로 설치하는 방법도 있습니다.",
     "installCommand": "npx modern-web-guidance@latest install",
-    "usage": "설치 마법사가 끝나면 코딩 에이전트에게 웹 작업을 맡겨 보세요. 설치 후 첫 실행 예시는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 마법사가 끝나면 코딩 에이전트에게 웹 작업을 맡겨 보세요. 설치 후 첫 실행 예시는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/README.md"
   },
@@ -8793,7 +8793,7 @@
         "text": "정적 광고, 경쟁사 분석, 영상 광고 같은 결과를 얻습니다."
       }
     ],
-    "install": "공식 문서의 Quick Start 부분에서는 설치 방법을 확인할 수 없습니다. Claude Code, Cursor, Codex에서 쓸 수 있다고 안내됩니다.",
+    "install": "설치 방법을 확인할 수 없습니다. Claude Code, Cursor, Codex에서 쓸 수 있다고 안내됩니다.",
     "installCommand": "",
     "usage": "설치 후 에이전트에게 gooseworks 슬래시 명령으로 자연스럽게 요청해 보세요. 예를 들어 이번 주 정적 광고 열 개를 만들어 달라고 할 수 있습니다.",
     "usageCommand": "/gooseworks Make ten fresh static ads for my brand this week",
@@ -8895,7 +8895,7 @@
     ],
     "install": "Python 3.11 이상이 필요하고 uv 설치를 권장합니다. 정식 패키지 이름은 graphifyy이며 y가 두 개입니다. 실행 명령은 graphify입니다.",
     "installCommand": "uv tool install graphifyy",
-    "usage": "설치 뒤 Claude Code 등에서 /graphify 스킬로 코드 폴더를 지식 그래프로 만들어 봅니다. 정확한 첫 입력 형식은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 뒤 Claude Code 등에서 /graphify 스킬로 코드 폴더를 지식 그래프로 만들어 봅니다. 정확한 첫 입력 형식은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/Graphify-Labs/graphify/blob/v8/README.md"
   },
@@ -8970,7 +8970,7 @@
     ],
     "install": "릴리즈나 다운로드 페이지에서 받습니다. macOS는 유니버설 DMG, Windows 10/11은 Velopack 설치 파일, Linux는 x86_64 AppImage입니다. 소스 빌드는 Linux에서 CMake와 Ninja를 쓰며 자세한 내용은 linux/README.md에 있습니다.",
     "installCommand": "",
-    "usage": "앱을 열고 쓰는 데이터베이스 하나를 연결해 봅니다. 그 이후의 구체적인 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "앱을 열고 쓰는 데이터베이스 하나를 연결해 봅니다. 그 이후의 구체적인 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/gridex/gridex/blob/main/README.md"
   },
@@ -9020,7 +9020,7 @@
     ],
     "install": "pip로 설치합니다. 2026년 7월 공지에 따르면 검증기는 pip로 직접 설치하는 패키지로 바뀌고 원격 추론 서비스는 종료될 예정입니다.",
     "installCommand": "pip install guardrails-ai",
-    "usage": "설치 뒤 첫 사용 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 뒤 첫 사용 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/guardrails-ai/guardrails/blob/main/README.md"
   },
@@ -9320,7 +9320,7 @@
     ],
     "install": "Python이나 npm이 필요해요. 파이썬 CLI는 uv나 pip로 설치하고, TypeScript SDK는 npm으로 설치해요.",
     "installCommand": "uv tool install --python 3.13 \"headroom-ai[all]\"\npip install \"headroom-ai[all]\"\nnpm install headroom-ai",
-    "usage": "설치 후 CLI나 라이브러리를 에이전트의 입력 경로에 연결하는 첫 사용 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 후 CLI나 라이브러리를 에이전트의 입력 경로에 연결하는 첫 사용 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/headroomlabs-ai/headroom/blob/main/README.md"
   },
@@ -9443,7 +9443,7 @@
         "text": "로그인 토큰, 친구, 리더보드 같은 결과를 돌려줘요."
       }
     ],
-    "install": "로컬 개발용으로 쉽게 실행할 수 있고 어떤 클라우드에도 배포할 수 있어요. 데이터베이스로 CockroachDB나 Postgres 호환 서버가 필요해요. 구체적인 설치 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "로컬 개발용으로 쉽게 실행할 수 있고 어떤 클라우드에도 배포할 수 있어요. 데이터베이스로 CockroachDB나 Postgres 호환 서버가 필요해요. 구체적인 설치 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "서버를 띄운 뒤 REST API로 기기 ID 계정 인증을 요청해 보세요. 응답으로 토큰을 받아요.",
     "usageCommand": "",
@@ -9518,7 +9518,7 @@
         "text": "결과는 프레임 단위까지 고칠 수 있는 프로젝트로 남습니다."
       }
     ],
-    "install": "macOS, Windows, Linux(.deb)용 데스크톱 앱을 내려받을 수 있습니다. 공식 문서에서는 CLI 설치 명령을 확인할 수 없습니다.",
+    "install": "macOS, Windows, Linux(.deb)용 데스크톱 앱을 내려받을 수 있습니다. CLI 설치 명령을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "구체적인 첫 사용 절차는 확인되지 않았습니다. 데스크톱 앱 Studio나 공식 Quickstart 문서를 참고하세요.",
     "usageCommand": "",
@@ -9543,7 +9543,7 @@
         "text": "깔끔한 HTML 문서를 브라우저에서 열어 봐요."
       }
     ],
-    "install": "Codex와 Claude Code가 같은 플러그인 파일로 설치해요. 기본은 사용자 범위이고 구체적인 설치 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "Codex와 Claude Code가 같은 플러그인 파일로 설치해요. 기본은 사용자 범위이고 구체적인 설치 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "설치 후 보고서나 포스트모템을 써 달라고 하면 자동으로 적용돼요. Claude Code에서는 직접 부를 수도 있어요.",
     "usageCommand": "/notion-doc:notion-doc",
@@ -9568,9 +9568,9 @@
         "text": "내 도메인 메일함과 일정을 한곳에서 써요."
       }
     ],
-    "install": "Docker로는 서버 한 대에서 컨테이너 하나로 실행해요. 환경 파일을 복사한 뒤 Compose로 띄워요. Cloudflare 설치 방법은 공식 문서에서 확인되지 않았어요.",
+    "install": "Docker로는 서버 한 대에서 컨테이너 하나로 실행해요. 환경 파일을 복사한 뒤 Compose로 띄워요. Cloudflare 설치 방법은 확인되지 않았어요.",
     "installCommand": "cp .env.docker.example .env.docker\ndocker compose up -d --build",
-    "usage": "실행 뒤 처음 해볼 일의 구체적인 절차는 공식 문서에서 확인되지 않았어요. 기능 목록에는 도메인과 메일함 설정이 있어요.",
+    "usage": "실행 뒤 처음 해볼 일의 구체적인 절차는 확인되지 않았어요. 기능 목록에는 도메인과 메일함 설정이 있어요.",
     "usageCommand": "",
     "source": "https://github.com/hieunc229/mailflare/blob/main/README.md"
   },
@@ -9620,7 +9620,7 @@
     ],
     "install": "터미널과 파일에 접근할 수 있는 에이전트(Codex, Claude Code 등)에 저장소 주소와 설치 요청 문구를 붙여넣으면 에이전트가 설치와 확인을 맡습니다. Python 3.12 이상 배지가 표시되어 있습니다.",
     "installCommand": "",
-    "usage": "공식 문서에는 설치 이후 첫 사용 절차가 나오지 않아 확인되지 않았습니다.",
+    "usage": "설치 이후 첫 사용 절차는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/HKUDS/AgentPilot/blob/main/README.md"
   },
@@ -9668,7 +9668,7 @@
         "text": "대화와 지식 베이스가 남아 학습이 이어져요."
       }
     ],
-    "install": "처음 설치 방법은 공식 문서에서 확인되지 않았어요. 모듈은 deeptutor module install로 추가할 수 있어요.",
+    "install": "처음 설치 방법은 확인되지 않았어요. 모듈은 deeptutor module install로 추가할 수 있어요.",
     "installCommand": "deeptutor module install solve",
     "usage": "설치 후 CLI 채팅을 시작해 질문을 해 보세요.",
     "usageCommand": "deeptutor chat",
@@ -9770,7 +9770,7 @@
     ],
     "install": "macOS, Linux, WSL에서 설치 스크립트로 시작합니다. 아래 명령은 설치 뒤 앱까지 실행합니다. 수동 설치는 git, node, npm 확인이 먼저입니다.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/holaboss-ai/holaOS/refs/heads/main/scripts/install.sh | bash -s -- --launch",
-    "usage": "공식 문서에 설치 이후 첫 작업은 확인되지 않았습니다. Quick Start와 Docs를 참고하세요.",
+    "usage": "설치 이후 첫 작업은 확인되지 않았습니다. Quick Start와 Docs를 참고하세요.",
     "usageCommand": "",
     "source": "https://github.com/holaboss-ai/holaOS/blob/main/README.md"
   },
@@ -9795,7 +9795,7 @@
     ],
     "install": "설치 문서를 읽고 따라 하라고만 안내돼 있어요. 구체적인 설치 방법은 확인되지 않았어요.",
     "installCommand": "",
-    "usage": "설치 이후의 첫 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후의 첫 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/HolmesGPT/holmesgpt/blob/master/README.md"
   },
@@ -9920,7 +9920,7 @@
     ],
     "install": "Python 3.10에서 3.14 사이 버전이 필요해요. 프로젝트를 내려받은 뒤 의존성을 설치해요. Windows는 별도 설치 안내 문서가 있어요.",
     "installCommand": "pip install -r requirements.txt",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/hugohe3/ppt-master/blob/main/README.md"
   },
@@ -9968,7 +9968,7 @@
         "text": "AI 에이전트가 그 웹사이트 작업을 도구로 호출합니다."
       }
     ],
-    "install": "Windows, macOS, Linux용 다운로드 링크가 있다고만 나와 있습니다. 공식 문서에서는 구체적인 설치 방법과 명령을 확인할 수 없습니다.",
+    "install": "Windows, macOS, Linux용 다운로드 링크가 있다고만 나와 있습니다. 구체적인 설치 방법과 명령을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "처음 해볼 일은 확인되지 않았습니다. 공식 문서에는 개발자용 검증 절차만 있습니다.",
     "usageCommand": "",
@@ -10043,9 +10043,9 @@
         "text": "코드 리뷰와 작업 진행을 화면에서 직접 지켜봅니다."
       }
     ],
-    "install": "Node.js 20 이상과 npm 10 이상을 권장합니다. 실행 중인 Hermes API 서버와 어댑터, 또는 내장 데모 서버가 필요합니다. Hermes는 따로 설치해야 하며 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Node.js 20 이상과 npm 10 이상을 권장합니다. 실행 중인 Hermes API 서버와 어댑터, 또는 내장 데모 서버가 필요합니다. Hermes는 따로 설치해야 하며 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "처음에는 내장 데모 서버로 사무실 화면을 둘러보는 것을 권합니다. 구체적인 실행 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "처음에는 내장 데모 서버로 사무실 화면을 둘러보는 것을 권합니다. 구체적인 실행 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/iamlukethedev/Hermes3D/blob/main/README.md"
   },
@@ -10370,7 +10370,7 @@
     ],
     "install": "Docker 배포는 CPU 4코어, RAM 16GB, 디스크 50GB 이상을 권장하고 Docker 24.0.0 이상과 Docker Compose 2.26.1 이상이 필요해요. 소스로 빌드하려면 저장소를 받은 뒤 Go, Clang 20, LLD 20, CMake 4.0 이상이 필요하고, 의존 파일 내려받기 스크립트를 한 번 실행해요.",
     "installCommand": "git clone https://github.com/infiniflow/ragflow.git\ncd ragflow\nuv run tools/scripts/download_dev_deps.py",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나오지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/infiniflow/ragflow/blob/main/README.md"
   },
@@ -10395,7 +10395,7 @@
     ],
     "install": "설치 방법을 확인할 수 없습니다. 저장소의 README 원문을 확인하세요.",
     "installCommand": "",
-    "usage": "공식 문서에서는 구체적인 사용 절차가 확인되지 않았습니다.",
+    "usage": "구체적인 사용 절차가 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/infobyte/faraday/blob/master/README.md"
   },
@@ -10418,7 +10418,7 @@
         "text": "사람과 에이전트가 같은 대화에서 일을 이어 갑니다."
       }
     ],
-    "install": "공식 사이트에서 앱을 내려받습니다. 현재 macOS와 iOS 베타만 있습니다. CLI 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "공식 사이트에서 앱을 내려받습니다. 현재 macOS와 iOS 베타만 있습니다. CLI 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "앱을 열고 에이전트를 추가해 스레드에서 함께 일해 보세요. 더 구체적인 순서는 확인되지 않았습니다.",
     "usageCommand": "",
@@ -10795,7 +10795,7 @@
     ],
     "install": "npx를 쓸 수 있는 환경이 필요합니다. 아래와 같은 한 줄로 스킬 모음을 추가합니다.",
     "installCommand": "npx skills add jakubkrehel/skills",
-    "usage": "설치한 스킬 중 better-interface에 화면이나 흐름 전체의 검토를 맡겨 보세요. 호출하는 정확한 말은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치한 스킬 중 better-interface에 화면이나 흐름 전체의 검토를 맡겨 보세요. 호출하는 정확한 말은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/jakubkrehel/skills/blob/main/README.md"
   },
@@ -10943,7 +10943,7 @@
         "text": "AI가 이미지 없이도 고칠 소스를 찾아요."
       }
     ],
-    "install": "브라우저 선택 기능만 쓰려면 pnpm으로 core 패키지를 설치해요. 로컬 소스 찾기와 MCP 연결용 설치는 공식 문서에서 확인되지 않았어요.",
+    "install": "브라우저 선택 기능만 쓰려면 pnpm으로 core 패키지를 설치해요. 로컬 소스 찾기와 MCP 연결용 설치는 확인되지 않았어요.",
     "installCommand": "pnpm install @agentic-react/core",
     "usage": "설치 후 createSelectionToolkit으로 도구를 만들고 enable을 호출해 브라우저 선택 기능을 켜요. 이 방식은 실행 중인 화면은 읽지만 로컬 파일은 읽거나 고치지 못해요.",
     "usageCommand": "",
@@ -10968,7 +10968,7 @@
         "text": "깔끔한 Next.js 앱 코드가 만들어집니다."
       }
     ],
-    "install": "Node.js 24 이상과 지원되는 AI 코딩 에이전트가 필요합니다. 템플릿으로 내 저장소를 만들어 쓰는 방식이며, 공식 문서에서 확인되는 설치 명령은 없습니다.",
+    "install": "Node.js 24 이상과 지원되는 AI 코딩 에이전트가 필요합니다. 템플릿으로 내 저장소를 만들어 쓰는 방식이며, 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "개발 서버를 켜서 결과를 확인합니다. URL을 에이전트에 넘기는 구체적인 문구는 확인되지 않았습니다.",
     "usageCommand": "npm run dev",
@@ -11043,9 +11043,9 @@
         "text": "사용할수록 프로젝트에 맞게 더 잘 돕습니다."
       }
     ],
-    "install": "데스크톱 설치 프로그램과 thinkrail CLI 두 가지 형태가 있습니다. 공식 사이트 설치 섹션 또는 GitHub Releases 페이지에서 받습니다. 구체적인 설치 명령은 공식 문서에서 확인되지 않습니다.",
+    "install": "데스크톱 설치 프로그램과 thinkrail CLI 두 가지 형태가 있습니다. 공식 사이트 설치 섹션 또는 GitHub Releases 페이지에서 받습니다. 구체적인 설치 명령은 확인되지 않습니다.",
     "installCommand": "",
-    "usage": "설치 뒤 첫 사용 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 뒤 첫 사용 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/JetBrains/thinkrail/blob/main/README.md"
   },
@@ -11095,7 +11095,7 @@
     ],
     "install": "설치 방법은 확인되지 않았습니다. 저장소 README에서 폰트 설명과 이미지를 볼 수 있습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/Jihwan-Suh/JayeonSans/blob/main/README.md"
   },
@@ -11293,7 +11293,7 @@
         "text": "코드에서 확인할 수 있는 근거와 함께 위협, 기존 대책, 개선안이 나옵니다."
       }
     ],
-    "install": "저장소를 한 번 복제한 뒤 threat-model 스킬을 쓰는 에이전트에 연결합니다. 이미 설치되어 있는지 먼저 확인하라고 안내합니다. 연결하는 구체적인 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "저장소를 한 번 복제한 뒤 threat-model 스킬을 쓰는 에이전트에 연결합니다. 이미 설치되어 있는지 먼저 확인하라고 안내합니다. 연결하는 구체적인 명령은 확인되지 않았습니다.",
     "installCommand": "git clone https://github.com/jmanico/grim-prompter.git ~/grim-prompter",
     "usage": "설치 후 에이전트에 내 프로젝트 저장소를 가리키며 threat-model 스킬로 위협 모델을 만들어 달라고 요청해 보세요. 개인정보 처리 점검용 절차도 따로 있습니다.",
     "usageCommand": "",
@@ -11343,9 +11343,9 @@
         "text": "에이전트가 웹 페이지 작업 결과를 받아 가요."
       }
     ],
-    "install": "공식 문서에서 설치 방법이 일부만 확인되고 전체 순서는 확인되지 않아요. 명령은 적지 않았어요. 탐지 회피 기능이 있는 도구이므로 사이트 이용 규칙과 법을 지키는 범위에서만 쓰세요.",
+    "install": "설치 방법이 일부만 확인되고 전체 순서는 확인되지 않아요. 명령은 적지 않았어요. 탐지 회피 기능이 있는 도구이므로 사이트 이용 규칙과 법을 지키는 범위에서만 쓰세요.",
     "installCommand": "",
-    "usage": "설치 뒤 첫 사용 절차는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 뒤 첫 사용 절차는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/jo-inc/camofox-browser/blob/master/README.md"
   },
@@ -11418,9 +11418,9 @@
         "text": "에이전트와 사람이 구분 없이 만나 상호작용합니다."
       }
     ],
-    "install": "바로 해 보려면 웹사이트에서 구글 로그인으로 접속합니다. 직접 개발하려면 Rust와 Cargo, Node.js와 npm, WASM 빌드를 순서대로 돌릴 flock이 필요합니다. 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "바로 해 보려면 웹사이트에서 구글 로그인으로 접속합니다. 직접 개발하려면 Rust와 Cargo, Node.js와 npm, WASM 빌드를 순서대로 돌릴 flock이 필요합니다. 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "웹사이트에 구글 계정으로 로그인해 바로 플레이해 볼 수 있습니다. 개발 환경의 실행 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "웹사이트에 구글 계정으로 로그인해 바로 플레이해 볼 수 있습니다. 개발 환경의 실행 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/Julian-adv/OpenMMO/blob/master/README.md"
   },
@@ -11443,7 +11443,7 @@
         "text": "에이전트가 더 집중된 방식으로 작업을 끝냅니다."
       }
     ],
-    "install": "공식 문서에서는 설치 방법을 확인할 수 없습니다. 스킬은 저장소의 skills/ 폴더에 들어 있습니다.",
+    "install": "설치 방법을 확인할 수 없습니다. 스킬은 저장소의 skills/ 폴더에 들어 있습니다.",
     "installCommand": "",
     "usage": "사용법은 확인되지 않았습니다. README의 Available Skills 표에서 원하는 스킬을 찾아 보세요.",
     "usageCommand": "",
@@ -11520,7 +11520,7 @@
     ],
     "install": "설치가 필요 없습니다. GitHub 저장소의 claude-mythos-5.1.md와 claude-code-mythos-5.1.md 파일에서 읽습니다.",
     "installCommand": "",
-    "usage": "공식 문서에 사용법은 확인되지 않았습니다. 파일 내용을 읽는 용도로 보면 됩니다.",
+    "usage": "사용법은 확인되지 않았습니다. 파일 내용을 읽는 용도로 보면 됩니다.",
     "usageCommand": "",
     "source": "https://github.com/jungjin0003/Claude-Mythos-5.1-System-Prompt/blob/master/README.md"
   },
@@ -11620,7 +11620,7 @@
     ],
     "install": "Claude Code 구독 로그인, Python 3.10 이상, git, codex-security 플러그인이 필요하고 Node 22 이상도 쓰여요. 릴리스 파일을 받아 설치 스크립트를 실행해요.",
     "installCommand": "curl -fsSLO \"$BASE/$PKG.tar.gz\"\ntar xzf \"$PKG.tar.gz\"\nbash \"$PKG/skills/install.sh\" --copy --check",
-    "usage": "설치 확인 결과가 0이면 정상이에요. 이후 Claude Code에서 스킬로 보안 스캔을 시작하는 구체적 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 확인 결과가 0이면 정상이에요. 이후 Claude Code에서 스킬로 보안 스캔을 시작하는 구체적 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/kall/codex-security-claude-skills/blob/master/README.md"
   },
@@ -11993,9 +11993,9 @@
         "text": "비싼 모델은 글 쓰는 일에만 쓰여 토큰이 절약됩니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "사용법도 공식 문서에서 확인되지 않았습니다. 다만 디자인 선택 예제 문서는 기본적으로 오프라인에서 돌아가는 실행 가능한 예제라고 소개합니다.",
+    "usage": "사용법도 확인되지 않았습니다. 다만 디자인 선택 예제 문서는 기본적으로 오프라인에서 돌아가는 실행 가능한 예제라고 소개합니다.",
     "usageCommand": "",
     "source": "https://github.com/kerpopule/hermes-jev-skills/blob/main/README.md"
   },
@@ -12020,7 +12020,7 @@
     ],
     "install": "설치 없이 app.khoj.dev에서 바로 쓸 수 있어요. 내 컴퓨터에 직접 설치하려면 공식 문서의 setup 페이지를 따라 하세요.",
     "installCommand": "",
-    "usage": "app.khoj.dev에 접속해 질문을 해 보세요. 세부 사용 순서는 공식 문서에서 확인되지 않았어요.",
+    "usage": "app.khoj.dev에 접속해 질문을 해 보세요. 세부 사용 순서는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/khoj-ai/khoj/blob/master/README.md"
   },
@@ -12068,9 +12068,9 @@
         "text": "headroom 스킬로 출력을 줄여 QA할 여유를 남깁니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. Quick Start 내용이 잘려 있어 필요 조건도 알 수 없습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. Quick Start 내용이 잘려 있어 필요 조건도 알 수 없습니다.",
     "installCommand": "",
-    "usage": "설치 후 첫 사용 절차는 공식 문서에서 확인되지 않았습니다. 이 묶음에는 ponytail, graphify, headroom, frontend-token-trim 네 스킬이 들어 있습니다.",
+    "usage": "설치 후 첫 사용 절차는 확인되지 않았습니다. 이 묶음에는 ponytail, graphify, headroom, frontend-token-trim 네 스킬이 들어 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/kimyoungwopo/frontend-token-trim-skillpack/blob/main/README.md"
   },
@@ -12218,7 +12218,7 @@
         "text": "가져다 쓰면 부드러운 모션이 있는 화면이 돼요."
       }
     ],
-    "install": "React 19와 TypeScript, Next.js 또는 Vite, motion 패키지가 필요해요. shadcn CLI로 설치하거나 파일을 직접 복사해요. 구체적인 설치 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "React 19와 TypeScript, Next.js 또는 Vite, motion 패키지가 필요해요. shadcn CLI로 설치하거나 파일을 직접 복사해요. 구체적인 설치 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "설치한 컴포넌트를 import해서 페이지에 넣어 보세요. 예를 들어 components/arc/button/button의 Button을 불러와 쓸 수 있어요.",
     "usageCommand": "",
@@ -12295,7 +12295,7 @@
     ],
     "install": "Apple Silicon Mac가 필요해요. 설치 단계는 공식 문서 사이트(lakr233.github.io/vphone)에 있어요. 코딩 에이전트에게 설치를 맡기는 방법도 안내돼 있어요.",
     "installCommand": "",
-    "usage": "설치 이후 처음 할 일은 공식 문서 사이트를 보세요. 공식 문서에서는 확인되지 않았어요.",
+    "usage": "설치 이후 처음 할 일은 공식 문서 사이트를 보세요. 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/Lakr233/vphone-cli/blob/main/README.md"
   },
@@ -12345,7 +12345,7 @@
     ],
     "install": "Python 3.10에서 3.14 사이 버전과 uv 패키지 관리자를 권장합니다. 새 폴더에서 아래 명령으로 설치합니다.",
     "installCommand": "uv pip install langflow -U",
-    "usage": "설치 뒤 Langflow를 실행하고 화면에서 첫 흐름을 만들어 보세요. 실행 명령은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 뒤 Langflow를 실행하고 화면에서 첫 흐름을 만들어 보세요. 실행 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/langflow-ai/langflow/blob/main/README.md"
   },
@@ -12445,7 +12445,7 @@
     ],
     "install": "로컬 설치 방법을 확인할 수 없어요. 배포는 저장소의 배포 사용 안내 문서를 따르라고 해요.",
     "installCommand": "",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/LCNINE/almondyoung-server/blob/develop/README.md"
   },
@@ -12518,7 +12518,7 @@
         "text": "비밀 파일 같은 위반이 있으면 커밋이 막혀요."
       }
     ],
-    "install": "git 저장소가 필요해요. 설치 스크립트가 AGENTS.md와 규칙, 스킬, 훅을 저장소에 넣어요. 스크립트를 내려받는 방법은 공식 문서에서 확인되지 않았어요.",
+    "install": "git 저장소가 필요해요. 설치 스크립트가 AGENTS.md와 규칙, 스킬, 훅을 저장소에 넣어요. 스크립트를 내려받는 방법은 확인되지 않았어요.",
     "installCommand": "bash agents-scaffold.sh . --lang en --stack python --name payments --yes",
     "usage": "설치가 끝나면 새로 생긴 파일을 한 번에 커밋해 보세요.",
     "usageCommand": "git add AGENTS.md .claude .agents .gitattributes && git commit -m \"chore: add agents-scaffold\"",
@@ -12568,9 +12568,9 @@
         "text": "애니메이션과 반응형 화면을 갖춘 차트가 나옵니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인할 수 없습니다. 사이트 evilcharts.com에서 확인해 주세요.",
+    "install": "설치 방법은 확인할 수 없습니다. 사이트 evilcharts.com에서 확인해 주세요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다. 웹사이트에서 차트 컴포넌트를 둘러보세요.",
+    "usage": "사용법은 확인되지 않았습니다. 웹사이트에서 차트 컴포넌트를 둘러보세요.",
     "usageCommand": "",
     "source": "https://github.com/legions-developer/evilcharts/blob/main/README.md"
   },
@@ -12620,7 +12620,7 @@
     ],
     "install": "Node 22 이상과 Chrome, Edge, Chromium 중 하나가 필요합니다. 아래 명령으로 스킬을 설치합니다.",
     "installCommand": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
-    "usage": "설치 후 첫 사용 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 첫 사용 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/Leonxlnx/taste-skill/blob/main/README.md"
   },
@@ -12668,9 +12668,9 @@
         "text": "고친 뒤 결과를 측정해 확인해요."
       }
     ],
-    "install": "Claude Code가 필요해요. 플러그인 마켓플레이스를 추가한 뒤 플러그인을 설치하는 방법이 권장돼요. git clone으로도 설치할 수 있지만 그 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "Claude Code가 필요해요. 플러그인 마켓플레이스를 추가한 뒤 플러그인을 설치하는 방법이 권장돼요. git clone으로도 설치할 수 있지만 그 명령은 확인되지 않았어요.",
     "installCommand": "/plugin marketplace add leopard627/fire-your-seo-agency\n/plugin install fire-your-seo-agency@fire-your-seo-agency",
-    "usage": "설치하면 에이전트가 사이트를 점검하고 고친다고 소개돼 있어요. 구체적인 첫 요청 문장은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치하면 에이전트가 사이트를 점검하고 고친다고 소개돼 있어요. 구체적인 첫 요청 문장은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/leopard627/fire-your-seo-agency/blob/main/README.md"
   },
@@ -12743,7 +12743,7 @@
         "text": "문서 편집용 LibreOffice 프로그램이 만들어집니다."
       }
     ],
-    "install": "일반 설치용이 아닌 소스 저장소입니다. 이 저장소에는 풀 리퀘스트를 보내지 않고 Gerrit을 쓰며, zip 대신 공식 소스 번들을 받으라고 안내합니다. 설치 명령은 공식 문서에서 확인되지 않습니다.",
+    "install": "일반 설치용이 아닌 소스 저장소입니다. 이 저장소에는 풀 리퀘스트를 보내지 않고 Gerrit을 쓰며, zip 대신 공식 소스 번들을 받으라고 안내합니다. 설치 명령은 확인되지 않습니다.",
     "installCommand": "",
     "usage": "소스 빌드 후 첫 사용 순서는 확인되지 않았습니다. 코드 구조 개요는 README에서 읽을 수 있습니다.",
     "usageCommand": "",
@@ -12845,7 +12845,7 @@
     ],
     "install": "Homebrew로 최신 야간 빌드를 설치할 수 있어요. 직접 내려받은 실행 파일도 쓸 수 있고, 내려받은 파일은 실행 전에 버전 명령으로 확인하라고 안내돼요.",
     "installCommand": "brew install lightpanda-io/browser/lightpanda",
-    "usage": "설치한 뒤 버전을 확인하는 것부터 해 보세요. 그다음 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 버전을 확인하는 것부터 해 보세요. 그다음 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/lightpanda-io/browser/blob/main/README.md"
   },
@@ -12920,7 +12920,7 @@
     ],
     "install": "직접 설치하는 구체적 명령은 확인되지 않습니다. Self-Host 설치 문서가 따로 있고, 클라우드 서비스도 제공됩니다.",
     "installCommand": "",
-    "usage": "사용법 자체는 공식 문서에서 확인되지 않았습니다. 데모 사이트에서 먼저 둘러볼 수 있습니다.",
+    "usage": "사용법 자체는 확인되지 않았습니다. 데모 사이트에서 먼저 둘러볼 수 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/linkwarden/linkwarden/blob/main/README.md"
   },
@@ -13093,7 +13093,7 @@
         "text": "노치나 잠금 화면에서 승인해요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. 설정 단계에서 Claude Code 훅 설치 버튼을 쓴다고 나와요.",
+    "install": "설치 방법은 확인되지 않았어요. 설정 단계에서 Claude Code 훅 설치 버튼을 쓴다고 나와요.",
     "installCommand": "",
     "usage": "Coucou를 열고 설정에서 Claude Code 훅 설치를 눌러 보세요. 설정 파일은 백업되고 변경 내용을 먼저 보여 줘요.",
     "usageCommand": "",
@@ -13295,7 +13295,7 @@
     ],
     "install": "도메인이 하나 필요하고 Cloudflare Workers에 배포하는 방식입니다. 구체적인 설치 절차는 확인되지 않았으며 README가 배포 문서를 따로 안내합니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다. 배포 후에는 관리자 화면에서 사용자와 메일을 관리하는 기능이 있다고 소개되어 있습니다.",
+    "usage": "사용법은 확인되지 않았습니다. 배포 후에는 관리자 화면에서 사용자와 메일을 관리하는 기능이 있다고 소개되어 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/maillab/cloud-mail/blob/main/README.md"
   },
@@ -13718,7 +13718,7 @@
         "text": "반례를 소스 코드 줄에 연결해 고치게 돕습니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 별도 도구 설정이 필요하다고만 나와 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. 별도 도구 설정이 필요하다고만 나와 있습니다.",
     "installCommand": "",
     "usage": "설치 후 검증할 대상을 말해 formal-verify 스킬을 요청하세요.",
     "usageCommand": "Use formal-verify to check this queue's shutdown protocol and window arithmetic.",
@@ -13820,7 +13820,7 @@
     ],
     "install": "pip으로 안정 버전(0.7)을 설치해요. 설치 없이 uvx data_formulator로 바로 실행할 수도 있어요. 0.8 베타는 별도 버전으로 설치해요.",
     "installCommand": "pip install data_formulator",
-    "usage": "설치한 뒤 실행 화면에서 데이터를 불러오고 질문을 입력해 보세요. 실행 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 실행 화면에서 데이터를 불러오고 질문을 입력해 보세요. 실행 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/microsoft/data-formulator/blob/main/README.md"
   },
@@ -13870,7 +13870,7 @@
     ],
     "install": "설치 명령은 확인되지 않았습니다. 이 프로젝트는 주로 유지보수 상태이며 새 기능은 추가하지 않는다고 밝힙니다.",
     "installCommand": "",
-    "usage": "시작할 때는 공식 문서의 명령줄 퀵스타트를 따라 해 보라고 권장합니다. 구체적인 명령은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "시작할 때는 공식 문서의 명령줄 퀵스타트를 따라 해 보라고 권장합니다. 구체적인 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/microsoft/graphrag/blob/main/README.md"
   },
@@ -13943,7 +13943,7 @@
         "text": "배포에 쓸 best_skill.md 파일이 결과로 나옵니다."
       }
     ],
-    "install": "Python 3.10 이상이 필요합니다. 기본 설치 방법은 공식 문서에서 확인되지 않았고, 선택 사항인 모니터링 화면의 설치만 나와 있습니다.",
+    "install": "Python 3.10 이상이 필요합니다. 기본 설치 방법은 확인되지 않았고, 선택 사항인 모니터링 화면의 설치만 나와 있습니다.",
     "installCommand": "",
     "usage": "선택 사항인 모니터링 대시보드를 켜서 학습 진행을 볼 수 있습니다. 저장소를 내려받은 폴더에서 실행하며 기본 주소는 로컬 전용입니다.",
     "usageCommand": "pip install -e \".[webui]\"\npython -m skillopt_webui.app",
@@ -14120,7 +14120,7 @@
     ],
     "install": "설치 방법은 확인되지 않았어요. 자세한 내용은 원문 저장소의 패키지 안내를 읽어 보세요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/millionco/react-doctor/blob/main/README.md"
   },
@@ -14270,7 +14270,7 @@
     ],
     "install": "Node 24.15.0 이상이 필요하고, 윈도우에서는 Git for Windows도 필요해요. 사용하는 에이전트별 설치 명령은 저장소 Install 항목에서 골라 복사해요.",
     "installCommand": "",
-    "usage": "설치 이후 처음 해볼 일은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/mksglu/context-mode/blob/main/README.md"
   },
@@ -14293,7 +14293,7 @@
         "text": "에이전트가 화면을 읽고 누르며 결과를 검증합니다."
       }
     ],
-    "install": "설치 명령은 공식 문서에서 확인되지 않았습니다. 준비된 환경 이미지 ghcr.io/mobai-app/mobai-dev가 있다고만 나옵니다.",
+    "install": "설치 명령은 확인되지 않았습니다. 준비된 환경 이미지 ghcr.io/mobai-app/mobai-dev가 있다고만 나옵니다.",
     "installCommand": "",
     "usage": "처음 해볼 일은 확인되지 않았습니다. 공식 문서에는 Cursor 클라우드 에이전트나 개발 컨테이너에서 이 이미지를 쓸 수 있다고 나옵니다.",
     "usageCommand": "",
@@ -14345,7 +14345,7 @@
     ],
     "install": "Xcode 명령줄 도구, Android Platform Tools, Node.js v20 이상, MCP를 지원하는 에이전트가 필요합니다. 아래 명령은 컴퓨터에서 MCP 클라이언트를 찾아 설정할 곳을 고르게 해 줍니다.",
     "installCommand": "npx @mobilenext/mobile-mcp@latest install",
-    "usage": "설정을 마친 에이전트에게 연결된 기기나 시뮬레이터의 앱을 조작해 달라고 요청하세요. 구체적인 첫 요청 예시는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설정을 마친 에이전트에게 연결된 기기나 시뮬레이터의 앱을 조작해 달라고 요청하세요. 구체적인 첫 요청 예시는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/mobile-next/mobile-mcp/blob/main/README.md"
   },
@@ -14368,7 +14368,7 @@
         "text": "인터넷 없이 Mac 안에서 이미지가 만들어져요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. macOS용 앱이고, 모델 파일은 따로 준비해야 해요.",
+    "install": "설치 방법은 확인되지 않았어요. macOS용 앱이고, 모델 파일은 따로 준비해야 해요.",
     "installCommand": "",
     "usage": "모델을 변환하거나 내려받아 홈 폴더 아래 MochiDiffusion 모델 폴더에 이름 붙인 폴더로 넣어 보세요. 위치는 설정에서 바꿀 수 있어요.",
     "usageCommand": "",
@@ -14418,7 +14418,7 @@
         "text": "직무별 코워커가 문서 같은 실무 결과물을 만듭니다."
       }
     ],
-    "install": "Claude Cowork나 ChatGPT Work 중 하나를 정하고, 현재 앱이 제공하는 플러그인 설치 경로로 moai-pm부터 설치합니다. 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Claude Cowork나 ChatGPT Work 중 하나를 정하고, 현재 앱이 제공하는 플러그인 설치 경로로 moai-pm부터 설치합니다. 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "프로젝트를 열고 온라인 클래스 런칭 준비 프로젝트를 시작해 달라고 말해 보세요. 앱에서 /project를 지원하면 그것으로도 시작할 수 있습니다.",
     "usageCommand": "",
@@ -14543,9 +14543,9 @@
         "text": "C, Python, Go 등을 같은 동작의 Rust로 옮깁니다."
       }
     ],
-    "install": "skills 폴더 안의 세 스킬을 에이전트의 스킬 위치에 넣습니다. 세 개를 모두 설치하라고 안내하지만 구체적 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "skills 폴더 안의 세 스킬을 에이전트의 스킬 위치에 넣습니다. 세 개를 모두 설치하라고 안내하지만 구체적 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "설치 후 첫 사용 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 첫 사용 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/morganlinton/BeautifulRust/blob/main/README.md"
   },
@@ -14568,9 +14568,9 @@
         "text": "조사로 알아낸 내용을 확인합니다."
       }
     ],
-    "install": "공식 문서에서는 구체적인 설치 방법이 확인되지 않았습니다. Linux에서 일부 도구를 쓰려면 procps 호환 ps가 필요하다는 안내만 있습니다.",
+    "install": "구체적인 설치 방법이 확인되지 않았습니다. Linux에서 일부 도구를 쓰려면 procps 호환 ps가 필요하다는 안내만 있습니다.",
     "installCommand": "",
-    "usage": "설치 후 처음 해볼 일은 공식 문서에서 확인되지 않았습니다. 저장소의 docs/getting-started/installation.md를 확인하세요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았습니다. 저장소의 docs/getting-started/installation.md를 확인하세요.",
     "usageCommand": "",
     "source": "https://github.com/morluto/rea/blob/main/README.md"
   },
@@ -14595,7 +14595,7 @@
     ],
     "install": "가장 쉬운 방법은 macOS, Linux, Windows용 앱을 받는 거예요. Mac에서는 Homebrew로 설치할 수 있고, 저장소의 설치 스크립트도 쓸 수 있어요.",
     "installCommand": "brew install --cask msitarzewski/agency-agents/agency-agents",
-    "usage": "앱을 열어 에이전트 목록을 보고 쓸 도구에 설치해 보세요. 설치 뒤 개별 에이전트 호출법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "앱을 열어 에이전트 목록을 보고 쓸 도구에 설치해 보세요. 설치 뒤 개별 에이전트 호출법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/msitarzewski/agency-agents/blob/main/README.md"
   },
@@ -14620,7 +14620,7 @@
     ],
     "install": "npx로 한 번에 설치하거나 저장소를 git clone으로 받을 수 있어요. Anthropic과 관련 없는 커뮤니티 프로젝트예요.",
     "installCommand": "npx skills add mukul975/Anthropic-Cybersecurity-Skills",
-    "usage": "공식 문서에는 설치 후 호출 방법이 나와 있지 않아 확인되지 않았어요. Claude Code 등에서 바로 작동한다고만 적혀 있어요.",
+    "usage": "설치 후 호출 방법은 확인되지 않았어요. Claude Code 등에서 바로 작동한다고만 적혀 있어요.",
     "usageCommand": "",
     "source": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/main/README.md"
   },
@@ -14645,7 +14645,7 @@
     ],
     "install": "Claude Code가 필요해요. 플러그인 방식은 마켓플레이스를 추가한 뒤 플러그인을 설치해요. 프로젝트별로 쓰려면 CLAUDE.md 파일로 받는 방법도 있어요.",
     "installCommand": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills",
-    "usage": "설치 이후의 첫 사용법은 공식 문서에서 확인되지 않았어요. 설치한 지침이 Claude Code 행동에 적용돼요.",
+    "usage": "설치 이후의 첫 사용법은 확인되지 않았어요. 설치한 지침이 Claude Code 행동에 적용돼요.",
     "usageCommand": "",
     "source": "https://github.com/multica-ai/andrej-karpathy-skills/blob/main/README.md"
   },
@@ -14745,7 +14745,7 @@
     ],
     "install": "macOS 14 이상의 Mac이 필요하고 Homebrew로 앱을 설치합니다. Ubuntu 24.04용 설치 방법도 있지만 Linux 지원은 실험 단계입니다.",
     "installCommand": "brew install --cask muxy-app/tap/muxy",
-    "usage": "설치 후 첫 사용 절차는 공식 문서에서 확인되지 않았습니다. 기능 목록에는 분할 화면, 백그라운드 세션, Git 작업 폴더, 테마가 있습니다.",
+    "usage": "설치 후 첫 사용 절차는 확인되지 않았습니다. 기능 목록에는 분할 화면, 백그라운드 세션, Git 작업 폴더, 테마가 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/muxy-app/muxy/blob/main/README.md"
   },
@@ -14893,9 +14893,9 @@
         "text": "원하는 대로 바꾼 일관된 화면이 만들어져요."
       }
     ],
-    "install": "Flutter 앱에 넣는 패키지 설치 방법은 공식 문서에서 확인되지 않았어요. 코딩 에이전트용 스킬은 따로 설치할 수 있어요.",
+    "install": "Flutter 앱에 넣는 패키지 설치 방법은 확인되지 않았어요. 코딩 에이전트용 스킬은 따로 설치할 수 있어요.",
     "installCommand": "npx skills add nank1ro/flutter-shadcn-ui",
-    "usage": "공식 문서 사이트에서 컴포넌트를 직접 눌러 보고 코드를 확인해 보세요. 설치 이후의 구체적인 사용 순서는 공식 문서에서 확인되지 않았어요.",
+    "usage": "공식 문서 사이트에서 컴포넌트를 직접 눌러 보고 코드를 확인해 보세요. 설치 이후의 구체적인 사용 순서는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/nank1ro/flutter-shadcn-ui/blob/main/README.md"
   },
@@ -14995,7 +14995,7 @@
     ],
     "install": "앱만 쓰려면 공식 사이트의 다운로드 페이지에서 macOS, Windows, Linux용을 받으세요. Windows 설치 파일은 아직 서명되지 않아 SmartScreen 경고가 뜰 수 있고, 추가 정보에서 실행을 누르면 됩니다. 직접 빌드하려면 Node.js 22 이상, Rust, Docker가 필요하며 app 폴더에서 의존성을 설치합니다.",
     "installCommand": "cd app\npnpm install",
-    "usage": "설치 후 첫 사용 절차는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 첫 사용 절차는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/naveedharri/baalda/blob/main/README.md"
   },
@@ -15220,7 +15220,7 @@
     ],
     "install": "검색 스크립트에 Python 3이 필요해요. CLI를 전역 설치한 뒤 쓰는 AI 도구에 맞춰 init을 실행해요. 아래는 Claude Code용이에요.",
     "installCommand": "npm install -g ui-ux-pro-max-cli\nuipro init --ai claude",
-    "usage": "설치 이후 첫 사용 방법은 공식 문서에서 확인되지 않았어요. 모든 프로젝트에 쓰려면 --global 옵션으로 설치할 수 있어요.",
+    "usage": "설치 이후 첫 사용 방법은 확인되지 않았어요. 모든 프로젝트에 쓰려면 --global 옵션으로 설치할 수 있어요.",
     "usageCommand": "",
     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md"
   },
@@ -15318,9 +15318,9 @@
         "text": "PHP와 MySQL 또는 MariaDB에서 게시판을 돌립니다."
       }
     ],
-    "install": "PHP 7.1 이상과 MySQL 또는 MariaDB가 필요합니다. 자세한 설치 순서는 공식 문서에서 확인되지 않았습니다.",
+    "install": "PHP 7.1 이상과 MySQL 또는 MariaDB가 필요합니다. 자세한 설치 순서는 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다. 라이선스는 license.txt를 확인하세요.",
+    "usage": "사용법은 확인되지 않았습니다. 라이선스는 license.txt를 확인하세요.",
     "usageCommand": "",
     "source": "https://github.com/nid1104/zeroboard4-new/blob/main/README.md"
   },
@@ -15368,7 +15368,7 @@
         "text": "파일 공유, 브라우저 제어, 에이전트끼리의 협업이 한 앱에서 이뤄집니다."
       }
     ],
-    "install": "macOS 13 이상, Windows 10 이상(x64), Linux(x64·arm64, AppImage)에서 쓸 수 있습니다. 앱을 설치한 뒤 온보딩이나 설정에서 Download를 누르면 에이전트 실행 도구를 받아 줍니다. 앱 자체의 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "macOS 13 이상, Windows 10 이상(x64), Linux(x64·arm64, AppImage)에서 쓸 수 있습니다. 앱을 설치한 뒤 온보딩이나 설정에서 Download를 누르면 에이전트 실행 도구를 받아 줍니다. 앱 자체의 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "앱을 열고 온보딩에서 쓸 에이전트(Codex 또는 Claude Code)를 Download로 받은 뒤, 첫 에이전트에게 작은 작업을 맡겨 보세요.",
     "usageCommand": "",
@@ -15645,7 +15645,7 @@
     ],
     "install": "Docker(Compose v2), uv, build.nvidia.com에서 받은 NVIDIA API 키가 필요합니다. 저장소를 내려받고 .env.example을 .env로 복사한 뒤 API 키와 비밀번호 같은 값을 채웁니다.",
     "installCommand": "git clone https://github.com/NVIDIA/auto-ontology.git && cd auto-ontology\ncp .env.example .env",
-    "usage": "설치 후 Microsoft 샘플 판매 데이터베이스인 Wide World Importers로 Docker Compose 실행을 먼저 해보세요. 이후 실행 단계는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 Microsoft 샘플 판매 데이터베이스인 Wide World Importers로 Docker Compose 실행을 먼저 해보세요. 이후 실행 단계는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/NVIDIA/auto-ontology/blob/main/README.md"
   },
@@ -15670,7 +15670,7 @@
     ],
     "install": "skills CLI로 Elements 스킬을 설치해요. 저장소를 직접 빌드하려면 mise 설정과 Go 1.26이 필요해요.",
     "installCommand": "npx skills add https://github.com/nvidia/elements --skill elements",
-    "usage": "설치 뒤 AI 도우미에게 Elements 컴포넌트로 화면을 만들어 달라고 요청해 보세요. 자세한 첫 예제는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 뒤 AI 도우미에게 Elements 컴포넌트로 화면을 만들어 달라고 요청해 보세요. 자세한 첫 예제는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/NVIDIA/elements/blob/main/README.md"
   },
@@ -15795,7 +15795,7 @@
     ],
     "install": "설치 방법은 도구마다 달라서, 여러 도구를 쓰면 각각 따로 설치해야 해요. 도구별 구체적인 설치 명령은 확인할 수 없어요.",
     "installCommand": "",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/obra/superpowers/blob/main/README.md"
   },
@@ -15820,7 +15820,7 @@
     ],
     "install": "Claude Code 터미널에서 마켓플레이스를 추가하고 플러그인을 설치합니다. npx skills나 OpenCode용 설치 방법도 있습니다.",
     "installCommand": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills",
-    "usage": "공식 문서에서는 설치 후 처음 해볼 구체적인 사용 예시가 확인되지 않았습니다. 나중에 새 스킬을 받으려면 plugin update 명령을 씁니다.",
+    "usage": "설치 후 처음 해볼 구체적인 사용 예시가 확인되지 않았습니다. 나중에 새 스킬을 받으려면 plugin update 명령을 씁니다.",
     "usageCommand": "",
     "source": "https://github.com/obsidianmd/obsidian-skills/blob/main/README.md"
   },
@@ -15968,7 +15968,7 @@
         "text": "테마, 글꼴, 배경을 바꾸고 직접 설정합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 저장소의 매뉴얼 폴더와 공식 사이트에서 확인하세요.",
+    "install": "설치 방법은 확인되지 않았습니다. 저장소의 매뉴얼 폴더와 공식 사이트에서 확인하세요.",
     "installCommand": "",
     "usage": "매뉴얼의 시작하기 문서부터 읽어 보세요. 그 이후 구체적인 명령은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -16045,7 +16045,7 @@
     ],
     "install": "직접 서버에 배포하는 방식이고, README에 한 줄 설치 스크립트가 안내되어 있습니다. 내용을 확인한 뒤 실행하세요.",
     "installCommand": "",
-    "usage": "설치 후 앱을 연결하고 팀 지식에 관한 질문을 해 보세요. 연결 절차의 세부 내용은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 앱을 연결하고 팀 지식에 관한 질문을 해 보세요. 연결 절차의 세부 내용은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/onyx-dot-app/onyx/blob/main/README.md"
   },
@@ -16068,7 +16068,7 @@
         "text": "고정 크기 화면에서 보고, 고치고, 발표 모드로 넘겨요."
       }
     ],
-    "install": "터미널에서 새 슬라이드 프로젝트를 만들어요. 필요한 Node 버전은 공식 문서에서 확인되지 않았어요.",
+    "install": "터미널에서 새 슬라이드 프로젝트를 만들어요. 필요한 Node 버전은 확인되지 않았어요.",
     "installCommand": "npx @open-slide/cli init my-deck",
     "usage": "만든 폴더로 이동해 개발 서버를 켜고, 슬라이드에서 A 키를 눌러 에이전트 패널을 열어 보세요.",
     "usageCommand": "cd my-deck\nnpm run dev",
@@ -16093,9 +16093,9 @@
         "text": "오픈소스나 상용 백엔드 여러 곳으로 내보내요."
       }
     ],
-    "install": "공식 문서에서는 설치 방법을 확인할 수 없어요.",
+    "install": "설치 방법을 확인할 수 없어요.",
     "installCommand": "",
-    "usage": "공식 문서에는 설치 후 처음 해볼 일이 나와 있지 않아 확인되지 않았어요.",
+    "usage": "설치 후 처음 해볼 일은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/README.md"
   },
@@ -16193,9 +16193,9 @@
         "text": "Figma, Notion 같은 예제를 열어 구조를 참고합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 저장소의 plugins 폴더에서 예제를 읽을 수 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. 저장소의 plugins 폴더에서 예제를 읽을 수 있습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다. 먼저 plugins 폴더의 예제 구성을 살펴보세요.",
+    "usage": "사용법은 확인되지 않았습니다. 먼저 plugins 폴더의 예제 구성을 살펴보세요.",
     "usageCommand": "",
     "source": "https://github.com/openai/plugins/blob/main/README.md"
   },
@@ -16320,7 +16320,7 @@
     ],
     "install": "설치 방법은 확인되지 않았습니다. 공식 저장소 README의 Quick Start를 확인하세요.",
     "installCommand": "",
-    "usage": "실행 방법은 공식 문서에서 확인되지 않았습니다. 결과 JSON에는 요소 종류, 쪽 번호, 좌표, 내용이 들어갑니다.",
+    "usage": "실행 방법은 확인되지 않았습니다. 결과 JSON에는 요소 종류, 쪽 번호, 좌표, 내용이 들어갑니다.",
     "usageCommand": "",
     "source": "https://github.com/opendataloader-project/opendataloader-pdf/blob/main/README.md"
   },
@@ -16343,7 +16343,7 @@
         "text": "엔진에서 쓸 에셋과 게임 코드가 나와요."
       }
     ],
-    "install": "Codex, Claude Code, Gemini CLI 같은 코딩 에이전트가 필요해요. 저장소를 내려받는 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "Codex, Claude Code, Gemini CLI 같은 코딩 에이전트가 필요해요. 저장소를 내려받는 명령은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "GameFactory-3A 폴더에서 에이전트를 열고, 게임 요구사항과 함께 agent_skills/setting_overview.md를 먼저 읽게 하세요.",
     "usageCommand": "",
@@ -16420,7 +16420,7 @@
     ],
     "install": "노트북, Mac Mini, 클라우드 서버 어디에든 설치할 수 있습니다. 구체적인 설치 명령은 확인되지 않았고, 서버 운영은 별도 자체 호스팅 문서를 따르라고 안내합니다.",
     "installCommand": "",
-    "usage": "처음 할 일은 공식 문서에서 확인되지 않았습니다. 백엔드를 여러 환경에 두고 같은 화면에서 바꿔 쓸 수 있다는 설명이 있습니다.",
+    "usage": "처음 할 일은 확인되지 않았습니다. 백엔드를 여러 환경에 두고 같은 화면에서 바꿔 쓸 수 있다는 설명이 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/OpenHands/OpenHands/blob/main/README.md"
   },
@@ -16618,9 +16618,9 @@
         "text": "스크롤에 맞춰 바깥에서 안으로 날아드는 페이지가 완성됩니다."
       }
     ],
-    "install": "Claude Code 플러그인 설치를 권장하지만 설치 명령은 공식 문서에서 확인되지 않았습니다. Monid CLI, Higgsfield CLI, ffmpeg, Pillow가 있는 Python 3가 필요하고 영상과 이미지 생성에는 비용이 듭니다.",
+    "install": "Claude Code 플러그인 설치를 권장하지만 설치 명령은 확인되지 않았습니다. Monid CLI, Higgsfield CLI, ffmpeg, Pillow가 있는 Python 3가 필요하고 영상과 이미지 생성에는 비용이 듭니다.",
     "installCommand": "",
-    "usage": "처음 사용하는 방법은 공식 문서에서 확인되지 않았습니다. 필요한 CLI에 로그인하고 크레딧이나 잔액이 있는지 먼저 확인하세요.",
+    "usage": "처음 사용하는 방법은 확인되지 않았습니다. 필요한 CLI에 로그인하고 크레딧이나 잔액이 있는지 먼저 확인하세요.",
     "usageCommand": "",
     "source": "https://github.com/oso95/scroll-world/blob/main/README.md"
   },
@@ -16645,7 +16645,7 @@
     ],
     "install": "npx가 쓰이는 환경에서 아래 명령으로 설치합니다. Claude Code에서는 플러그인 마켓플레이스로, 프로젝트에 버전을 고정하려면 npm으로도 설치할 수 있습니다.",
     "installCommand": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
-    "usage": "공식 문서에는 설치 후 첫 사용 절차가 따로 나오지 않아 확인되지 않았습니다. 공식 문서는 계획이 디스크에 저장되고 매 턴 hook이 실행된다고만 설명합니다.",
+    "usage": "설치 후 첫 사용 절차는 확인되지 않았습니다. 공식 문서는 계획이 디스크에 저장되고 매 턴 hook이 실행된다고만 설명합니다.",
     "usageCommand": "",
     "source": "https://github.com/OthmanAdi/planning-with-files/blob/master/README.md"
   },
@@ -16768,9 +16768,9 @@
         "text": "LLM이 바로 쓸 수 있는 JSON이나 Markdown을 받습니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md"
   },
@@ -16893,7 +16893,7 @@
         "text": "영상 자막, 게시글, 저장소 정보를 정리된 형태로 받아요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. 로그인이 필요한 사이트는 전용 브라우저를 쓰며, 처음 쓸 때 크롬의 로그인 정보를 복사해요.",
+    "install": "설치 방법은 확인되지 않았어요. 로그인이 필요한 사이트는 전용 브라우저를 쓰며, 처음 쓸 때 크롬의 로그인 정보를 복사해요.",
     "installCommand": "",
     "usage": "사용 가능한 채널을 먼저 확인한 뒤 B站 검색이나 링크 읽기를 해보세요.",
     "usageCommand": "agent-reach channels\nagent-reach bilibili search \"大模型\"\nagent-reach read https://www.v2ex.com/t/123",
@@ -16993,7 +16993,7 @@
         "text": "자리를 비운 동안에도 에이전트 작업이 이어집니다."
       }
     ],
-    "install": "GitHub Releases에서 운영체제에 맞는 설치 파일을 받아 실행합니다. Windows, macOS, Linux용 파일이 있습니다. 설치 명령은 공식 문서에서 확인되지 않아 비워 둡니다.",
+    "install": "GitHub Releases에서 운영체제에 맞는 설치 파일을 받아 실행합니다. Windows, macOS, Linux용 파일이 있습니다. 설치 명령은 확인되지 않아 비워 둡니다.",
     "installCommand": "",
     "usage": "앱을 열고 프로젝트를 만든 뒤 claude 또는 codex 세션을 하나 시작해 보세요.",
     "usageCommand": "",
@@ -17043,7 +17043,7 @@
         "text": "Mac에서는 Chromium과 WebKit으로 웹을 봅니다."
       }
     ],
-    "install": "Mac 릴리스는 Stable, Nightly, Development 채널로 나뉘어 GitHub에서 받습니다. 설치 명령은 공식 문서에서 확인되지 않았습니다.",
+    "install": "Mac 릴리스는 Stable, Nightly, Development 채널로 나뉘어 GitHub에서 받습니다. 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "설치 후 첫 사용 절차는 확인되지 않았습니다. 제품 사이트와 가이드에서 확인하세요.",
     "usageCommand": "",
@@ -17070,7 +17070,7 @@
     ],
     "install": "PHP 8.3 이상, Composer, Apache 또는 Nginx, MariaDB가 필요합니다. 자세한 설치 방법은 공식 문서에 있고 설치 명령은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "설치 후 처음 할 일은 공식 문서에서 확인되지 않았습니다. 설치와 설정은 공식 문서를 보세요.",
+    "usage": "설치 후 처음 할 일은 확인되지 않았습니다. 설치와 설정은 공식 문서를 보세요.",
     "usageCommand": "",
     "source": "https://github.com/Paymenter/Paymenter/blob/master/README.md"
   },
@@ -17220,7 +17220,7 @@
     ],
     "install": "PHP 7.4 이상(2.9 버전 기준)과 Composer가 필요하고, 개발용 의존성으로 설치합니다.",
     "installCommand": "composer require --dev php-coveralls/php-coveralls",
-    "usage": "프로젝트에 .coveralls.yml 설정 파일을 두고 PHP 스크립트에서 vendor 폴더의 autoload 파일을 불러옵니다. 실행 명령은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "프로젝트에 .coveralls.yml 설정 파일을 두고 PHP 스크립트에서 vendor 폴더의 autoload 파일을 불러옵니다. 실행 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/php-coveralls/php-coveralls/blob/master/README.md"
   },
@@ -17243,7 +17243,7 @@
         "text": "탐색, 전략, 실행, 출시에 쓸 구조가 잡힌 결과를 받습니다."
       }
     ],
-    "install": "Claude Code와 Cowork용이며 Codex 등에서도 쓸 수 있습니다. 필요한 플러그인을 하나씩 설치하며, 마켓플레이스를 먼저 등록하는 1단계 명령은 공식 문서에서 확인되지 않습니다.",
+    "install": "Claude Code와 Cowork용이며 Codex 등에서도 쓸 수 있습니다. 필요한 플러그인을 하나씩 설치하며, 마켓플레이스를 먼저 등록하는 1단계 명령은 확인되지 않습니다.",
     "installCommand": "claude plugin install pm-toolkit@pm-skills\nclaude plugin install pm-product-discovery@pm-skills",
     "usage": "새 아이디어가 있으면 discover 명령으로 시작해 보세요. PRD를 쓸 때는 /write-prd, 출시 계획은 /plan-launch를 씁니다.",
     "usageCommand": "/discover",
@@ -17443,9 +17443,9 @@
         "text": "화면에서 읽은 인용과 함께 답변을 돌려받습니다."
       }
     ],
-    "install": "Node.js 18 이상과 Chrome이 필요하고 Linux, macOS, Windows에서 쓸 수 있습니다. 이 프로젝트는 2026년 9월부터 보관 처리되어 더 이상 관리되지 않습니다. 공식 문서에서는 설치 방법을 확인할 수 없었습니다.",
+    "install": "Node.js 18 이상과 Chrome이 필요하고 Linux, macOS, Windows에서 쓸 수 있습니다. 이 프로젝트는 2026년 9월부터 보관 처리되어 더 이상 관리되지 않습니다. 설치 방법을 확인할 수 없었습니다.",
     "installCommand": "",
-    "usage": "처음 한 번 setup_auth로 로그인해야 하며, 로그인 창이 보이는 화면이 필요합니다. 그 이후 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "처음 한 번 setup_auth로 로그인해야 하며, 로그인 창이 보이는 화면이 필요합니다. 그 이후 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/PleasePrompto/notebooklm-mcp/blob/main/README.md"
   },
@@ -17495,7 +17495,7 @@
     ],
     "install": "Linux, macOS, FreeBSD, Windows에서 쓰는 단일 실행 파일입니다. 패키지 관리자, 설치 스크립트, 소스 설치를 지원합니다. 아래는 Go가 있을 때 소스에서 설치하는 방법입니다.",
     "installCommand": "go install github.com/pranshuparmar/witr/cmd/witr@latest",
-    "usage": "설치한 witr 명령으로 궁금한 프로세스나 포트의 시작 원인을 조회해 봅니다. 정확한 첫 입력 형식은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치한 witr 명령으로 궁금한 프로세스나 포트의 시작 원인을 조회해 봅니다. 정확한 첫 입력 형식은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/pranshuparmar/witr/blob/main/README.md"
   },
@@ -17520,7 +17520,7 @@
     ],
     "install": "Git이 필요하고, 실행 전 작업 폴더에 커밋 안 된 파일이 없어야 해요. Claude Code에서는 마켓플레이스를 추가한 뒤 플러그인을 설치해요.",
     "installCommand": "/plugin marketplace add prekuter/dryforge\n/plugin install dryforge@dryforge",
-    "usage": "작업 폴더가 깨끗한지 먼저 확인하세요. 그 뒤의 구체적인 첫 사용 순서는 공식 문서에서 확인되지 않았어요.",
+    "usage": "작업 폴더가 깨끗한지 먼저 확인하세요. 그 뒤의 구체적인 첫 사용 순서는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/prekuter/dryforge/blob/main/README.md"
   },
@@ -17768,9 +17768,9 @@
         "text": "확인된 근거가 없으면 작업 종료를 허용하지 않습니다."
       }
     ],
-    "install": "git과 Node 22 이상이 필요합니다. 설치할 프로젝트에서 안내 프롬프트를 에이전트에 붙여 넣는 방식이며, 명령 전문은 공식 문서에서 확인되지 않았습니다.",
+    "install": "git과 Node 22 이상이 필요합니다. 설치할 프로젝트에서 안내 프롬프트를 에이전트에 붙여 넣는 방식이며, 명령 전문은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "설치 이후 첫 사용 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 이후 첫 사용 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/qkal/Canny/blob/main/README.md"
   },
@@ -18093,7 +18093,7 @@
         "text": "사용 후 회고로 하네스를 더 고쳐 가요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. Claude Code 플러그인으로 쓰는 도구예요.",
+    "install": "설치 방법은 확인되지 않았어요. Claude Code 플러그인으로 쓰는 도구예요.",
     "installCommand": "",
     "usage": "Claude Code에서 프로젝트에 맞는 하네스를 구성해 달라고 요청해 보세요.",
     "usageCommand": "build a harness for this project",
@@ -18318,7 +18318,7 @@
         "text": "코드 작성, 수정, 문서 갱신, 코드 질문 답변이 결과로 나와요."
       }
     ],
-    "install": "이 확장은 5월 15일에 종료됐다고 적혀 있어요. 설치 방법은 공식 문서에서 확인되지 않았고, 대안으로 ZooCode와 Cline이 안내돼 있어요.",
+    "install": "이 확장은 5월 15일에 종료됐다고 적혀 있어요. 설치 방법은 확인되지 않았고, 대안으로 ZooCode와 Cline이 안내돼 있어요.",
     "installCommand": "",
     "usage": "사용법은 종료 안내 때문에 확인되지 않았어요. 모드 설명이 궁금하면 공식 문서의 모드 사용법을 읽어 보세요.",
     "usageCommand": "",
@@ -18743,9 +18743,9 @@
         "text": "10개 이상의 페이지로 된 관리자 화면을 얻어요."
       }
     ],
-    "install": "공식 문서에서 설치 방법을 확인할 수 없어요. 이 저장소는 시작용 템플릿이 아니라고 안내돼 있어요.",
+    "install": "설치 방법을 확인할 수 없어요. 이 저장소는 시작용 템플릿이 아니라고 안내돼 있어요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았어요. 화면에 쓰인 컴포넌트는 src/components/ui/에서 볼 수 있어요.",
+    "usage": "사용법은 확인되지 않았어요. 화면에 쓰인 컴포넌트는 src/components/ui/에서 볼 수 있어요.",
     "usageCommand": "",
     "source": "https://github.com/satnaing/shadcn-admin/blob/main/README.md"
   },
@@ -19068,7 +19068,7 @@
         "text": "사용자가 승인한 뒤에야 작업하고 체크박스로 기록합니다."
       }
     ],
-    "install": "공식 문서에서 설치 방법을 확인할 수 없습니다. 이 스킬 파일은 feature-planner라는 이름의 SKILL.md 문서입니다.",
+    "install": "설치 방법을 확인할 수 없습니다. 이 스킬 파일은 feature-planner라는 이름의 SKILL.md 문서입니다.",
     "installCommand": "",
     "usage": "기능을 계획하거나 작업을 나누고 싶다고 요청하면 쓰이는 스킬입니다. 첫 단계는 요구사항 분석이며, 구체적인 실행 방법은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -19343,7 +19343,7 @@
         "text": "결과를 저장하거나 편집하고, 업로드한 뒤 링크를 복사합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. Windows용이며 계정 없이 쓸 수 있다고 소개되어 있습니다.",
+    "install": "설치 방법은 확인되지 않았습니다. Windows용이며 계정 없이 쓸 수 있다고 소개되어 있습니다.",
     "installCommand": "",
     "usage": "단축키로 화면 영역을 캡처한 뒤, 캡처 후 작업으로 클립보드 복사, 파일 저장, 편집기 열기, 업로드 중 원하는 것을 정해 보세요.",
     "usageCommand": "",
@@ -19370,7 +19370,7 @@
     ],
     "install": "macOS(Apple Silicon)는 Homebrew로 설치해요. Linux와 Windows는 릴리스 페이지에서 받을 수 있습니다.",
     "installCommand": "brew install --cask ShayanAbbas1/dbdelve/dbdelve",
-    "usage": "설치 후 앱을 실행해 보세요. 연결 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 후 앱을 실행해 보세요. 연결 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/ShayanAbbas1/dbdelve/blob/main/README.md"
   },
@@ -19520,7 +19520,7 @@
     ],
     "install": "Java JDK 17 이상과 jadx가 꼭 필요해요. 저장소를 내려받은 뒤 Claude Code에서 마켓플레이스를 추가하고 플러그인을 설치해요.",
     "installCommand": "git clone https://github.com/SimoneAvogadro/android-reverse-engineering-skill.git\n/plugin marketplace add /path/to/android-reverse-engineering-skill\n/plugin install android-reverse-engineering@android-reverse-engineering-skill",
-    "usage": "설치 이후의 구체적인 사용 예시는 공식 문서에서 확인되지 않았어요. 빠진 도구가 있으면 저장소의 install-dep.sh 스크립트로 설치할 수 있다고만 나와 있어요.",
+    "usage": "설치 이후의 구체적인 사용 예시는 확인되지 않았어요. 빠진 도구가 있으면 저장소의 install-dep.sh 스크립트로 설치할 수 있다고만 나와 있어요.",
     "usageCommand": "",
     "source": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/README.md"
   },
@@ -19620,7 +19620,7 @@
     ],
     "install": "Windows, macOS, Linux용 설치 파일을 skales.app에서 내려받아 설치해요. 휴대폰은 Google Play나 App Store에서 Skales Mobile을 받아요.",
     "installCommand": "",
-    "usage": "설치 후 첫 실행 절차는 공식 문서에서 확인되지 않았어요. ChatGPT, Claude 등을 쓰던 분은 Settings > Import에서 기존 내용을 가져올 수 있다고 안내돼 있어요.",
+    "usage": "설치 후 첫 실행 절차는 확인되지 않았어요. ChatGPT, Claude 등을 쓰던 분은 Settings > Import에서 기존 내용을 가져올 수 있다고 안내돼 있어요.",
     "usageCommand": "",
     "source": "https://github.com/skalesapp/skales/blob/main/README.md"
   },
@@ -19643,7 +19643,7 @@
         "text": "가끔 오류가 나도 자리를 비운 사이 작업을 이어가요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요. 처음 연결할 때 모델 제공처가 기본으로 설정돼 있지 않으니 직접 추가해야 해요.",
+    "install": "설치 방법은 확인되지 않았어요. 처음 연결할 때 모델 제공처가 기본으로 설정돼 있지 않으니 직접 추가해야 해요.",
     "installCommand": "",
     "usage": "모델 제공처를 연결한 뒤, 작업할 폴더 경로를 주고 실행해 새 세션을 시작해 보세요.",
     "usageCommand": "prospero .",
@@ -19693,9 +19693,9 @@
         "text": "같은 세션을 암호화된 모바일 앱에서도 보고 이어 갈 수 있습니다."
       }
     ],
-    "install": "이 저장소는 모바일 앱, 기존 CLI, 릴레이 서버를 담고 있고 데스크톱 앱은 별도 저장소입니다. 공식 문서에서는 설치 방법을 확인할 수 없습니다.",
+    "install": "이 저장소는 모바일 앱, 기존 CLI, 릴레이 서버를 담고 있고 데스크톱 앱은 별도 저장소입니다. 설치 방법을 확인할 수 없습니다.",
     "installCommand": "",
-    "usage": "설치 이후 첫 사용 방법은 공식 문서에서 확인되지 않았습니다. 기존 CLI는 터미널에서 Claude Code와 Codex를 감싸 휴대폰에서 이어 쓰게 해 준다고만 안내되어 있습니다.",
+    "usage": "설치 이후 첫 사용 방법은 확인되지 않았습니다. 기존 CLI는 터미널에서 Claude Code와 Codex를 감싸 휴대폰에서 이어 쓰게 해 준다고만 안내되어 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/slopus/happy/blob/main/README.md"
   },
@@ -19870,7 +19870,7 @@
     ],
     "install": "Claude Code가 필요합니다. 대화창에서 마켓플레이스를 등록하고 플러그인을 설치합니다. 신뢰하는 출처인지 확인하는 절차가 나올 수 있습니다.",
     "installCommand": "/plugin marketplace add sodam-ai/SoDam-Persona\n/plugin install sodam-persona@sodam-persona",
-    "usage": "설치 결과에 Run /reload-plugins to activate가 나오면 플러그인을 다시 불러오세요. 그 이후의 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 결과에 Run /reload-plugins to activate가 나오면 플러그인을 다시 불러오세요. 그 이후의 사용법은 확인되지 않았습니다.",
     "usageCommand": "/reload-plugins",
     "source": "https://github.com/sodam-ai/SoDam-Persona/blob/main/README.md"
   },
@@ -19943,7 +19943,7 @@
         "text": "손가락 프레임 안에서만 AI 영상이 보이는 결과를 저장해요."
       }
     ],
-    "install": "설치 없이 웹앱에서 쓸 수 있다고 나와요. 직접 실행하는 방법은 공식 문서에서 확인되지 않았어요.",
+    "install": "설치 없이 웹앱에서 쓸 수 있다고 나와요. 직접 실행하는 방법은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "웹앱에 영상을 올리고 3D 애니메이션 영화, 애니메이션, 클레이메이션, 수채화 중 스타일을 고르거나 직접 입력해 보세요. 변환은 몇 분 걸려요.",
     "usageCommand": "",
@@ -19993,9 +19993,9 @@
         "text": "서비스 정보와 진단 결과를 정리해서 받아요."
       }
     ],
-    "install": "설치 안내가 공식 문서에서 확인되지 않았어요. Claude Code, Codex, Cursor, pi에서 쓰는 플러그인이에요.",
+    "install": "설치 안내가 확인되지 않았어요. Claude Code, Codex, Cursor, pi에서 쓰는 플러그인이에요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 자세히 확인되지 않았어요. 소개 글에는 인증 설정, 진단, 카탈로그 검색 기능이 있다고 적혀 있어요.",
+    "usage": "사용법은 자세히 확인되지 않았어요. 소개 글에는 인증 설정, 진단, 카탈로그 검색 기능이 있다고 적혀 있어요.",
     "usageCommand": "",
     "source": "https://github.com/spotify/portal-ai-plugins/blob/main/README.md"
   },
@@ -20020,7 +20020,7 @@
     ],
     "install": "홈브루가 있으면 캐스크로 설치할 수 있어요. 앱을 직접 내려받는 방법도 있어요. 이름이 같은 다른 캐스크가 있으니 전체 이름을 써야 해요.",
     "installCommand": "brew install --cask stablyai/orca/orca",
-    "usage": "설치 이후의 첫 사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후의 첫 사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/stablyai/orca/blob/main/README.md"
   },
@@ -20143,7 +20143,7 @@
         "text": "남은 한도와 초기화 시각이 메뉴 막대에 보여요."
       }
     ],
-    "install": "macOS 14 이상이 필요해요. 일반 설치 방법은 공식 문서에서 확인되지 않았어요. 개발용으로는 저장소를 받아 Xcode로 열거나 스크립트를 실행해요.",
+    "install": "macOS 14 이상이 필요해요. 일반 설치 방법은 확인되지 않았어요. 개발용으로는 저장소를 받아 Xcode로 열거나 스크립트를 실행해요.",
     "installCommand": "",
     "usage": "앱을 한 번 실행한 뒤 설정의 Providers에서 쓰는 제공자를 켜세요. 그 제공자의 CLI나 계정에 로그인해 두어야 해요.",
     "usageCommand": "",
@@ -20270,7 +20270,7 @@
     ],
     "install": "공식 문서에서 확인되는 필요 조건은 npx 실행뿐입니다. 아래 형식에서 스킬 이름 자리에 목록의 이름을 넣습니다.",
     "installCommand": "npx sundial-hub add <name>",
-    "usage": "목록에서 마음에 드는 스킬 하나를 골라 설치해 봅니다. 설치 이후의 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "목록에서 마음에 드는 스킬 하나를 골라 설치해 봅니다. 설치 이후의 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/sundial-org/awesome-openclaw-skills/blob/main/README.md"
   },
@@ -20468,7 +20468,7 @@
         "text": "이슈를 해결했는지 평가 보고서로 확인합니다."
       }
     ],
-    "install": "swebench 설치 명령은 공식 문서에서 확인할 수 없습니다. 공식 문서에는 v5 CLI가 작업 저장소로 이미지를 만들며, ARM 기반 Mac에서는 Docker Buildx로 로컬 빌드가 필요하다고 나옵니다. 작업 저장소를 먼저 내려받아야 합니다.",
+    "install": "swebench 설치 명령은 확인할 수 없습니다. 공식 문서에는 v5 CLI가 작업 저장소로 이미지를 만들며, ARM 기반 Mac에서는 Docker Buildx로 로컬 빌드가 필요하다고 나옵니다. 작업 저장소를 먼저 내려받아야 합니다.",
     "installCommand": "",
     "usage": "작업 저장소를 내려받은 뒤 정답 패치로 설치가 잘 됐는지 확인해 보세요.",
     "usageCommand": "swebench eval verified --gold \\\n    -i sympy__sympy-20590 \\\n    --run-id validate-gold \\\n    --task-repo ./swe-bench-tasks",
@@ -20518,7 +20518,7 @@
         "text": "데이터 손실을 막고 공격에 안전한 것을 가장 중요한 목표로 둡니다."
       }
     ],
-    "install": "설치 명령은 확인되지 않았습니다. 시작 안내서를 읽으라고만 되어 있어 설치 방법은 확인되지 않았습니다.",
+    "install": "시작 안내서를 읽으라고만 되어 있어 설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "먼저 시작 안내서를 읽어 보세요. 백그라운드 실행 예시는 저장소의 etc 디렉터리에 있고, Windows·Mac·Linux용 GUI 구현도 따로 소개되어 있습니다.",
     "usageCommand": "",
@@ -20718,7 +20718,7 @@
         "text": "작업 화면이 보이고 필요하면 사용자가 직접 이어받습니다."
       }
     ],
-    "install": "에이전트, bsk 명령줄 도구, 브라우저 확장이 필요합니다. 먼저 명령줄 도구를 설치하고 에이전트용 스킬을 설치합니다. 확장 설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "에이전트, bsk 명령줄 도구, 브라우저 확장이 필요합니다. 먼저 명령줄 도구를 설치하고 에이전트용 스킬을 설치합니다. 확장 설치 방법은 확인되지 않았습니다.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/Tencent/BrowserSkill/main/install.sh | sh\nexport PATH=\"${BSK_INSTALL_DIR:-$HOME/.local/bin}:$PATH\"\nbsk install-skill",
     "usage": "설치한 터미널에서 버전을 확인해 bsk가 인식되는지 먼저 보세요.",
     "usageCommand": "bsk --version",
@@ -20768,7 +20768,7 @@
         "text": "apt나 pkg 명령으로 필요한 패키지를 더 설치합니다."
       }
     ],
-    "install": "안드로이드 7 이상 기기가 필요합니다. 공식 문서에서는 구체적인 설치 경로와 명령을 확인할 수 없습니다.",
+    "install": "안드로이드 7 이상 기기가 필요합니다. 구체적인 설치 경로와 명령을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "첫 사용 절차는 확인되지 않았습니다. 패키지 관리 방법은 Package Management 문서에서 볼 수 있다고만 안내되어 있습니다.",
     "usageCommand": "",
@@ -20820,7 +20820,7 @@
     ],
     "install": "macOS용 앱이고 무료예요. Homebrew로 설치하거나 릴리스 페이지에서 디스크 이미지를 받아 응용 프로그램으로 끌어 넣어요.",
     "installCommand": "brew install thaw",
-    "usage": "설치한 뒤 메뉴 막대 항목 몇 개를 숨겼다가 다시 불러와 보세요. 자세한 조작 순서는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 메뉴 막대 항목 몇 개를 숨겼다가 다시 불러와 보세요. 자세한 조작 순서는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/thaw-app/Thaw/blob/development/README.md"
   },
@@ -20843,9 +20843,9 @@
         "text": "판단에 따라 거래를 실행해요."
       }
     ],
-    "install": "Python 패키지로 설치해요. 필요한 다른 조건은 공식 문서에서 확인되지 않았어요.",
+    "install": "Python 패키지로 설치해요. 필요한 다른 조건은 확인되지 않았어요.",
     "installCommand": "pip install -U autohedge",
-    "usage": "설치 이후 첫 사용 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 이후 첫 사용 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/The-Swarm-Corporation/AutoHedge/blob/main/README.md"
   },
@@ -21070,7 +21070,7 @@
     ],
     "install": "홈페이지나 최신 릴리스에서 macOS, Windows, Linux용 파일을 받아요. 터미널에서는 설치 스크립트가 맞는 패키지를 골라 설치해요.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/tinyhumansai/openhuman/main/scripts/install.sh | bash",
-    "usage": "설치한 앱을 열어 시작해 보세요. 설치 뒤 구체적인 첫 작업은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 앱을 열어 시작해 보세요. 설치 뒤 구체적인 첫 작업은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/tinyhumansai/openhuman/blob/main/README.md"
   },
@@ -21143,9 +21143,9 @@
         "text": "git 가져오기와 올리기, LFS, 웹 화면, API를 쓸 수 있습니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았습니다. 확인된 필요 조건은 S3 호환 저장소나 GCS 버킷과 walgit.toml 설정 파일입니다.",
+    "install": "설치 방법은 확인되지 않았습니다. 확인된 필요 조건은 S3 호환 저장소나 GCS 버킷과 walgit.toml 설정 파일입니다.",
     "installCommand": "",
-    "usage": "walgit.toml에 접속 주소, 공개 주소, 접근 토큰을 적는 것이 첫 단계입니다. 서버 실행 방법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "walgit.toml에 접속 주소, 공개 주소, 접근 토큰을 적는 것이 첫 단계입니다. 서버 실행 방법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/tobi/walgit/blob/main/README.md"
   },
@@ -21168,7 +21168,7 @@
         "text": "출고 단계는 사람이 직접 실행합니다."
       }
     ],
-    "install": "공식 문서에서 설치 방법을 확인할 수 없습니다.",
+    "install": "설치 방법을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "처음 해볼 일은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -21245,7 +21245,7 @@
     ],
     "install": "가장 쉬운 방법은 ToolJet Cloud 계정을 만드는 것입니다. 직접 설치하려면 배포 문서를 따르고, 내 컴퓨터에서 가볍게 써 보려면 Docker 실행 방법이 공식 문서에 있습니다.",
     "installCommand": "",
-    "usage": "튜토리얼에 있는 시간 기록 앱 만들기 예제를 따라 해 보세요. 설치 이후의 다른 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "튜토리얼에 있는 시간 기록 앱 만들기 예제를 따라 해 보세요. 설치 이후의 다른 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/ToolJet/ToolJet/blob/main/README.md"
   },
@@ -21268,9 +21268,9 @@
         "text": "무슨 일이 생겼는지 보고 고칠 곳을 찾습니다."
       }
     ],
-    "install": "직접 서버에 설치하는 방식이라고 소개되지만, 설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "직접 서버에 설치하는 방식이라고 소개되지만, 설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/tracewayapp/traceway/blob/main/README.md"
   },
@@ -21345,7 +21345,7 @@
     ],
     "install": "데스크톱 앱을 내려받거나 터미널용 atlas-cli를 설치해요. CLI는 macOS와 Linux를 지원하고, 아래 설치 스크립트로 설치해요. 소스에서 빌드하려면 Bun과 Rust가 필요해요.",
     "installCommand": "curl -fsSL https://github.com/tryatlas/cli/releases/latest/download/install.sh | sh",
-    "usage": "설치한 뒤 평소 쓰던 코딩 에이전트를 실행해 보세요. 세션이 기록되고 커밋과 연결되어 팀 타임라인에 나타나요. 구체적인 첫 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 평소 쓰던 코딩 에이전트를 실행해 보세요. 세션이 기록되고 커밋과 연결되어 팀 타임라인에 나타나요. 구체적인 첫 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/tryatlas/atlas/blob/main/README.md"
   },
@@ -21545,7 +21545,7 @@
     ],
     "install": "tailwindcss가 먼저 설치되어 있어야 합니다. 아래 명령으로 나머지 패키지를 설치하고, utils.ts에 cn 함수를 추가합니다.",
     "installCommand": "npm install motion clsx tailwind-merge",
-    "usage": "utils.ts에 cn 함수를 넣고, 미디어 쿼리가 필요하면 공식 문서의 useMediaQuery 훅을 추가하세요. 개별 컴포넌트 사용법은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "utils.ts에 cn 함수를 넣고, 미디어 쿼리가 필요하면 공식 문서의 useMediaQuery 훅을 추가하세요. 개별 컴포넌트 사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/ui-layouts/cursify/blob/main/README.md"
   },
@@ -21695,7 +21695,7 @@
     ],
     "install": "영상 프로젝트 폴더에서 설치 명령을 실행합니다. Node.js 24 이상, ffmpeg, Python 3, Bash가 필요하고 Windows에서는 WSL을 씁니다.",
     "installCommand": "npx skills add unclejobs-ai/motion-video-skill --skill motion-video-production",
-    "usage": "설치 후 첫 사용 방법은 공식 문서에서 확인되지 않았습니다. Codex나 Claude Code처럼 Agent Skills를 읽는 환경에서 쓴다는 점만 확인됩니다.",
+    "usage": "설치 후 첫 사용 방법은 확인되지 않았습니다. Codex나 Claude Code처럼 Agent Skills를 읽는 환경에서 쓴다는 점만 확인됩니다.",
     "usageCommand": "",
     "source": "https://github.com/unclejobs-ai/motion-video-skill/blob/main/README.md"
   },
@@ -21743,7 +21743,7 @@
         "text": "무엇을 하는지는 저장소 원문에서 직접 확인해야 합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인할 수 없습니다. 저장소 원문 페이지에서 직접 확인해 주세요.",
+    "install": "설치 방법은 확인할 수 없습니다. 저장소 원문 페이지에서 직접 확인해 주세요.",
     "installCommand": "",
     "usage": "사용법은 확인되지 않았습니다. 저장소 원문을 먼저 읽어 보세요.",
     "usageCommand": "",
@@ -21770,7 +21770,7 @@
     ],
     "install": "윈도우, 맥, 리눅스용 Unsloth Desktop 앱을 공식 다운로드 페이지에서 내려받아 설치해요.",
     "installCommand": "",
-    "usage": "설치 후 첫 실행 방법은 공식 문서에서 확인되지 않았어요. 앱에서 모델을 실행하거나 학습하는 기능이 있다고만 나와요.",
+    "usage": "설치 후 첫 실행 방법은 확인되지 않았어요. 앱에서 모델을 실행하거나 학습하는 기능이 있다고만 나와요.",
     "usageCommand": "",
     "source": "https://github.com/unslothai/unsloth/blob/main/README.md"
   },
@@ -21845,7 +21845,7 @@
     ],
     "install": "Node.js 22.13 이상이 필요해요. 설정 명령을 실행하면 로그인 후 API 키가 만들어지고, CLI와 스킬 방식 또는 MCP 방식 중 하나를 고를 수 있어요. 더 높은 사용 한도를 위해 무료 API 키 발급을 권장해요.",
     "installCommand": "npx ctx7 setup",
-    "usage": "설치 뒤 첫 사용 방법은 공식 문서에서 확인되지 않았어요. 설정 단계에서 쓰는 AI 도구를 골라 연결해 두면 돼요.",
+    "usage": "설치 뒤 첫 사용 방법은 확인되지 않았어요. 설정 단계에서 쓰는 AI 도구를 골라 연결해 두면 돼요.",
     "usageCommand": "",
     "source": "https://github.com/upstash/context7/blob/master/README.md"
   },
@@ -21995,7 +21995,7 @@
     ],
     "install": "설치 방법은 확인되지 않았어요. 공식 문서 사이트에서 확인하세요.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "사용법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/vectorize-io/hindsight/blob/main/README.md"
   },
@@ -22193,7 +22193,7 @@
         "text": "React 기반 웹 앱이 만들어집니다."
       }
     ],
-    "install": "공식 문서인 README에서는 설치 방법을 확인할 수 없습니다.",
+    "install": "설치 방법을 확인할 수 없습니다.",
     "installCommand": "",
     "usage": "처음 해볼 일은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -22268,7 +22268,7 @@
         "text": "주관적 판단 대신 데이터에 근거한 평가 결과를 얻습니다."
       }
     ],
-    "install": "pip으로 PyPI에서 설치하며, 소스에서 설치하는 방법도 있습니다. Python 버전 등 다른 필요 조건은 공식 문서에서 확인되지 않았습니다.",
+    "install": "pip으로 PyPI에서 설치하며, 소스에서 설치하는 방법도 있습니다. Python 버전 등 다른 필요 조건은 확인되지 않았습니다.",
     "installCommand": "pip install ragas",
     "usage": "설치 후 완성된 예제 프로젝트를 내려받는 quickstart 명령으로 시작해 보세요.",
     "usageCommand": "ragas quickstart",
@@ -22320,7 +22320,7 @@
     ],
     "install": "Python 3.12 이상, VideoSDK 계정 키, Google API 키가 필요합니다. 가상환경을 켠 뒤 패키지를 설치합니다.",
     "installCommand": "pip install -r requirements.txt",
-    "usage": "먼저 로컬에서 에이전트를 실행해 본 뒤 SIP 트렁크를 설정해 실제 전화로 연결합니다. 공식 문서에 실행 명령은 확인되지 않았습니다.",
+    "usage": "먼저 로컬에서 에이전트를 실행해 본 뒤 SIP 트렁크를 설정해 실제 전화로 연결합니다. 실행 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/videosdk-community/ai-telephony-demo/blob/main-v4/README.md"
   },
@@ -22493,9 +22493,9 @@
         "text": "에이전트가 서버의 맥락을 꺼내 일에 써요."
       }
     ],
-    "install": "서버에는 uv, Python 3.10 이상, 임베딩 모델과 VLM을 가진 모델 제공자가 필요해요. 에이전트에게 설치 가이드를 따라 하게 할 수 있지만, 명령은 공식 문서에서 확인되지 않았어요.",
+    "install": "서버에는 uv, Python 3.10 이상, 임베딩 모델과 VLM을 가진 모델 제공자가 필요해요. 에이전트에게 설치 가이드를 따라 하게 할 수 있지만, 명령은 확인되지 않았어요.",
     "installCommand": "",
-    "usage": "서버를 띄운 뒤 서버 주소와 인증 여부를 확인하고 에이전트에 연결하세요. 연결 방법은 공식 문서에서 확인되지 않았어요.",
+    "usage": "서버를 띄운 뒤 서버 주소와 인증 여부를 확인하고 에이전트에 연결하세요. 연결 방법은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/volcengine/OpenViking/blob/main/README.md"
   },
@@ -22620,7 +22620,7 @@
     ],
     "install": "Chrome Web Store, Edge Add-ons, GitHub 수동 패키지로 설치할 수 있다고 나와 있습니다. 구체적인 설치 순서는 설치 가이드 문서를 확인하세요.",
     "installCommand": "",
-    "usage": "설치 후 첫 사용 순서는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 첫 사용 순서는 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/voyager-crew/voyager/blob/main/README.md"
   },
@@ -22645,7 +22645,7 @@
     ],
     "install": "Docker와 Docker Compose가 필요하고 2 vCPU, 4GB RAM, 20GB 여유 공간이 필요합니다. 설치 프로그램은 권한 있는 Docker 접근이 필요합니다. 반드시 허가받은 환경에서만 사용하세요.",
     "installCommand": "mkdir -p pentagi && cd pentagi\nwget -O installer.zip https://pentagi.com/downloads/linux/amd64/installer-latest.zip\n./installer",
-    "usage": "공식 문서에서는 설치 뒤 첫 로그인 안내가 별도 가이드로만 언급되어 구체적인 절차가 확인되지 않았습니다.",
+    "usage": "설치 뒤 첫 로그인 안내가 별도 가이드로만 언급되어 구체적인 절차가 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/vxcontrol/pentagi/blob/main/README.md"
   },
@@ -22693,7 +22693,7 @@
         "text": "자세한 내용은 GitHub 원문에서 확인합니다."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인할 수 없습니다. GitHub 저장소 원문에서 확인해야 합니다.",
+    "install": "설치 방법은 확인할 수 없습니다. GitHub 저장소 원문에서 확인해야 합니다.",
     "installCommand": "",
     "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
@@ -22845,7 +22845,7 @@
     ],
     "install": "Claude Code나 Codex CLI가 필요해요. 파이썬 표준 라이브러리만 쓰고 API 키나 유료 서비스는 필요 없어요. 저장소를 받아 스킬과 에이전트 파일을 Claude Code 폴더로 복사해요.",
     "installCommand": "git clone https://github.com/wing0828/ai-job-search-kr\ncp -r ai-job-search-kr/skills/job-application-kr ~/.claude/skills/\nmkdir -p ~/.claude/agents && cp ai-job-search-kr/agents/*.md ~/.claude/agents/",
-    "usage": "설치한 뒤 Claude Code에서 지원하려는 공고 찾기나 이력서 작성을 요청해 보세요. 구체적인 첫 명령은 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치한 뒤 Claude Code에서 지원하려는 공고 찾기나 이력서 작성을 요청해 보세요. 구체적인 첫 명령은 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/wing0828/ai-job-search-kr/blob/main/README.md"
   },
@@ -22918,7 +22918,7 @@
         "text": "버그 재현부터 원인 진단과 수정 시도까지 맡길 수 있어요."
       }
     ],
-    "install": "설치 방법은 공식 문서에서 확인되지 않았어요.",
+    "install": "설치 방법은 확인되지 않았어요.",
     "installCommand": "",
     "usage": "사용법 명령은 확인되지 않았어요. 공식 문서의 예시처럼 agents 폴더의 TypeScript 파일에서 모델과 도구를 고르고 할 일을 글로 적는 방식이에요.",
     "usageCommand": "",
@@ -22943,7 +22943,7 @@
         "text": "일부 주제에는 교수법 연구 기록이 붙어 있습니다."
       }
     ],
-    "install": "설치가 필요 없는 데이터 자료이며, 저장소의 data와 schema 폴더에서 읽습니다. 오디오 수업 앱은 player 폴더에 따로 있으나 설치 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "설치가 필요 없는 데이터 자료이며, 저장소의 data와 schema 폴더에서 읽습니다. 오디오 수업 앱은 player 폴더에 따로 있으나 설치 방법은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "data 폴더의 teaching-research.json을 열어 교수법 연구가 있는 주제 1,097건과 없는 815건을 확인해 봅니다.",
     "usageCommand": "",
@@ -22970,7 +22970,7 @@
     ],
     "install": "Python 3.8 이상과 youtube-transcript-api가 필요해요. 스킬 파일을 Claude 스킬 폴더에 복사하는 방법이 있어요. 영상 제목 같은 정보를 보려면 yt-dlp도 설치해요.",
     "installCommand": "pip install youtube-transcript-api\npip install yt-dlp",
-    "usage": "설치 뒤 Claude Code에서 유튜브 영상 주소를 주고 요약을 요청해 보세요. 구체적 사용 문구는 공식 문서에서 확인되지 않았어요.",
+    "usage": "설치 뒤 Claude Code에서 유튜브 영상 주소를 주고 요약을 요청해 보세요. 구체적 사용 문구는 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/wjgoarxiv/youtube-digest-skill/blob/main/README.md"
   },
@@ -22993,7 +22993,7 @@
         "text": "사람이 한 번 눌러 승인한 답장이 발송됩니다."
       }
     ],
-    "install": "로컬 개발에는 Node.js 22.18 이상 또는 24 이상이 필요합니다. 먼저 패키지를 설치하고 환경 변수 예시 파일을 복사한 뒤 로컬 데이터베이스를 준비합니다. Cloudflare에 배포하는 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "로컬 개발에는 Node.js 22.18 이상 또는 24 이상이 필요합니다. 먼저 패키지를 설치하고 환경 변수 예시 파일을 복사한 뒤 로컬 데이터베이스를 준비합니다. Cloudflare에 배포하는 방법은 확인되지 않았습니다.",
     "installCommand": "npm ci\ncp .dev.vars.example .dev.vars\nnpm run db:migrate:local\nnpm run db:seed:local",
     "usage": "개발 서버를 실행한 뒤 테스트용 메일 파일을 보내 받은 메일이 처리되는지 확인해 보세요. 로컬에서는 실제 답장 발송이 되지 않습니다.",
     "usageCommand": "npm run dev\nnpm run email:test",
@@ -23068,9 +23068,9 @@
         "text": "설치본 하나로 홈페이지, 커뮤니티, 쇼핑몰을 도메인별로 나눠 운영합니다."
       }
     ],
-    "install": "PHP 환경과 Composer가 필요합니다. 저장소를 받은 뒤 폴더로 들어가 composer install을 실행하세요. 파일을 받는 다른 방법도 있지만 공식 문서에서 확인되지 않았습니다.",
+    "install": "PHP 환경과 Composer가 필요합니다. 저장소를 받은 뒤 폴더로 들어가 composer install을 실행하세요. 파일을 받는 다른 방법도 있지만 확인되지 않았습니다.",
     "installCommand": "git clone https://github.com/wwiz-mublo/mublo.git\ncd mublo\ncomposer install",
-    "usage": "설치 이후 세부 절차는 공식 문서에서 확인되지 않았습니다. 먼저 테스트와 DI 규칙 검사를 실행해 설치 상태를 확인해 볼 수 있습니다.",
+    "usage": "설치 이후 세부 절차는 확인되지 않았습니다. 먼저 테스트와 DI 규칙 검사를 실행해 설치 상태를 확인해 볼 수 있습니다.",
     "usageCommand": "composer test\ncomposer check",
     "source": "https://github.com/wwiz-mublo/mublo/blob/main/README.md"
   },
@@ -23168,7 +23168,7 @@
         "text": "GitHub에 로그인하면 기록이 저장되고 다른 기기와 맞춰집니다."
       }
     ],
-    "install": "소스로 빌드하려면 Node.js 20.19 이상 또는 22.12 이상, Rust 1.77.2 이상, 사용 중인 OS의 Tauri 준비물이 필요합니다. 설치 파일 받는 방법은 공식 문서에서 확인되지 않았습니다.",
+    "install": "소스로 빌드하려면 Node.js 20.19 이상 또는 22.12 이상, Rust 1.77.2 이상, 사용 중인 OS의 Tauri 준비물이 필요합니다. 설치 파일 받는 방법은 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "앱 사이드바에서 Global Workspace를 열고 Claude Code 같은 에이전트를 고른 뒤, Preset을 눌러 스킬을 켜 보세요.",
     "usageCommand": "npm run cli -- skills install ./my-skill",
@@ -23195,7 +23195,7 @@
     ],
     "install": "설치 방법은 확인되지 않았습니다. 이 저장소는 Codex 스킬 설명 파일(SKILL.md)을 제공합니다.",
     "installCommand": "",
-    "usage": "처음 사용하는 방법은 공식 문서에서 확인되지 않았습니다. 사용자가 권한을 가진 공개 URL에만 쓰라고 명시되어 있습니다.",
+    "usage": "처음 사용하는 방법은 확인되지 않았습니다. 사용자가 권한을 가진 공개 URL에만 쓰라고 명시되어 있습니다.",
     "usageCommand": "",
     "source": "https://github.com/xintongw431-arch/webgl-runtime-cloner-skill/blob/main/SKILL.md"
   },
@@ -23245,7 +23245,7 @@
     ],
     "install": "skills.sh의 npx 명령으로 설치합니다. 스킬 폴더를 에이전트의 스킬 디렉터리에 직접 넣는 방법도 안내되어 있습니다.",
     "installCommand": "npx skills add yan-labs/serenity-aleabitoreddit",
-    "usage": "공식 문서에는 설치 이후 처음 입력할 말이나 명령이 나와 있지 않아 확인되지 않았습니다.",
+    "usage": "설치 이후 처음 입력할 말이나 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/yan-labs/serenity-aleabitoreddit/blob/main/README.md"
   },
@@ -23445,7 +23445,7 @@
     ],
     "install": "설치 방법은 공식 설치 문서에 정리되어 있습니다. Windows에서는 winget으로 설치할 수 있고, 소스 빌드에는 golang이 필요합니다.",
     "installCommand": "winget install --id yorukot.superfile",
-    "usage": "설치 후 처음 할 일은 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 후 처음 할 일은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/yorukot/superfile/blob/main/README.md"
   },
@@ -23645,7 +23645,7 @@
     ],
     "install": "Node.js가 설치되어 있고 npx를 실행할 수 있어야 합니다. 설치 명령 한 줄이면 됩니다.",
     "installCommand": "npx skills add zanwei/design-dna",
-    "usage": "설치 전에 어떤 스킬이 들어 있는지 목록으로 확인해 볼 수 있습니다. 설치 후 구체적인 첫 사용 절차는 공식 문서에서 확인되지 않았습니다.",
+    "usage": "설치 전에 어떤 스킬이 들어 있는지 목록으로 확인해 볼 수 있습니다. 설치 후 구체적인 첫 사용 절차는 확인되지 않았습니다.",
     "usageCommand": "npx skills add zanwei/design-dna --list",
     "source": "https://github.com/zanwei/design-dna/blob/main/README.md"
   },
@@ -23793,7 +23793,7 @@
         "text": "자연어로 묻고 관련 코드를 찾아 받습니다."
       }
     ],
-    "install": "벡터 데이터베이스용 Zilliz Cloud API 키와 임베딩용 OpenAI API 키가 필요합니다. 설정 파일 예시는 공식 문서에서 확인되지 않았습니다.",
+    "install": "벡터 데이터베이스용 Zilliz Cloud API 키와 임베딩용 OpenAI API 키가 필요합니다. 설정 파일 예시는 확인되지 않았습니다.",
     "installCommand": "",
     "usage": "프로젝트 폴더에서 Claude Code를 열고 이 코드베이스를 색인해 달라고 요청합니다. 색인 상태를 확인한 뒤 인증을 처리하는 함수를 찾아 달라는 식으로 검색하세요.",
     "usageCommand": "cd your-project-directory\nclaude",
@@ -23845,7 +23845,7 @@
     ],
     "install": "Python 3.10 이상, Claude Code CLI, Git이 필요합니다. macOS와 Linux에서는 설치 스크립트를 한 번 실행하고, Windows에서는 Git Bash에서 별도 스크립트를 씁니다.",
     "installCommand": "curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash",
-    "usage": "공식 문서에는 설치 이후 처음 입력할 명령이 나와 있지 않아 확인되지 않았습니다.",
+    "usage": "설치 이후 처음 입력할 명령은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/zubair-trabzada/geo-seo-claude/blob/main/README.md"
   },
