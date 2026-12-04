@@ -20595,7 +20595,7 @@
     ],
     "install": "설치 방법을 확인할 수 없습니다. 공식 문서의 Read the docs 링크에서 확인해야 합니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에 없어 확인되지 않았습니다. 공식 문서를 먼저 읽는 것이 좋습니다.",
+    "usage": "사용법은 확인되지 않았습니다. 공식 문서를 먼저 읽는 것이 좋습니다.",
     "usageCommand": "",
     "source": "https://github.com/TanStack/query/blob/main/README.md"
   },
@@ -22695,7 +22695,7 @@
     ],
     "install": "설치 방법은 공식 문서에서 확인할 수 없습니다. GitHub 저장소 원문에서 확인해야 합니다.",
     "installCommand": "",
-    "usage": "사용법은 공식 문서에 없어 확인되지 않았습니다.",
+    "usage": "사용법은 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/wanteddev/wanted-sans/blob/main/README.md"
   },
