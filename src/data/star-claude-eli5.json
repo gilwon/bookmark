@@ -5749,6 +5749,31 @@
     "usageCommand": "",
     "source": "https://github.com/designed-by-ai/skills/blob/main/README.md"
   },
+  "designs-here/designs.here": {
+    "summary": "화면 디자인을 골라 코드로 복사해 쓸 수 있는 자료실이에요.",
+    "steps": [
+      {
+        "icon": "👆",
+        "label": "원하는 디자인 선택",
+        "text": "버튼, 페이지 구역, 이메일 등에서 마음에 드는 것을 골라요."
+      },
+      {
+        "icon": "🎨",
+        "label": "모습 바꿔 보기",
+        "text": "밝기와 색을 고르고 React나 HTML 코드를 선택해요."
+      },
+      {
+        "icon": "📋",
+        "label": "내 작업에 복사",
+        "text": "미리 본 디자인의 코드나 코딩 도우미용 안내를 복사해요."
+      }
+    ],
+    "install": "무료 디자인은 designs.here 웹사이트에서 계정 없이 사용할 수 있어요. 웹사이트 자체를 내 컴퓨터에서 실행하려면 Node 22 이상이 필요하며 저장소를 내려받고 의존성을 설치하세요.",
+    "installCommand": "git clone https://github.com/designs-here/designs.here\ncd designs.here\nnpm install",
+    "usage": "웹사이트에서는 디자인을 열어 시험한 뒤 코드를 복사해 보세요. 내 컴퓨터에 설치했다면 개발 서버를 실행해 둘러볼 수 있어요.",
+    "usageCommand": "npm run dev",
+    "source": "https://github.com/designs-here/designs.here/blob/main/README.md"
+  },
   "deusdata/codebase-memory-mcp": {
     "summary": "코드와 문서를 지식 그래프로 묶어 AI 에이전트에 알려 주는 서버예요.",
     "steps": [
@@ -7099,6 +7124,31 @@
     "usageCommand": "",
     "source": "https://github.com/epoko77-ai/im-not-ai/blob/main/README.md"
   },
+  "ericjujianzou/rederive": {
+    "summary": "AI가 짠 코드를 직접 다시 설계해 보며 이해하게 돕는 스킬이에요.",
+    "steps": [
+      {
+        "icon": "📁",
+        "label": "코드 저장소 건네기",
+        "text": "내 프로젝트나 배우고 싶은 공개 저장소를 알려 줘요."
+      },
+      {
+        "icon": "❓",
+        "label": "설계 방법 질문",
+        "text": "만든 이유에서 시작해 각 부분을 어떻게 만들지 물어봐요."
+      },
+      {
+        "icon": "💡",
+        "label": "설계 결정 이해",
+        "text": "스스로 답하면서 설계 결정을 다시 이끌어 내고 설명할 힘을 길러요."
+      }
+    ],
+    "install": "git, bash, python3가 필요해요. 먼저 skills 도구로 이 스킬을 프로젝트에 추가해요.",
+    "installCommand": "npx skills add EricJujianZou/rederive",
+    "usage": "에이전트에서 스킬을 실행해 지금 있는 저장소부터 시작해요. 막히거나 문제를 건너뛰고 싶으면 평소 말로 이야기하면 돼요.",
+    "usageCommand": "/rederive",
+    "source": "https://github.com/EricJujianZou/rederive/blob/master/README.md"
+  },
   "ericlitman/open-pstack": {
     "summary": "Cursor의 pstack 스킬을 Claude Code·Codex·Grok에서 쓰게 한 것",
     "steps": [
@@ -7173,6 +7223,31 @@
     "usage": "DataForSEO API 키를 연결하고 Claude Code 같은 에이전트에 연결해 보세요. 구체적인 첫 작업은 제공 자료에서 확인되지 않았어요.",
     "usageCommand": "",
     "source": "https://github.com/every-app/open-seo/blob/main/README.md"
+  },
+  "everyinfra/everyinfra-agent-plugins": {
+    "summary": "AI가 지원 플랫폼의 공개 데이터를 조회하도록 연결해 주는 도구예요.",
+    "steps": [
+      {
+        "icon": "🙋",
+        "label": "궁금한 상품 요청",
+        "text": "스탠딩 책상의 가격과 평점을 비교해 달라고 평소 말로 부탁해요."
+      },
+      {
+        "icon": "🔎",
+        "label": "공개 데이터 조회",
+        "text": "AI가 데이터 API를 호출해 공개된 상품 정보를 찾아요."
+      },
+      {
+        "icon": "📊",
+        "label": "비교 결과 확인",
+        "text": "상품의 가격, 평점, 리뷰 수를 비교한 답을 받아요."
+      }
+    ],
+    "install": "사용하는 AI 도구에 EveryInfra MCP 서버 주소 https://api.everyinfra.com/mcp를 등록하고, 공식 연결 안내에 따라 인증을 설정해요.",
+    "installCommand": "",
+    "usage": "연결한 AI에게 아마존의 스탠딩 책상 검색 결과 상위 30개를 찾아 가격, 평점, 리뷰 수를 비교해 달라고 요청해 보세요. 허용된 공개 상품 정보만 조회하세요.",
+    "usageCommand": "",
+    "source": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/README.md"
   },
   "explainingdeveloper/ai-chat": {
     "summary": "Flutter와 Firebase로 채팅 앱을 따라 만드는 강의용 예제",
@@ -8449,6 +8524,31 @@
     "usageCommand": "jupyter lab notebooks/madewithml.ipynb",
     "source": "https://github.com/GokuMohandas/Made-With-ML#set-up"
   },
+  "google-gemini/demolab": {
+    "summary": "AI 코딩 도우미에게 심층 조사와 웹 디자인 방법을 더해 주는 모음이에요.",
+    "steps": [
+      {
+        "icon": "🎯",
+        "label": "주제나 요청 전달",
+        "text": "조사할 복잡한 주제나 만들 웹 화면의 요청을 알려 줘요."
+      },
+      {
+        "icon": "🧩",
+        "label": "알맞은 스킬 적용",
+        "text": "조사 스킬은 여러 보조 에이전트로 출처를 확인하고, 디자인 스킬은 화면 설계를 안내해요."
+      },
+      {
+        "icon": "📄",
+        "label": "보고서나 웹 화면",
+        "text": "출처를 단 조사 보고서나 요청에 맞게 다듬은 웹사이트와 웹 앱을 만들어요."
+      }
+    ],
+    "install": "Vercel 스킬 설치 도구로 필요한 스킬을 골라 설치해요. 심층 조사부터 써 보려면 deep-research 스킬을 추가하세요.",
+    "installCommand": "npx skills add google-gemini/demolab --skill deep-research",
+    "usage": "설치한 뒤 코딩 도우미에게 궁금한 주제를 주고, 출처를 확인해 인용이 있는 보고서로 정리해 달라고 요청해 보세요.",
+    "usageCommand": "",
+    "source": "https://github.com/google-gemini/demolab/blob/main/README.md"
+  },
   "google-labs-code/design.md": {
     "summary": "디자인 규칙을 AI 에이전트가 읽도록 적는 DESIGN.md 형식이에요.",
     "steps": [
@@ -8473,6 +8573,31 @@
     "usage": "DESIGN.md 파일을 하나 만들고 lint 명령으로 검사해 보세요. 오류와 경고 개수가 요약으로 나옵니다.",
     "usageCommand": "npx @google/design.md lint DESIGN.md",
     "source": "https://github.com/google-labs-code/design.md/blob/main/README.md"
+  },
+  "google-labs-code/stitch-skills": {
+    "summary": "코딩 도우미가 Google Stitch로 화면 디자인을 다루게 돕는 모음이에요.",
+    "steps": [
+      {
+        "icon": "💬",
+        "label": "원하는 화면 설명",
+        "text": "글이나 이미지로 만들고 싶은 화면을 알려 줘요."
+      },
+      {
+        "icon": "🧩",
+        "label": "디자인 기술 사용",
+        "text": "코딩 도우미가 Stitch와 연결해 화면을 만들거나 고쳐요."
+      },
+      {
+        "icon": "📱",
+        "label": "화면 디자인 완성",
+        "text": "새 화면이나 수정한 화면, 여러 디자인 안을 얻어요."
+      }
+    ],
+    "install": "Stitch MCP 서버 연결이 필요해요. Stitch에서 API 키를 만들거나 다른 인증 방법을 설정한 뒤, 쓰는 코딩 도우미에 서버를 추가하고 스킬을 설치하세요. 키는 저장소에 올리지 마세요.",
+    "installCommand": "npx skills add google-labs-code/stitch-skills --skill '*'",
+    "usage": "설치와 연결을 마친 뒤 코딩 도우미에게 원하는 화면을 말해 보세요. 예를 들어 로그인 화면에 로그인 유지 체크박스를 추가하고 버튼을 파란색으로 바꿔 달라고 요청할 수 있어요.",
+    "usageCommand": "",
+    "source": "https://github.com/google-labs-code/stitch-skills/blob/main/README.md"
   },
   "google/agents-cli": {
     "summary": "코딩 도우미가 Google Cloud용 AI 에이전트를 만들고 배포하게 돕는 CLI",
@@ -8623,6 +8748,31 @@
     "usage": "설치 마법사가 끝나면 코딩 에이전트에게 웹 작업을 맡겨 보세요. 설치 후 첫 실행 예시는 제공된 자료에서 확인되지 않았습니다.",
     "usageCommand": "",
     "source": "https://github.com/GoogleChrome/modern-web-guidance/blob/main/README.md"
+  },
+  "googlechrome/modern-web-guidance-src": {
+    "summary": "코딩 도우미에게 최신 웹 개발 방법을 찾아 알려 주는 도구예요.",
+    "steps": [
+      {
+        "icon": "❓",
+        "label": "웹 작업 질문",
+        "text": "대화창 애니메이션처럼 만들고 싶은 기능을 알려 줘요."
+      },
+      {
+        "icon": "🔎",
+        "label": "알맞은 안내 검색",
+        "text": "컴퓨터 안에서 관련 안내를 찾아 가져와요."
+      },
+      {
+        "icon": "📘",
+        "label": "코드 작성 참고",
+        "text": "코딩 도우미가 예시 코드, 주의점, 대체 방법을 참고해요."
+      }
+    ],
+    "install": "Node.js 22 이상이 필요해요. 설치 도우미를 실행하고 화면의 질문에 따라 설치하세요. 온라인에서는 익명 사용 통계를 보내요.",
+    "installCommand": "npx modern-web-guidance@latest install",
+    "usage": "설치한 뒤 코딩 도우미에게 웹 작업을 맡겨 보세요. 직접 안내를 찾으려면 대화창 배경 애니메이션을 검색해 볼 수 있어요.",
+    "usageCommand": "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\"",
+    "source": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/README.md"
   },
   "gooseworks-ai/goose-skills": {
     "summary": "광고·SEO·리드 발굴 등 마케팅 업무용 에이전트 스킬 모음",
@@ -10823,6 +10973,31 @@
     "usage": "개발 서버를 켜서 결과를 확인합니다. 자료에는 URL을 에이전트에 넘기는 구체적인 문구가 없어 확인되지 않았습니다.",
     "usageCommand": "npm run dev",
     "source": "https://github.com/JCodesMore/ai-website-cloner-template/blob/master/README.md"
+  },
+  "jdjwi/personal-agent": {
+    "summary": "카카오톡 대화방에 초대해 일정과 일을 맡기는 직접 운영형 AI예요.",
+    "steps": [
+      {
+        "icon": "💬",
+        "label": "대화방에서 부탁",
+        "text": "봇의 이름을 불러 약속 정리 같은 일을 부탁해요."
+      },
+      {
+        "icon": "🧠",
+        "label": "기억하고 처리",
+        "text": "Claude를 바탕으로 방별 기억을 참고해 일정을 정리해요."
+      },
+      {
+        "icon": "📅",
+        "label": "답장과 초대",
+        "text": "대화방에 답하고 구글 캘린더 초대를 보낼 수 있어요."
+      }
+    ],
+    "install": "macOS 빠른 시작에는 계속 켜 둘 Mac과 Claude API 키가 필요해요. 카카오톡 연결을 선택하면 봇 전용 전화번호가 필요하고, 비공식 클라이언트를 사용해 영구 제한을 포함한 계정 제재가 생길 수 있어요. 저장소를 내려받고 의존성을 설치한 뒤 설정을 시작해요.",
+    "installCommand": "git clone https://github.com/jdjwi/personal-agent.git && cd personal-agent\nnpm ci\nnpm run setup",
+    "usage": "설정을 마치면 내 컴퓨터에서 열리는 보드의 채팅으로 간단한 일정 정리를 부탁해 보세요. 메신저 연결은 나중에 선택할 수 있어요.",
+    "usageCommand": "",
+    "source": "https://github.com/jdjwi/personal-agent/blob/main/README.md"
   },
   "jellybrick/korean-prose-skill": {
     "summary": "번역한 티 나는 한글 글을 읽기 편하게 고쳐 줘요",
@@ -16174,6 +16349,31 @@
     "usageCommand": "",
     "source": "https://github.com/OpenDCAI/GameFactory-3A/blob/main/README.md"
   },
+  "openfilm/openfilm": {
+    "summary": "AI에게 영상 제작을 맡기고 함께 보며 고칠 수 있는 도구예요.",
+    "steps": [
+      {
+        "icon": "📝",
+        "label": "원하는 영상 설명",
+        "text": "길이, 주제, 음악처럼 만들고 싶은 내용을 AI에게 말해요."
+      },
+      {
+        "icon": "✂️",
+        "label": "장면 제작과 편집",
+        "text": "AI가 영상 자료와 음성을 찾고 장면을 만들어 이어 붙여요."
+      },
+      {
+        "icon": "🎬",
+        "label": "영상 보고 수정",
+        "text": "만들어지는 영상을 보며 원하는 부분을 짚어 고쳐요."
+      }
+    ],
+    "install": "macOS나 Windows에서는 공식 사이트에서 데스크톱 앱을 내려받을 수 있어요. 기존 코딩 AI에 기능을 추가하려면 Node 22.2 이상과 ffmpeg를 준비한 뒤 OpenFilm 스킬을 설치해요.",
+    "installCommand": "npx skills add openfilm/openfilm",
+    "usage": "앱의 내장 AI나 연결한 코딩 AI에게 내 명령줄 도구를 소개하는 20초 길이의 출시 영상을 음악과 함께 만들어 달라고 요청해 보세요. 완성 중인 장면을 확인하고 바꾸고 싶은 부분을 짚어 주세요.",
+    "usageCommand": "",
+    "source": "https://github.com/openfilm/openfilm/blob/main/README.md"
+  },
   "opengeos/geolibre": {
     "summary": "설치 없이 브라우저에서 지도 데이터를 보고 분석하는 오픈소스 GIS",
     "steps": [
@@ -17574,6 +17774,31 @@
     "usageCommand": "",
     "source": "https://github.com/qkal/Canny/blob/main/README.md"
   },
+  "qybaihe/bla": {
+    "summary": "내 프로그램의 배포 파일을 분석하기 어렵게 만드는 방어 도구예요.",
+    "steps": [
+      {
+        "icon": "📦",
+        "label": "빌드한 프로젝트",
+        "text": "배포용으로 만든 본인 프로젝트를 준비해요."
+      },
+      {
+        "icon": "🛡️",
+        "label": "분석 방어 강화",
+        "text": "처리할 파일을 확인한 뒤 역분석에 대비해 강화해요."
+      },
+      {
+        "icon": "📂",
+        "label": "별도 결과 폴더",
+        "text": "원본 빌드를 바꾸지 않고 일부 파일의 강화 사본을 만들어요."
+      }
+    ],
+    "install": "Node.js 22.23.4 이상인 22 버전 또는 24.0.0 이상이 필요해요. 별도 전역 설치 없이 npx로 실행할 수 있어요.",
+    "installCommand": "",
+    "usage": "본인 프로젝트를 빌드한 뒤 파일을 바꾸지 않는 미리보기로 처리 대상과 제외 대상을 확인해 보세요.",
+    "usageCommand": "npx -y bla-agents@3.8.0 harden . --dry-run",
+    "source": "https://github.com/qybaihe/bla/blob/main/README.md"
+  },
   "radiumcoders/23rd.dev": {
     "summary": "shadcn/ui 레지스트리로 복사해 쓰는 감각적인 UI 컴포넌트 모음이에요.",
     "steps": [
@@ -18548,6 +18773,31 @@
     "usage": "스킬 설치와 MCP 연결을 마쳤다면 에이전트에게 예시처럼 요청해 보세요. 투명 배경의 포션 아이콘 네 개를 같은 스타일로 만들어 달라고 하면 됩니다.",
     "usageCommand": "",
     "source": "https://github.com/scenario-labs/skills/blob/main/README.md"
+  },
+  "scrolltide/ai-studio-skill": {
+    "summary": "스크롤하면 화면이 움직이는 웹사이트를 만드는 Claude용 무료 스킬이에요.",
+    "steps": [
+      {
+        "icon": "📝",
+        "label": "원하는 사이트 설명",
+        "text": "만들 웹사이트의 주제와 스크롤할 때 보고 싶은 장면을 알려 줘요."
+      },
+      {
+        "icon": "🛠️",
+        "label": "예시 바탕 제작",
+        "text": "Claude가 무료 예시를 골라 실행한 뒤 글, 색, 영상 등을 맞춰 바꿔요."
+      },
+      {
+        "icon": "📱",
+        "label": "화면 확인 결과",
+        "text": "컴퓨터와 휴대전화에서 점검해 고친 프로젝트와 화면 사진을 건네줘요."
+      }
+    ],
+    "install": "Claude Code에서는 마켓플레이스를 추가하고 플러그인을 설치해요. Claude.ai와 데스크톱 앱에서는 압축 파일을 스킬로 올리며 코드 실행을 켜야 해요. 화면 사진을 찍으려면 프로젝트마다 Playwright와 Chromium도 한 번 설치해요.",
+    "installCommand": "/plugin marketplace add scrolltide/ai-studio-skill\n/plugin install ai-studio@scrolltide",
+    "usage": "처음에는 달리기 대회를 소개하는 한 페이지 사이트처럼 주제를 정하고, 스크롤에 따라 코스가 그려지게 해 달라고 요청해 보세요.",
+    "usageCommand": "",
+    "source": "https://github.com/scrolltide/ai-studio-skill/blob/main/README.md"
   },
   "searxng/searxng": {
     "summary": "여러 검색 서비스 결과를 모아 보여 주면서 사용자를 추적하지 않는 검색 엔진이에요.",
@@ -20098,6 +20348,31 @@
     "usage": "Claude Code 플러그인으로 설치했다면 /mcp를 열어 treg를 고르고 로그인하세요. 로그인하면 treg의 도구가 나타납니다.",
     "usageCommand": "/mcp",
     "source": "https://github.com/superdesigndev/treg/blob/main/README.md"
+  },
+  "supermemoryai/supermemory": {
+    "summary": "AI와 나눈 중요한 내용을 기억해 다음 대화에서 꺼내 주는 도구예요.",
+    "steps": [
+      {
+        "icon": "💬",
+        "label": "평소처럼 대화",
+        "text": "좋아하는 방식이나 진행 중인 프로젝트를 AI에게 말해요."
+      },
+      {
+        "icon": "🗂️",
+        "label": "중요한 것 저장",
+        "text": "사실, 취향, 프로젝트 맥락을 골라 프로젝트별로 나눠 저장해요."
+      },
+      {
+        "icon": "💡",
+        "label": "다음에 떠올리기",
+        "text": "다음 대화에서 AI가 이전에 나눈 내용을 알고 이어 가요."
+      }
+    ],
+    "install": "내 컴퓨터에서 직접 실행하려면 Supermemory local을 설치해요. npx를 쓰는 방법은 Node.js의 npx를 실행할 수 있는 환경에서 시작해요. 첫 실행 때 안내에 따라 사용할 AI 모델을 설정해요.",
+    "installCommand": "npx supermemory local",
+    "usage": "로컬 서버의 첫 설정을 마치고 내 앱의 API 연결 주소를 localhost:6767로 지정해 보세요. 앱에서 짧은 메모를 저장하고 다시 찾을 수 있는지 확인해 보세요.",
+    "usageCommand": "",
+    "source": "https://github.com/supermemoryai/supermemory/blob/main/README.md"
   },
   "supertone-oss-archive/supertonic": {
     "summary": "인터넷 없이 내 기기에서 여러 언어 음성을 만드는 TTS 도구예요. 보관된 저장소예요.",
