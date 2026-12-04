@@ -95,7 +95,7 @@ export function StarCard({
               )}
               {star.source === "manual" && (
                 <Badge variant="outline" className="text-[10px]">
-                  수동
+                  직접 추가
                 </Badge>
               )}
               {delta !== 0 && (

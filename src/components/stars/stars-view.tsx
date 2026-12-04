@@ -168,7 +168,7 @@ export function StarsView({
     if (selection.selectedCount === 0) return;
     if (
       !confirm(
-        `선택한 Star ${selection.selectedCount}개를 로컬 목록에서 삭제할까요?\n(GitHub unstar는 하지 않습니다. 수동 추가 레포는 동기화해도 다시 생기지 않습니다.)`
+        `선택한 Star ${selection.selectedCount}개를 로컬 목록에서 삭제할까요?\nGitHub unstar는 하지 않습니다. 직접 추가한 레포는 동기화해도 다시 생기지 않습니다.`
       )
     ) {
       return;
@@ -249,7 +249,7 @@ export function StarsView({
       const name =
         (data as { repoFullName?: string }).repoFullName || raw;
       setRepoInput("");
-      setAddMsg(`「${name}」을(를) 목록에 추가했습니다.`);
+      setAddMsg(`"${name}"을(를) 목록에 추가했습니다.`);
       router.refresh();
     } catch (err) {
       setAddError(err instanceof Error ? err.message : "레포 추가 실패");
@@ -283,7 +283,7 @@ export function StarsView({
         <div>
           <h1 className="text-lg font-medium tracking-[-0.02em]">GitHub Stars</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Star 동기화 또는 레포 직접 추가로로 관리합니다.
+            Star 동기화 또는 레포 직접 추가로 관리합니다.
             {initialStars.length > 0 && ` · 총 ${initialStars.length}개`}
             {changeCount > 0 && (
               <span className="text-indigo-600 dark:text-indigo-300">
@@ -317,7 +317,7 @@ export function StarsView({
         <p className="text-sm font-medium">레포 직접 추가</p>
         <p className="text-xs text-muted-foreground">
           <code className="text-[11px]">owner/repo</code> 또는 GitHub URL.
-          수동 추가는 동기화 시 목록에서 지워지지 않습니다.
+          직접 추가한 레포는 동기화 시 목록에서 지워지지 않습니다.
         </p>
         <div className="flex flex-col gap-2 sm:flex-row">
           <Input
@@ -353,8 +353,8 @@ export function StarsView({
 
       {changeCount > 0 && (
         <div className="rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-2 text-sm text-indigo-900 dark:text-indigo-100">
-          신규 {newCount} · 업데이트 {updatedCount}. 카드를 확인한 뒤 「모두
-          확인」을 누르면 뱃지가 사라집니다.
+          신규 {newCount} · 업데이트 {updatedCount}. 카드를 확인한 뒤 &quot;변경 {changeCount}건
+          모두 확인&quot;을 누르면 뱃지가 사라집니다.
         </div>
       )}
 

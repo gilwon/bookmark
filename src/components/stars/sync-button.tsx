@@ -78,7 +78,7 @@ export function SyncButton({
       const parts = [`총 ${count}개`];
       if (added > 0) parts.push(`신규 ${added}`);
       if (updated > 0) parts.push(`업데이트 ${updated}`);
-      if (starsChanged > 0) parts.push(`⭐변동 ${starsChanged}`);
+      if (starsChanged > 0) parts.push(`Star 수 변동 ${starsChanged}`);
       if (removed > 0) parts.push(`제거 ${removed}`);
       if (added === 0 && updated === 0 && removed === 0) {
         setMessage(`${count}개 동기화 · 변경 없음`);

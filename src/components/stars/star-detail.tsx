@@ -177,7 +177,7 @@ export function StarDetail({
             <Pin
               className={cn("h-4 w-4", star.isFavorite && "fill-current")}
             />
-            {star.isFavorite ? "고정됨" : "고정"}
+            {star.isFavorite ? "즐겨찾기 해제" : "즐겨찾기"}
           </Button>
           <a
             href={star.url}
