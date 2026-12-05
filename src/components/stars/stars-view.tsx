@@ -2,7 +2,7 @@
 
 import { Plus, Star, X } from "lucide-react";
 import Link from "next/link";
-import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
   STAR_CATEGORIES,
@@ -11,12 +11,18 @@ import {
 } from "@/lib/types";
 import { useSelection } from "@/hooks/use-selection";
 import { bulkDeleteByIds } from "@/lib/bulk-delete";
-import { matchesSearchTokens } from "@/lib/list-utils";
+import {
+  clampPage,
+  DEFAULT_PAGE_SIZE,
+  matchesSearchTokens,
+  slicePage,
+} from "@/lib/list-utils";
 import { cn } from "@/lib/utils";
 import { StarRow } from "@/components/stars/star-card";
 import { SyncButton } from "@/components/stars/sync-button";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
+import { ListPagination } from "@/components/ui/list-pagination";
 import { Input } from "@/components/ui/input";
 import {
   SearchSuggestInput,
@@ -58,6 +64,8 @@ export function StarsView({
   );
   const [changeFilter, setChangeFilter] = useState(() => oneOf(params.get("change"), CHANGE_FILTERS));
   const [sortKey, setSortKey] = useState(() => oneOf(params.get("sort"), SORT_KEYS));
+  const [page, setPage] = useState(() => Math.max(1, Math.trunc(Number(params.get("page"))) || 1));
+  const listTop = useRef<HTMLDivElement>(null);
   const deferredQ = useDeferredValue(q);
   const [previewId, setPreviewId] = useState<string | null>(null);
   const [showAdd, setShowAdd] = useState(false);
@@ -126,6 +134,7 @@ export function StarsView({
     if (language !== "all") next.set("lang", language);
     if (changeFilter !== "all") next.set("change", changeFilter);
     if (sortKey !== "created") next.set("sort", sortKey);
+    if (page > 1) next.set("page", String(page));
     const query = next.toString();
     sessionStorage.setItem(STAR_LIST_QUERY_KEY, query);
     const timer = window.setTimeout(() => {
@@ -133,7 +142,7 @@ export function StarsView({
       window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
     }, 300);
     return () => window.clearTimeout(timer);
-  }, [q, category, language, changeFilter, sortKey, urlQuery]);
+  }, [q, category, language, changeFilter, sortKey, page, urlQuery]);
 
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -194,9 +203,29 @@ export function StarsView({
     [filtered]
   );
 
-  const filteredIds = useMemo(() => filtered.map((s) => s.id), [filtered]);
-  const selection = useSelection(filteredIds);
-  const preview = filtered.find((s) => s.id === previewId);
+  const currentPage = clampPage(page, filtered.length, DEFAULT_PAGE_SIZE);
+  const pageItems = useMemo(
+    () => slicePage([...favorites, ...others], currentPage, DEFAULT_PAGE_SIZE),
+    [favorites, others, currentPage]
+  );
+  const pageFavorites = pageItems.filter((s) => s.isFavorite);
+  const pageOthers = pageItems.filter((s) => !s.isFavorite);
+
+  const pageIds = useMemo(() => pageItems.map((s) => s.id), [pageItems]);
+  const selection = useSelection(pageIds);
+  const preview = pageItems.find((s) => s.id === previewId);
+
+  function fromFirstPage<T>(set: (value: T) => void) {
+    return (value: T) => {
+      set(value);
+      setPage(1);
+    };
+  }
+
+  function goPage(next: number) {
+    setPage(next);
+    listTop.current?.scrollIntoView({ block: "start" });
+  }
 
   async function deleteSelected() {
     if (selection.selectedCount === 0) return;
@@ -417,14 +446,14 @@ export function StarsView({
               <SearchSuggestInput
                 placeholder="레포 이름, 설명, 사용법, 토픽…"
                 value={q}
-                onChange={setQ}
+                onChange={fromFirstPage(setQ)}
                 suggestions={searchSuggestions}
               />
             </div>
             <select
               aria-label="정렬"
               value={sortKey}
-              onChange={(e) => setSortKey(oneOf(e.target.value, SORT_KEYS))}
+              onChange={(e) => fromFirstPage(setSortKey)(oneOf(e.target.value, SORT_KEYS))}
               className={cn(selectClass, "sm:w-32")}
             >
               <option value="created">최근 등록순</option>
@@ -434,7 +463,7 @@ export function StarsView({
             <select
               aria-label="변경"
               value={changeFilter}
-              onChange={(e) => setChangeFilter(oneOf(e.target.value, CHANGE_FILTERS))}
+              onChange={(e) => fromFirstPage(setChangeFilter)(oneOf(e.target.value, CHANGE_FILTERS))}
               className={cn(selectClass, "sm:w-36")}
             >
               <option value="all">변경 전체</option>
@@ -445,7 +474,7 @@ export function StarsView({
             <select
               aria-label="언어"
               value={language}
-              onChange={(e) => setLanguage(e.target.value)}
+              onChange={(e) => fromFirstPage(setLanguage)(e.target.value)}
               className={cn(selectClass, "sm:w-36")}
             >
               <option value="all">전체 언어</option>
@@ -463,7 +492,7 @@ export function StarsView({
                 key={slug}
                 type="button"
                 aria-pressed={category === slug}
-                onClick={() => setCategory(slug)}
+                onClick={() => fromFirstPage(setCategory)(slug)}
                 className={cn(
                   buttonVariants({ variant: category === slug ? "default" : "outline", size: "sm" }),
                   "h-8 shrink-0 px-2.5 text-xs"
@@ -474,8 +503,10 @@ export function StarsView({
             ))}
           </div>
 
+          <div ref={listTop} className="scroll-mt-16" />
+
           <SelectionToolbar
-            total={filtered.length}
+            total={pageItems.length}
             selectedCount={selection.selectedCount}
             allSelected={selection.allSelected}
             someSelected={selection.someSelected}
@@ -489,7 +520,7 @@ export function StarsView({
               {filtered.length === 0 && (
                 <EmptyState title="조건에 맞는 Star가 없습니다." className="mx-auto my-8" />
               )}
-              {favorites.length > 0 && (
+              {pageFavorites.length > 0 && (
                 <section className="space-y-2">
                   <h2 className="flex items-center gap-1.5 text-sm font-semibold">
                     <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
@@ -498,10 +529,10 @@ export function StarsView({
                       {favorites.length}
                     </span>
                   </h2>
-                  {renderRows(favorites)}
+                  {renderRows(pageFavorites)}
                 </section>
               )}
-              {others.length > 0 && (
+              {pageOthers.length > 0 && (
                 <section className="space-y-2">
                   {favorites.length > 0 && (
                     <h2 className="text-sm font-semibold">
@@ -511,9 +542,15 @@ export function StarsView({
                       </span>
                     </h2>
                   )}
-                  {renderRows(others)}
+                  {renderRows(pageOthers)}
                 </section>
               )}
+              <ListPagination
+                page={currentPage}
+                total={filtered.length}
+                pageSize={DEFAULT_PAGE_SIZE}
+                onChange={goPage}
+              />
             </div>
             {preview && (
               <aside
