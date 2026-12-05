@@ -16,7 +16,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { parseStarDetailJson } from "@/lib/star-detail";
 import { isMostlyKorean } from "@/lib/star-readme-ko";
-import type { GithubStar } from "@/lib/types";
+import { STAR_LIST_QUERY_KEY, type GithubStar } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 function needsReadmeTranslation(star: GithubStar, canTranslate: boolean): boolean {
@@ -153,6 +153,12 @@ export function StarDetail({
       <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
         <Link
           href="/stars"
+          onClick={(e) => {
+            const query = sessionStorage.getItem(STAR_LIST_QUERY_KEY);
+            if (!query || e.metaKey || e.ctrlKey || e.shiftKey) return;
+            e.preventDefault();
+            router.push(`/stars?${query}`);
+          }}
           className="inline-flex min-h-10 items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           <ArrowLeft className="h-4 w-4" />

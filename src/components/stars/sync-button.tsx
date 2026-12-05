@@ -1,4 +1,3 @@
-// GitHub Star 동기화 버튼 — 변경 요약 메시지 표시
 "use client";
 
 import { RefreshCw } from "lucide-react";
@@ -32,7 +31,6 @@ function formatRelative(iso: string): string {
   return `${Math.floor(diffSec / 86400)}일 전`;
 }
 
-/** Star 목록 동기화 + A: 신규/업데이트/제거 요약 */
 export function SyncButton({
   lastSynced,
   hasGithub = false,
@@ -110,7 +108,7 @@ export function SyncButton({
   }, [autoSync, hasGithub, handleSync]);
 
   return (
-    <div className="flex flex-col items-stretch gap-1 sm:items-end">
+    <div className="flex flex-wrap items-center justify-end gap-2">
       <Button
         onClick={() => void handleSync()}
         disabled={loading || !hasGithub}
@@ -125,22 +123,22 @@ export function SyncButton({
         {loading ? "동기화 중…" : "Star 동기화"}
       </Button>
       {loading && phase && (
-        <p className="max-w-xs text-right text-xs text-muted-foreground">
+        <p className="max-w-xs text-xs text-muted-foreground">
           {phase}
         </p>
       )}
       {!loading && message && (
-        <p className="max-w-sm text-right text-xs font-medium text-indigo-600 dark:text-indigo-300">
+        <p className="max-w-sm text-xs font-medium text-indigo-600 dark:text-indigo-300">
           {message}
         </p>
       )}
       {!loading && !message && localLast && (
-        <p className="max-w-xs text-right text-xs text-muted-foreground">
+        <p className="max-w-xs text-xs text-muted-foreground">
           마지막 동기화 · {formatRelative(localLast)}
         </p>
       )}
       {!hasGithub && (
-        <p className="max-w-xs text-right text-xs text-amber-600 dark:text-amber-400">
+        <p className="max-w-xs text-xs text-amber-600 dark:text-amber-400">
           GitHub 로그인 후 동기화할 수 있습니다.
         </p>
       )}

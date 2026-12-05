@@ -1,15 +1,21 @@
-// Stars 페이지 — 정렬·수동 추가·필터·동기화·선택 삭제
 "use client";
 
-import { Plus, Star } from "lucide-react";
-import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
-import type { GithubStar } from "@/lib/types";
+import { Plus, Star, X } from "lucide-react";
+import Link from "next/link";
+import { useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import {
+  STAR_CATEGORIES,
+  STAR_LIST_QUERY_KEY,
+  type StarListItem,
+} from "@/lib/types";
 import { useSelection } from "@/hooks/use-selection";
 import { bulkDeleteByIds } from "@/lib/bulk-delete";
-import { StarCard } from "@/components/stars/star-card";
+import { matchesSearchTokens } from "@/lib/list-utils";
+import { cn } from "@/lib/utils";
+import { StarRow } from "@/components/stars/star-card";
 import { SyncButton } from "@/components/stars/sync-button";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
 import { Input } from "@/components/ui/input";
 import {
@@ -19,18 +25,23 @@ import {
 import { SelectionToolbar } from "@/components/ui/selection-toolbar";
 
 type Props = {
-  initialStars: GithubStar[];
+  initialStars: StarListItem[];
   hasGithub: boolean;
   lastSynced: string | null;
   autoSyncOnEmpty: boolean;
 };
 
-type SortKey = "name" | "stars" | "created";
+const SORT_KEYS = ["created", "name", "stars"] as const;
+const CHANGE_FILTERS = ["all", "changed", "new", "updated"] as const;
+const CATEGORY_FILTERS = ["all", ...Object.keys(STAR_CATEGORIES), "none"];
+
+function oneOf<T extends string>(value: string | null, allowed: readonly T[]): T {
+  return allowed.find((a) => a === value) ?? allowed[0];
+}
 
 const selectClass =
   "flex h-9 w-full rounded-md border border-border bg-input px-3 text-sm text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
 
-/** Star 목록 UI + 정렬·수동 추가 + 변경 필터 */
 export function StarsView({
   initialStars,
   hasGithub,
@@ -38,12 +49,18 @@ export function StarsView({
   autoSyncOnEmpty,
 }: Props) {
   const router = useRouter();
-  const [q, setQ] = useState("");
-  const [language, setLanguage] = useState("all");
-  const [changeFilter, setChangeFilter] = useState<
-    "all" | "changed" | "new" | "updated"
-  >("all");
-  const [sortKey, setSortKey] = useState<SortKey>("name");
+  const params = useSearchParams();
+  const urlQuery = params.toString();
+  const [q, setQ] = useState(() => params.get("q") ?? "");
+  const [category, setCategory] = useState(() => oneOf(params.get("cat"), CATEGORY_FILTERS));
+  const [language, setLanguage] = useState(
+    () => initialStars.find((s) => s.language === params.get("lang"))?.language ?? "all"
+  );
+  const [changeFilter, setChangeFilter] = useState(() => oneOf(params.get("change"), CHANGE_FILTERS));
+  const [sortKey, setSortKey] = useState(() => oneOf(params.get("sort"), SORT_KEYS));
+  const deferredQ = useDeferredValue(q);
+  const [previewId, setPreviewId] = useState<string | null>(null);
+  const [showAdd, setShowAdd] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [acking, setAcking] = useState(false);
   const [repoInput, setRepoInput] = useState("");
@@ -102,10 +119,35 @@ export function StarsView({
     return items;
   }, [initialStars]);
 
+  useEffect(() => {
+    const next = new URLSearchParams();
+    if (q) next.set("q", q);
+    if (category !== "all") next.set("cat", category);
+    if (language !== "all") next.set("lang", language);
+    if (changeFilter !== "all") next.set("change", changeFilter);
+    if (sortKey !== "created") next.set("sort", sortKey);
+    const query = next.toString();
+    sessionStorage.setItem(STAR_LIST_QUERY_KEY, query);
+    const timer = window.setTimeout(() => {
+      if (new URLSearchParams(window.location.search).toString() === query) return;
+      window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
+    }, 300);
+    return () => window.clearTimeout(timer);
+  }, [q, category, language, changeFilter, sortKey, urlQuery]);
+
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const s of initialStars) {
+      const key = s.category ?? "none";
+      counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    return counts;
+  }, [initialStars]);
+
   const filtered = useMemo(() => {
-    const needle = q.trim().toLowerCase();
     const list = initialStars.filter((s) => {
       if (language !== "all" && s.language !== language) return false;
+      if (category !== "all" && (s.category ?? "none") !== category) return false;
       if (changeFilter === "changed") {
         if (s.changeKind !== "new" && s.changeKind !== "updated") return false;
       } else if (changeFilter === "new" && s.changeKind !== "new") {
@@ -113,21 +155,14 @@ export function StarsView({
       } else if (changeFilter === "updated" && s.changeKind !== "updated") {
         return false;
       }
-      if (!needle) return true;
-      const hay = [
-        s.repoFullName,
-        s.description ?? "",
-        s.language ?? "",
-        ...s.topics,
-      ]
-        .join(" ")
-        .toLowerCase();
-      return hay.includes(needle);
+      return matchesSearchTokens(
+        [s.repoFullName, s.description, s.language, ...s.topics, s.searchText].join(" "),
+        deferredQ
+      );
     });
 
     const sorted = [...list];
     sorted.sort((a, b) => {
-      // 변경 뱃지 우선은 유지하되, 같은 그룹 안에서 선택 정렬
       const aw = a.changeKind ? 1 : 0;
       const bw = b.changeKind ? 1 : 0;
       if (aw !== bw) return bw - aw;
@@ -142,16 +177,14 @@ export function StarsView({
         if (d !== 0) return d;
         return a.repoFullName.localeCompare(b.repoFullName, "en");
       }
-      // 등록순 (createdAt 최신 먼저)
       const ta = Date.parse(a.createdAt) || 0;
       const tb = Date.parse(b.createdAt) || 0;
       if (tb !== ta) return tb - ta;
       return a.repoFullName.localeCompare(b.repoFullName, "en");
     });
     return sorted;
-  }, [initialStars, language, q, changeFilter, sortKey]);
+  }, [initialStars, language, category, deferredQ, changeFilter, sortKey]);
 
-  // 즐겨찾기는 별도 섹션으로 분리해서 보여준다
   const favorites = useMemo(
     () => filtered.filter((s) => s.isFavorite),
     [filtered]
@@ -163,6 +196,7 @@ export function StarsView({
 
   const filteredIds = useMemo(() => filtered.map((s) => s.id), [filtered]);
   const selection = useSelection(filteredIds);
+  const preview = filtered.find((s) => s.id === previewId);
 
   async function deleteSelected() {
     if (selection.selectedCount === 0) return;
@@ -209,7 +243,6 @@ export function StarsView({
       return;
     }
 
-    // 클라이언트 선검사 — owner/repo 형태면 목록과 대소문자 무시 비교
     const clientKey = raw
       .replace(/^(?:https?:\/\/)?(?:www\.)?github\.com\//i, "")
       .replace(/\.git$/i, "")
@@ -237,7 +270,6 @@ export function StarsView({
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        // 409 중복 등 — 등록하지 않고 메시지만 표시
         const errMsg =
           (data as { error?: string }).error ||
           (res.status === 409
@@ -258,152 +290,163 @@ export function StarsView({
     }
   }
 
-  const showFilters = initialStars.length > 0;
-
-  // 섹션별 카드 그리드 — 즐겨찾기/전체 두 곳에서 재사용
-  function renderGrid(list: GithubStar[]) {
+  function renderRows(list: StarListItem[]) {
     return (
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
+      <ul className="divide-y divide-border overflow-hidden rounded-lg border border-border bg-card">
         {list.map((s) => (
-          <StarCard
+          <StarRow
             key={s.id}
             star={s}
-            selectable
             selected={selection.isSelected(s.id)}
-            onToggleSelect={() => selection.toggle(s.id)}
+            previewing={s.id === previewId}
+            onToggleSelect={selection.toggle}
+            onPreview={setPreviewId}
           />
         ))}
-      </div>
+      </ul>
     );
   }
 
+  const chips = [
+    ["all", "전체", initialStars.length] as const,
+    ...Object.entries({ ...STAR_CATEGORIES, none: "미분류" }).map(
+      ([slug, label]) => [slug, label, categoryCounts.get(slug) ?? 0] as const
+    ),
+  ].filter(([slug, , count]) => count > 0 || slug === category);
+
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-        <div>
-          <h1 className="text-lg font-medium tracking-[-0.02em]">GitHub Stars</h1>
-          <p className="mt-1 text-sm text-muted-foreground">
-            Star 동기화 또는 레포 직접 추가로 관리합니다.
-            {initialStars.length > 0 && ` · 총 ${initialStars.length}개`}
-            {changeCount > 0 && (
-              <span className="text-indigo-600 dark:text-indigo-300">
-                {` · 미확인 변경 ${changeCount}건`}
-              </span>
-            )}
-          </p>
-        </div>
-        <div className="flex flex-col items-stretch gap-2 sm:items-end">
+    <div className="space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h1 className="text-lg font-medium tracking-[-0.02em]">
+          GitHub Stars
+          {initialStars.length > 0 && (
+            <span className="ml-2 text-sm font-normal text-muted-foreground">
+              {filtered.length === initialStars.length
+                ? `${initialStars.length}개`
+                : `${filtered.length} / ${initialStars.length}개`}
+            </span>
+          )}
+        </h1>
+        <div className="flex flex-wrap items-center justify-end gap-2">
           <SyncButton
             hasGithub={hasGithub}
             lastSynced={lastSynced}
             autoSync={autoSyncOnEmpty && hasGithub && initialStars.length === 0}
           />
-          {changeCount > 0 && (
-            <Button
-              type="button"
-              size="sm"
-              variant="outline"
-              disabled={acking}
-              onClick={() => void ackAll()}
-            >
-              {acking ? "처리 중…" : `변경 ${changeCount}건 모두 확인`}
-            </Button>
-          )}
-        </div>
-      </div>
-
-      {/* 레포 직접 추가 */}
-      <div className="space-y-2 rounded-xl border border-border bg-card/40 p-4">
-        <p className="text-sm font-medium">레포 직접 추가</p>
-        <p className="text-xs text-muted-foreground">
-          <code className="text-[11px]">owner/repo</code> 또는 GitHub URL.
-          직접 추가한 레포는 동기화 시 목록에서 지워지지 않습니다.
-        </p>
-        <div className="flex flex-col gap-2 sm:flex-row">
-          <Input
-            value={repoInput}
-            onChange={(e) => setRepoInput(e.target.value)}
-            placeholder="vercel/next.js 또는 https://github.com/vercel/next.js"
-            className="flex-1 font-mono text-sm"
-            disabled={adding}
-            onKeyDown={(e) => {
-              if (e.key === "Enter") {
-                e.preventDefault();
-                void handleAddRepo();
-              }
-            }}
-          />
           <Button
             type="button"
-            disabled={adding}
-            onClick={() => void handleAddRepo()}
-            className="shrink-0"
+            variant="outline"
+            aria-expanded={showAdd}
+            aria-controls="star-add-form"
+            onClick={() => setShowAdd((v) => !v)}
           >
             <Plus className="h-4 w-4" />
-            {adding ? "추가 중…" : "추가"}
+            직접 추가
           </Button>
         </div>
-        {addError && <p className="text-sm text-red-400">{addError}</p>}
-        {addMsg && (
-          <p className="text-sm text-emerald-600 dark:text-emerald-400">
-            {addMsg}
-          </p>
-        )}
       </div>
 
-      {changeCount > 0 && (
-        <div className="rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-2 text-sm text-indigo-900 dark:text-indigo-100">
-          신규 {newCount} · 업데이트 {updatedCount}. 카드를 확인한 뒤 &quot;변경 {changeCount}건
-          모두 확인&quot;을 누르면 뱃지가 사라집니다.
+      {showAdd && (
+        <div id="star-add-form" className="space-y-2 rounded-xl border border-border bg-card/40 p-4">
+          <p className="text-xs text-muted-foreground">
+            <code className="text-[11px]">owner/repo</code> 또는 GitHub URL.
+            직접 추가한 레포는 동기화 시 목록에서 지워지지 않습니다.
+          </p>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <Input
+              autoFocus
+              aria-label="추가할 레포"
+              value={repoInput}
+              onChange={(e) => setRepoInput(e.target.value)}
+              placeholder="vercel/next.js 또는 https://github.com/vercel/next.js"
+              className="flex-1 font-mono text-sm"
+              disabled={adding}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  void handleAddRepo();
+                }
+              }}
+            />
+            <Button
+              type="button"
+              disabled={adding}
+              onClick={() => void handleAddRepo()}
+              className="shrink-0"
+            >
+              {adding ? "추가 중…" : "추가"}
+            </Button>
+          </div>
+          {addError && <p className="text-sm text-red-400">{addError}</p>}
+          {addMsg && (
+            <p className="text-sm text-emerald-600 dark:text-emerald-400">
+              {addMsg}
+            </p>
+          )}
         </div>
       )}
 
-      {showFilters && (
-        <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-end">
-          <div className="min-w-[200px] flex-1 space-y-1">
-            <label className="text-xs text-muted-foreground">검색</label>
-            <SearchSuggestInput
-              placeholder="레포 이름, 설명, 토픽…"
-              value={q}
-              onChange={setQ}
-              suggestions={searchSuggestions}
-            />
-          </div>
-          <div className="w-full space-y-1 sm:w-36">
-            <label className="text-xs text-muted-foreground">정렬</label>
+      {changeCount > 0 && (
+        <div className="flex items-center justify-between gap-2 rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-sm text-indigo-900 dark:text-indigo-100">
+          <span className="min-w-0 truncate">
+            미확인 변경 · 신규 {newCount} · 업데이트 {updatedCount}
+          </span>
+          <Button
+            type="button"
+            size="sm"
+            variant="outline"
+            className="shrink-0"
+            disabled={acking}
+            onClick={() => void ackAll()}
+          >
+            {acking ? "처리 중…" : "모두 확인"}
+          </Button>
+        </div>
+      )}
+
+      {initialStars.length === 0 ? (
+        <div className="rounded-lg border border-dashed border-border py-12 text-center text-sm text-muted-foreground">
+          {hasGithub
+            ? "동기화하거나 직접 추가로 레포를 넣어 보세요."
+            : "GitHub 로그인 후 동기화하거나, 공개 레포를 직접 추가할 수 있습니다."}
+        </div>
+      ) : (
+        <>
+          <div className="grid grid-cols-3 gap-2 sm:flex">
+            <div className="col-span-3 min-w-0 sm:flex-1">
+              <SearchSuggestInput
+                placeholder="레포 이름, 설명, 사용법, 토픽…"
+                value={q}
+                onChange={setQ}
+                suggestions={searchSuggestions}
+              />
+            </div>
             <select
+              aria-label="정렬"
               value={sortKey}
-              onChange={(e) => setSortKey(e.target.value as SortKey)}
-              className={selectClass}
+              onChange={(e) => setSortKey(oneOf(e.target.value, SORT_KEYS))}
+              className={cn(selectClass, "sm:w-32")}
             >
+              <option value="created">최근 등록순</option>
               <option value="name">이름순</option>
               <option value="stars">Stars 순</option>
-              <option value="created">등록순</option>
             </select>
-          </div>
-          <div className="w-full space-y-1 sm:w-40">
-            <label className="text-xs text-muted-foreground">변경</label>
             <select
+              aria-label="변경"
               value={changeFilter}
-              onChange={(e) =>
-                setChangeFilter(
-                  e.target.value as "all" | "changed" | "new" | "updated"
-                )
-              }
-              className={selectClass}
+              onChange={(e) => setChangeFilter(oneOf(e.target.value, CHANGE_FILTERS))}
+              className={cn(selectClass, "sm:w-36")}
             >
-              <option value="all">전체</option>
+              <option value="all">변경 전체</option>
               <option value="changed">변경만 ({changeCount})</option>
               <option value="new">신규 ({newCount})</option>
               <option value="updated">업데이트 ({updatedCount})</option>
             </select>
-          </div>
-          <div className="w-full space-y-1 sm:w-44">
-            <label className="text-xs text-muted-foreground">언어</label>
             <select
+              aria-label="언어"
               value={language}
               onChange={(e) => setLanguage(e.target.value)}
-              className={selectClass}
+              className={cn(selectClass, "sm:w-36")}
             >
               <option value="all">전체 언어</option>
               {languages.map((lang) => (
@@ -413,17 +456,24 @@ export function StarsView({
               ))}
             </select>
           </div>
-        </div>
-      )}
 
-      {initialStars.length === 0 ? (
-        <div className="rounded-lg border border-dashed border-border py-12 text-center text-sm text-muted-foreground">
-          {hasGithub
-            ? "동기화하거나 위에서 레포를 직접 추가해 보세요."
-            : "GitHub 로그인 후 동기화하거나, 공개 레포를 직접 추가할 수 있습니다."}
-        </div>
-      ) : (
-        <div className="space-y-3">
+          <div role="group" aria-label="용도 분류" className="flex gap-1.5 overflow-x-auto p-0.5 sm:flex-wrap">
+            {chips.map(([slug, label, count]) => (
+              <button
+                key={slug}
+                type="button"
+                aria-pressed={category === slug}
+                onClick={() => setCategory(slug)}
+                className={cn(
+                  buttonVariants({ variant: category === slug ? "default" : "outline", size: "sm" }),
+                  "h-8 shrink-0 px-2.5 text-xs"
+                )}
+              >
+                {label} {count}
+              </button>
+            ))}
+          </div>
+
           <SelectionToolbar
             total={filtered.length}
             selectedCount={selection.selectedCount}
@@ -433,12 +483,14 @@ export function StarsView({
             onToggleAll={selection.toggleAll}
             onDeleteSelected={() => void deleteSelected()}
           />
-          {filtered.length === 0 ? (
-            <EmptyState title="조건에 맞는 Star가 없습니다." className="mx-auto my-8" />
-          ) : (
-            <div className="space-y-6">
+
+          <div className={cn(preview && "lg:grid lg:grid-cols-2 lg:items-start lg:gap-3")}>
+            <div className="min-w-0 space-y-3">
+              {filtered.length === 0 && (
+                <EmptyState title="조건에 맞는 Star가 없습니다." className="mx-auto my-8" />
+              )}
               {favorites.length > 0 && (
-                <section className="space-y-3">
+                <section className="space-y-2">
                   <h2 className="flex items-center gap-1.5 text-sm font-semibold">
                     <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
                     즐겨찾기
@@ -446,11 +498,11 @@ export function StarsView({
                       {favorites.length}
                     </span>
                   </h2>
-                  {renderGrid(favorites)}
+                  {renderRows(favorites)}
                 </section>
               )}
               {others.length > 0 && (
-                <section className="space-y-3">
+                <section className="space-y-2">
                   {favorites.length > 0 && (
                     <h2 className="text-sm font-semibold">
                       전체{" "}
@@ -459,12 +511,45 @@ export function StarsView({
                       </span>
                     </h2>
                   )}
-                  {renderGrid(others)}
+                  {renderRows(others)}
                 </section>
               )}
             </div>
-          )}
-        </div>
+            {preview && (
+              <aside
+                aria-label="설명 미리보기"
+                className="sticky top-3 hidden h-[calc(100dvh-1.5rem)] min-w-0 flex-col gap-2 lg:flex"
+              >
+                <div className="flex items-center gap-2">
+                  <p className="min-w-0 flex-1 truncate text-sm font-medium">{preview.repoFullName}</p>
+                  <Link
+                    href={`/stars/${preview.id}`}
+                    prefetch={false}
+                    className={buttonVariants({ variant: "secondary", size: "sm" })}
+                  >
+                    상세 보기
+                  </Link>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon"
+                    aria-label="미리보기 닫기"
+                    onClick={() => setPreviewId(null)}
+                  >
+                    <X className="h-4 w-4" />
+                  </Button>
+                </div>
+                <iframe
+                  key={preview.id}
+                  title={`${preview.repoFullName} 다섯 살 설명`}
+                  src={`/stars/${preview.id}/eli5`}
+                  sandbox="allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"
+                  className="min-h-0 w-full flex-1 rounded-xl border border-border bg-[#f4efe6]"
+                />
+              </aside>
+            )}
+          </div>
+        </>
       )}
     </div>
   );
