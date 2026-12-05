@@ -1,7 +1,9 @@
 // Claude가 만든 Star 설명을 조회하고 독립 HTML로 표시한다.
 import guides from "@/data/star-claude-eli5.json";
+import type { StarCategory, StarListItem } from "@/lib/types";
 
 type ClaudeStarGuide = {
+  category: string;
   summary: string;
   steps: { icon: string; label: string; text: string }[];
   install: string;
@@ -16,6 +18,15 @@ const byRepo: Record<string, ClaudeStarGuide> = guides;
 export function getClaudeStarGuide(repo: string): ClaudeStarGuide | undefined {
   const key = repo.toLowerCase();
   return Object.hasOwn(byRepo, key) ? byRepo[key] : undefined;
+}
+
+export function getStarFindFields(repo: string): Pick<StarListItem, "category" | "searchText"> {
+  const guide = getClaudeStarGuide(repo);
+  if (!guide) return { category: null, searchText: "" };
+  return {
+    category: guide.category as StarCategory,
+    searchText: [...guide.steps.flatMap((s) => [s.label, s.text]), guide.install, guide.installCommand, guide.usage, guide.usageCommand].join(" "),
+  };
 }
 
 function escapeHtml(value: string): string {

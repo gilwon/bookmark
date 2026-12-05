@@ -172,3 +172,27 @@ export type GrokBot = {
   createdAt: string;
   updatedAt: string;
 };
+
+export const STAR_CATEGORIES = {
+  "agent-coding": "코딩 에이전트 도구",
+  skills: "스킬·플러그인",
+  "agent-build": "에이전트·AI 모델",
+  knowledge: "문서·웹·지식",
+  design: "디자인·UI",
+  media: "영상·이미지·음성",
+  dev: "개발·서버",
+  productivity: "앱·생산성",
+  security: "보안·분석",
+  business: "마케팅·금융",
+  learning: "학습·자료",
+  etc: "기타",
+} as const;
+
+export type StarCategory = keyof typeof STAR_CATEGORIES;
+
+export type StarListItem = GithubStar & {
+  category: StarCategory | null;
+  searchText: string;
+};
+
+export const STAR_LIST_QUERY_KEY = "stars:list-query";

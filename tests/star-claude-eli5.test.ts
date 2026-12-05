@@ -5,8 +5,10 @@ import guides from "../src/data/star-claude-eli5.json";
 import { getClaudeStarGuide, renderClaudeStarGuide } from "../src/lib/star-claude-eli5";
 import { rowToGithubStar } from "../src/lib/star-mapper";
 import type { GithubStarRow } from "../src/lib/store/types";
+import { STAR_CATEGORIES } from "../src/lib/types";
 
 const fixture = {
+  category: "dev",
   summary: "프로그램을 작은 작업 상자 안에서 켜요.",
   steps: [
     { icon: "⌨️", label: "명령 입력", text: "프로그램을 켜 달라고 해요." },
@@ -52,4 +54,10 @@ test("목록·상세 모델은 Claude 설명이 있는 저장소에만 한국어
   assert.equal(displayed.description, guide.summary);
   assert.equal(displayed.readmeMd, row.readmeMd);
   assert.equal(rowToGithubStar({ ...row, repoFullName: "zzzz/zzzz" }).description, row.description);
+});
+
+test("모든 설명 항목은 정의된 분류 하나를 가진다", () => {
+  for (const [repo, guide] of Object.entries(guides)) {
+    assert.ok(Object.hasOwn(STAR_CATEGORIES, guide.category), `${repo}: ${guide.category}`);
+  }
 });
